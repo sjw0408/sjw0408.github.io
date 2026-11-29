@@ -31,6 +31,8 @@
     <h3>2.3 Google Play Games (Google Play Edition Only)</h3>
     <p>The Google Play edition initializes Google Play Games Services. Authentication status may be processed depending on Google and device account settings. If you use leaderboards or achievement synchronization, Google services may process data such as your public gamer name and profile, player ID, highest stage reached, and achievements earned. You can still play the base single-player game and access local records without signing in.</p>
     <p>The ONE store edition does not include this SDK, sign-in, online leaderboards, or Google achievement synchronization. Local achievements and records stay on the device.</p>
+    <h3>2.4 In-App Bug Reports and Inquiries</h3>
+    <p>When you choose to submit a report in Settings, the app sends the report category and your text, the app identifier and version, the screen you opened the report form from, the app language, the device model, and a randomly generated report reference number to TeamCP’s report intake server over HTTPS. TeamCP uses this information to receive reports, reproduce, diagnose, and fix bugs, and handle inquiries and access or deletion requests. Please leave personal information such as names and contact details out of your report.</p>
     <h2>3. Purposes of Use</h2>
     <ul>
       <li>Saving and restoring game progress and settings, and providing local records, achievements, and missions</li>
@@ -76,6 +78,7 @@
 <h2 id="delete-data">5. Retention and Deletion</h2>
     <p>To clear local data on your device, go to Android Settings → Apps → Cat Dungeon: 3-Min Rush → Storage → Clear data. Uninstalling the app removes its app-specific storage. Operating system backups may still exist or be restored when you reinstall the app, so check your device or account backup settings. Data for the Google Play and ONE store editions must be managed separately.</p>
     <p>The retention and deletion of ad-related data are subject to the policies of providers such as Unity and ironSource. You can manage Google Play Games data in your Google Account’s connection settings or through “Delete Play Games account &amp; data” in the Play Games app. The ONE store edition does not send new records to Google Play Games.</p>
+    <p>TeamCP keeps submitted reports on its server for one year (365 days) from receipt. Reports past that period are deleted on the first day of each month. Reports awaiting delivery are kept in app-private storage excluded from Android backups so the app can retry sending them. The app deletes the local copy after the server confirms receipt. You can remove unsent reports by clearing the app’s storage in Android Settings or uninstalling the app. To request deletion of a submitted report, use the contact details in this policy.</p>
     <h2>6. Your Choices and Controls</h2>
     <ul>
       <li>Watching rewarded ads is optional, and you can play the base game without doing so. The app may request banner or interstitial ads without a separate choice to watch them.</li>
