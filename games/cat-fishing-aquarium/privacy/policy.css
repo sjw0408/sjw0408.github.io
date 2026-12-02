@@ -36,3 +36,7 @@ footer { margin-top: 40px; border-top: 1px solid #efe0cb; }
 footer p { margin: 8px 0; }
 @media (max-width: 560px) { main { margin-block: 12px; border-radius: 18px; } }
 @media print { :root { background: white; color: black; } main { width: 100%; border: 0; margin: 0; padding: 0; background: white; } h1, h2 { color: black; } .languages, .contents, .back { display: none; } h2 { break-after: avoid; } }
+/* FN-VC13: Korean breaks only between words (title and body), never inside one like '개인정/보처리방침'. A word wider than the line still wraps. */
+html:lang(ko) body, html:lang(ko) :is(h1, h2, h3, h4, p, li, a, dd, dt) { word-break: keep-all; overflow-wrap: break-word; }
+/* The longest Korean title word ('개인정보처리방침') fits one 320 px line even with 130 % text. */
+html:lang(ko) h1 { font-size: clamp(1.4rem, 7vw, 2.6rem); }
