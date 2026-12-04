@@ -33,7 +33,7 @@ const shared = {
 
 const games = [
   {
-    slug: 'cat-detective', package: 'catdetective', oneStore: '0001012623',
+    slug: 'cat-detective', package: 'catdetective',
     name: ['냥탐정', 'Cat Detective'],
     description: ['장면 속 단서를 찾아 사건을 해결하는 관찰 추리 게임.', 'Find clues hiding in each scene and use them to solve the case.'],
   },
@@ -43,7 +43,7 @@ const games = [
     description: ['11×11 오목판에서 AI 대국, 묘수 풀이와 온라인 대전을 즐기는 게임.', 'Play AI matches, solve puzzles, or challenge other players online on an 11×11 Gomoku board.'],
   },
   {
-    slug: 'slime-express', package: 'slimeexpress', oneStore: '0001012149',
+    slug: 'slime-express', package: 'slimeexpress', oneStoreReleased: true,
     name: ['슬라임 택배', 'Slime Express'],
     description: ['슬라임을 조종해 장애물을 피하고 택배를 배달하는 점수 도전 게임.', 'Guide a slime past obstacles, deliver packages, and chase your high score.'],
   },
@@ -436,7 +436,7 @@ ${indexable ? '' : '  <meta name="robots" content="noindex">\n'}  <link rel="sty
     });
     const primaryPolicy = policy(game, language);
     const policyQuery = oneStore ? '?from=onestore' : '';
-    const status = oneStore && !game.oneStore
+    const status = oneStore && !game.oneStore && !game.oneStoreReleased
       ? local(['원스토어 출시 준비 중', 'Coming soon to ONE store'])
       : !game.package && local(['출시 준비 중', 'In development']);
     const preview = (isEnglish && copy.englishPreview) || 'preview.webp';
