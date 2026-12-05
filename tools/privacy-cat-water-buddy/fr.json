@@ -1,9 +1,11 @@
 {
   "language": "fr",
+  "childrenAds": "Sur Android, au premier lancement, l’app vous demande si vous acceptez les publicités personnalisées. Le SDK publicitaire démarre après votre choix. Les moins de 14 ans doivent choisir les publicités non personnalisées. Vous pouvez modifier ce choix dans les réglages. Sur iOS, toutes les publicités sont non personnalisées et le SDK publicitaire démarre après confirmation de l’avis au premier lancement.",
+  "advertisingDataNote": "Les identifiants publicitaires mentionnés ici concernent Android. Sur iOS, l’app n’utilise ni ne transmet l’IDFA.",
   "title": "Politique de confidentialité de Cat Water Buddy",
   "description": "L’historique de consommation d’eau et les réglages des rappels sont stockés sur votre appareil. Le traitement des données publicitaires et des signalements que vous choisissez d’envoyer est décrit ci-dessous.",
   "back": "Accueil TeamCP",
-  "date": "Révisée le 5 décembre 2026",
+  "date": "Révisée le 6 décembre 2026",
   "version": "Cette politique s’applique à la version Android sur Google Play et à la version iOS sur l’App Store d’Apple. La version en vigueur est publiée sur cette page.",
   "summary": "L’historique de consommation d’eau et les réglages des rappels sont stockés sur votre appareil. Le traitement des données publicitaires et des signalements que vous choisissez d’envoyer est décrit ci-dessous.",
   "contents": "Sommaire",
@@ -46,7 +48,7 @@
       "title": "Publicités et choix",
       "paragraphs": [
         "Sur Android, l’application peut afficher des bannières, des annonces interstitielles et des annonces avec récompense via Unity LevelPlay et Unity Ads. Unity peut traiter des identifiants publicitaires, des adresses IP, des données d’appareil et de réseau, des interactions publicitaires et des données de diagnostic pour diffuser et mesurer les annonces et prévenir les abus. Le traitement peut avoir lieu hors de votre pays. Vous pouvez modifier votre choix dans l’application et réinitialiser ou supprimer l’identifiant publicitaire dans Android.",
-        "Sur iOS, l’application utilise directement Unity Ads et le configure pour la diffusion de publicités sans ciblage comportemental. Elle ne demande pas l’autorisation de suivi d’Apple (App Tracking Transparency, ATT) et n’accède pas à l’identifiant publicitaire iOS (IDFA). Unity peut traiter des adresses IP, des données d’appareil et de réseau, des interactions publicitaires et des données de diagnostic pour diffuser et mesurer les annonces et prévenir les abus. Le traitement peut avoir lieu hors de votre pays. Vous pouvez modifier votre choix publicitaire dans les réglages de l’application."
+        "Sur iOS, l’application utilise directement Unity Ads et le configure pour la diffusion de publicités sans ciblage comportemental. Elle ne demande pas l’autorisation de suivi d’Apple (App Tracking Transparency, ATT) et n’accède pas à l’identifiant publicitaire iOS (IDFA). Unity peut traiter des adresses IP, des données d’appareil et de réseau, des interactions publicitaires et des données de diagnostic pour diffuser et mesurer les annonces et prévenir les abus. Le traitement peut avoir lieu hors de votre pays. Vous pouvez retrouver ces informations dans les réglages, sous « À propos des publicités »."
       ]
     },
     {

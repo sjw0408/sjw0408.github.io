@@ -1,9 +1,11 @@
 {
   "language": "es",
+  "childrenAds": "En Android, al abrir la app por primera vez se pregunta si quieres permitir anuncios personalizados y el SDK de anuncios se inicia después de que elijas. Los menores de 14 años deben elegir anuncios no personalizados. Puedes cambiar tu elección en Ajustes. En iOS, todos los anuncios son no personalizados y el SDK se inicia después de que confirmes el aviso inicial sobre anuncios.",
+  "advertisingDataNote": "Los identificadores publicitarios de esta lista se aplican a Android. En iOS, la app no usa ni envía el IDFA.",
   "title": "Política de privacidad de Cat Water Buddy",
   "description": "El registro de consumo de agua y los ajustes de recordatorios se guardan en tu dispositivo. A continuación se explica el tratamiento de los datos publicitarios y de los informes que decidas enviar.",
   "back": "Inicio de TeamCP",
-  "date": "Revisada el 5 de diciembre de 2026",
+  "date": "Revisada el 6 de diciembre de 2026",
   "version": "Esta política se aplica a la edición para Android de Google Play y a la edición para iOS de la App Store de Apple. La versión vigente se publica en esta página.",
   "summary": "El registro de consumo de agua y los ajustes de recordatorios se guardan en tu dispositivo. A continuación se explica el tratamiento de los datos publicitarios y de los informes que decidas enviar.",
   "contents": "Índice",
@@ -46,7 +48,7 @@
       "title": "Publicidad y opciones",
       "paragraphs": [
         "En Android, la aplicación puede mostrar anuncios de banner, intersticiales y con recompensa a través de Unity LevelPlay y Unity Ads. Unity puede tratar identificadores publicitarios, direcciones IP, datos del dispositivo y de la red, interacciones con anuncios y datos de diagnóstico para mostrar y medir anuncios y prevenir abusos. El tratamiento puede tener lugar fuera de tu país. Puedes cambiar tu elección en la aplicación y restablecer o eliminar el identificador publicitario en Android.",
-        "En iOS, la aplicación usa Unity Ads directamente y lo configura para mostrar publicidad no basada en el comportamiento. No solicita permiso mediante la Transparencia del rastreo de apps (ATT) de Apple ni accede al identificador publicitario de iOS (IDFA). Unity puede tratar direcciones IP, datos del dispositivo y de la red, interacciones con anuncios y datos de diagnóstico para mostrar y medir anuncios y prevenir abusos. El tratamiento puede tener lugar fuera de tu país. Puedes cambiar tu elección en los ajustes de la aplicación."
+        "En iOS, la aplicación usa Unity Ads directamente y lo configura para mostrar publicidad no basada en el comportamiento. No solicita permiso mediante la Transparencia del rastreo de apps (ATT) de Apple ni accede al identificador publicitario de iOS (IDFA). Unity puede tratar direcciones IP, datos del dispositivo y de la red, interacciones con anuncios y datos de diagnóstico para mostrar y medir anuncios y prevenir abusos. El tratamiento puede tener lugar fuera de tu país. Puedes volver a consultar esta información en Información sobre anuncios, en Ajustes."
       ]
     },
     {

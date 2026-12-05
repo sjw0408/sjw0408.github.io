@@ -1,9 +1,11 @@
 {
   "language": "en",
+  "childrenAds": "On Android, the app asks on first launch whether to allow personalized ads and starts the ad SDK after you choose. Users under 14 should choose non-personalized ads. You can change a previous choice in Settings. On iOS, all ads are non-personalized, and the ad SDK starts after you acknowledge the first-launch ads notice.",
+  "advertisingDataNote": "The advertising identifiers listed here apply to Android. On iOS, the app does not use or send IDFA.",
   "title": "Cat Water Buddy Privacy Policy",
   "description": "Water intake records and reminder settings are stored on your device. Advertising services and reports you choose to submit are described below.",
   "back": "TeamCP home",
-  "date": "Revised December 5, 2026",
+  "date": "Revised December 6, 2026",
   "version": "This policy applies to the Android edition on Google Play and the iOS edition on the Apple App Store. The current version is published on this page.",
   "summary": "Water intake records and reminder settings are stored on your device. Advertising services and reports you choose to submit are described below.",
   "contents": "Contents",
@@ -46,7 +48,7 @@
       "title": "Ads and choices",
       "paragraphs": [
         "On Android, unity LevelPlay and Unity Ads may provide banner, interstitial and rewarded ads. Unity may process advertising identifiers, IP addresses, device and network information, ad interactions and diagnostic data to deliver and measure ads and prevent abuse. Processing may take place outside your country. You can change your ad choice in the app and reset or delete the advertising ID in Android settings.",
-        "On iOS, the app uses Unity Ads directly and configures it for non-behavioral ads. The app does not request Apple’s App Tracking Transparency (ATT) permission or access the iOS advertising identifier (IDFA). Unity may process IP addresses, device and network information, ad interactions and diagnostic data to deliver and measure ads and prevent abuse. Processing may take place outside your country. You can change your ad choice in the app’s settings."
+        "On iOS, the app uses Unity Ads directly and configures it for non-behavioral ads. The app does not request Apple’s App Tracking Transparency (ATT) permission or access the iOS advertising identifier (IDFA). Unity may process IP addresses, device and network information, ad interactions and diagnostic data to deliver and measure ads and prevent abuse. Processing may take place outside your country. You can view this information again under About ads in Settings."
       ]
     },
     {

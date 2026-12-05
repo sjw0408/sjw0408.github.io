@@ -1,9 +1,11 @@
 {
   "language": "de",
+  "childrenAds": "Unter Android fragt die App beim ersten Start, ob du personalisierte Werbung erlaubst. Das Werbe-SDK startet nach deiner Auswahl. Wer unter 14 Jahre alt ist, sollte nicht personalisierte Werbung wählen. Du kannst deine Auswahl in den Einstellungen ändern. Unter iOS sind alle Anzeigen nicht personalisiert. Das Werbe-SDK startet, nachdem du den Hinweis beim ersten Start bestätigt hast.",
+  "advertisingDataNote": "Die hier genannten Werbe-IDs gelten für Android. Unter iOS verwendet und übermittelt die App keine IDFA.",
   "title": "Datenschutzerklärung für Cat Water Buddy",
   "description": "Trinkprotokoll und Erinnerungseinstellungen bleiben auf deinem Gerät. Wie Werbedaten und von dir gesendete Fehlermeldungen verarbeitet werden, steht unten.",
   "back": "TeamCP-Startseite",
-  "date": "Überarbeitet am 5. Dezember 2026",
+  "date": "Überarbeitet am 6. Dezember 2026",
   "version": "Diese Erklärung gilt für die Android-Version auf Google Play und die iOS-Version im Apple App Store. Die aktuelle Fassung steht auf dieser Seite.",
   "summary": "Trinkprotokoll und Erinnerungseinstellungen bleiben auf deinem Gerät. Wie Werbedaten und von dir gesendete Fehlermeldungen verarbeitet werden, steht unten.",
   "contents": "Inhalt",
@@ -46,7 +48,7 @@
       "title": "Werbung und Auswahl",
       "paragraphs": [
         "Unter Android kann die App über Unity LevelPlay und Unity Ads Banner, Vollbildanzeigen und Anzeigen mit Belohnung zeigen. Unity kann Werbekennungen, IP-Adressen, Geräte- und Netzwerkdaten, Anzeigeninteraktionen und Diagnosedaten für die Ausspielung und Messung von Werbung sowie zur Missbrauchsabwehr verarbeiten. Die Verarbeitung kann außerhalb deines Landes erfolgen. Die Werbeauswahl lässt sich in der App ändern. Die Werbe-ID kannst du in Android zurücksetzen oder löschen.",
-        "Unter iOS verwendet die App Unity Ads direkt und konfiguriert den Dienst für nicht verhaltensbasierte Werbung. Die App fragt keine Berechtigung über Apples App Tracking Transparency (ATT) ab und greift nicht auf die iOS-Werbekennung (IDFA) zu. Unity kann IP-Adressen, Geräte- und Netzwerkdaten, Anzeigeninteraktionen und Diagnosedaten für die Ausspielung und Messung von Werbung sowie zur Missbrauchsabwehr verarbeiten. Die Verarbeitung kann außerhalb deines Landes erfolgen. Du kannst deine Werbeauswahl in den App-Einstellungen ändern."
+        "Unter iOS verwendet die App Unity Ads direkt und konfiguriert den Dienst für nicht verhaltensbasierte Werbung. Die App fragt keine Berechtigung über Apples App Tracking Transparency (ATT) ab und greift nicht auf die iOS-Werbekennung (IDFA) zu. Unity kann IP-Adressen, Geräte- und Netzwerkdaten, Anzeigeninteraktionen und Diagnosedaten für die Ausspielung und Messung von Werbung sowie zur Missbrauchsabwehr verarbeiten. Die Verarbeitung kann außerhalb deines Landes erfolgen. Diese Informationen findest du auch in den Einstellungen unter „Über Werbung“."
       ]
     },
     {

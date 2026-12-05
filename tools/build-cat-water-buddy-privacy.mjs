@@ -36,7 +36,7 @@ for (const [code, nativeName] of Object.entries(languages)) {
   for (const name of forbidden) assert.ok(!raw.includes(name), `${code}: forbidden name ${name}`);
   const data = JSON.parse(raw);
   assert.equal(data.language, code);
-  for (const key of ['title', 'description', 'back', 'date', 'version', 'summary', 'contents', 'resources', 'contact']) {
+  for (const key of ['title', 'description', 'back', 'date', 'version', 'summary', 'contents', 'resources', 'contact', 'childrenAds', 'advertisingDataNote']) {
     assert.equal(typeof data[key], 'string', `${code}: ${key}`);
     assert.ok(data[key].trim());
   }
@@ -65,7 +65,7 @@ for (const [code, nativeName] of Object.entries(languages)) {
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#fff8ed">
   <meta name="description" content="${esc(data.description)}">
-  <meta name="policy-revision" content="2026-12-05-v2">
+  <meta name="policy-revision" content="2026-12-06-v1">
   <title>${esc(data.title)}</title>
 ${shareTags(data.title, data.description, route(code), code)}
   <link rel="canonical" href="${origin}${route(code)}">
@@ -112,7 +112,10 @@ ${resources.map((href, i) => `        <li><a href="${href}">${esc(data.links[i])
 </html>
 `;
   // 개인정보 보호법 추가 고지(국외 이전·권리·만 14세 미만·안전성·보호책임자): tools/policy-notice.json
-  const html = applyPolicyNotice(baseHtml, 'cat-water-buddy', code);
+  const html = applyPolicyNotice(baseHtml, 'cat-water-buddy', code, {
+    childrenAds: esc(data.childrenAds),
+    advertisingDataNote: esc(data.advertisingDataNote),
+  });
   assert.equal((html.match(/id="delete-data"/g) ?? []).length, 1, `${code}: #delete-data`);
   const target = resolve(root, `.${route(code)}`, 'index.html');
   let existing = null;
