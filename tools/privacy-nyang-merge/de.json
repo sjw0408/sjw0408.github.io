@@ -1,0 +1,127 @@
+{
+  "language": "de",
+  "title": "Datenschutzerklärung für Nyang Merge",
+  "description": "Speicher, Ranglisten, Sicherungen, Werbung, Meldungen und Datenlöschung bei Nyang Merge unter Android und iOS.",
+  "back": "Spielinformationen zu Nyang Merge",
+  "date": "Zuletzt aktualisiert am 6. Dezember 2026",
+  "version": "Gilt für Version 1.0.0",
+  "contents": "Inhalt",
+  "languageLabel": "Sprache",
+  "resources": "Datenschutzerklärungen von Drittanbietern und Datenschutzrechte",
+  "contact": "Datenschutzkontakt",
+  "summary": "Du kannst ohne Registrierung spielen. Dein Fortschritt bleibt auf deinem Gerät gespeichert. Für Ranglisten kannst du dich unter Android bei Google Play Spiele und unter iOS bei Apple Game Center anmelden. Diese Erklärung beschreibt auch Werbung, Problemmeldungen und das Löschen von Daten.",
+  "links": [
+    "Datenschutzerklärung für Spielende und Rechte bei Unity",
+    "Android-Werbe-ID zurücksetzen oder löschen",
+    "Android-Sicherungen verwalten",
+    "Datenschutzerklärung von Google",
+    "Google Play Spiele-Daten löschen",
+    "Apple Game Center und Datenschutz",
+    "iCloud-Backups verwalten",
+    "Tracking unter iOS verwalten",
+    "Eine App auf dem iPhone oder iPad löschen",
+    "Apple zu Datenschutzfragen kontaktieren"
+  ],
+  "deviceStorage": "Speicherung auf dem Gerät. Android und iOS speichern Spielstände und Einstellungen im privaten App-Speicher. Diese Daten werden nur in den hier beschriebenen Fällen an Server von TeamCP gesendet.",
+  "deviceDeletion": "Zum Entfernen der Gerätedaten befolge Abschnitt 9 zum Löschen der App-Daten unter Android oder zum Löschen der App unter iOS.",
+  "sections": [
+    {
+      "id": "scope",
+      "title": "1. Geltungsbereich und Betreiber",
+      "paragraphs": [
+        "TeamCP betreibt Nyang Merge (냥이 합치기, com.teamcp.nyangmerge) für Android und iOS. Das Spiel hat keine eigene Registrierung, keinen TeamCP-Server, der Spielstände empfängt, keinen Chat und keine In-App-Käufe. Deine E-Mail-Adresse und Nachricht an den Support verwenden wir zur Beantwortung deiner Anfrage.",
+        "Unter Android nutzt die App Berechtigungen für Internet und Netzwerkstatus, Vibration und die Werbe-ID (AD_ID). Die Android-Werbe-SDKs können APIs für Werbezuordnung und Topics sowie die Berechtigungen WAKE_LOCK, RECEIVE_BOOT_COMPLETED und FOREGROUND_SERVICE enthalten."
+      ]
+    },
+    {
+      "id": "local",
+      "title": "2. Auf dem Gerät gespeicherte Daten",
+      "paragraphs": [
+        "Wir speichern den Bestwert, Churu, Fortschritte bei Outfits und Sammlung, Tagesziele, Nachweise zur Vermeidung doppelter Belohnungen sowie Ton-, Vibrations-, Sprach- und Werbeeinstellungen auf dem Gerät. Bis zu 50 von dir zum Versand ausgewählte Meldungen können gespeichert und erneut gesendet werden, wenn der Server sie noch nicht angenommen hat.",
+        "Das Spiel hat keine eigene Cloud-Speicherfunktion zur Synchronisierung des Fortschritts. Sicherungen des Betriebssystems sind in Abschnitt 4 beschrieben.",
+        "Das Spiel protokolliert aktuelle Ereignisse auf dem Gerät. Du kannst sie wie in Abschnitt 7 beschrieben an eine Meldung anhängen."
+      ]
+    },
+    {
+      "id": "play-games",
+      "title": "3. Google Play Spiele und Game Center",
+      "paragraphs": [
+        "Unter Android versucht die App, sich bei Google Play Spiele anzumelden. Wenn du angemeldet ein Spiel beendest, kann die App deinen Bestwert an die Rangliste von Google senden. Google verarbeitet deinen Profilnamen und den Punktestand und kann sie in der Rangliste anzeigen.",
+        "Wenn du unter iOS bei Game Center angemeldet bist, kann das Spiel deinen Punktestand an Apples Game-Center-Rangliste senden und Platzierungen anzeigen. Apple verarbeitet das Game-Center-Profil und die Ranglistendaten. Andere Spielende können sie je nach Freigabeeinstellungen sehen. Du kannst ohne Anmeldung spielen."
+      ]
+    },
+    {
+      "id": "backup",
+      "title": "4. Sicherungen unter Android und iOS",
+      "paragraphs": [
+        "Android kann je nach Geräteeinstellung Google-Sicherungen oder eine Übertragung zwischen Geräten nutzen. Spielstände, Einstellungen und noch ausstehende Meldungen können in Sicherungen enthalten sein.",
+        "Unter iOS können App-Daten je nach Geräteeinstellung in einem iCloud- oder Computer-Backup enthalten sein. Beim Wiederherstellen eines vorhandenen Backups können die Daten zurückkehren. TeamCP hat keinen direkten Zugriff auf Gerätesicherungen."
+      ]
+    },
+    {
+      "id": "ads",
+      "title": "5. Werbung und Daten der Werbedienste",
+      "paragraphs": [
+        "Unter Android können Unity LevelPlay und Unity Ads Banner, Vollbildanzeigen mit begrenzter Häufigkeit und Mindestabständen sowie freiwillige Belohnungsanzeigen ausspielen. Du kannst ohne Belohnungsanzeigen spielen.",
+        "Android-Werbedienste können Kennungen wie die Google-Werbe-ID und App-Set-ID, IP-Adresse und ungefähre Region, Informationen zu Gerät, Betriebssystem, Sprache und Netz, Einblendungen, Klicks, Diagnosedaten und das Vorhandensein bestimmter App-Stores verarbeiten. Das dient der Auslieferung und Messung von Werbung, der Betrugsprävention und mit Einwilligung der Personalisierung. TeamCP sieht im Werbe-Dashboard zusammengefasste Umsatz- und Anzeigestatistiken.",
+        "Unter iOS kann das Spiel ein eigenes Banner für Produkte von TeamCP anzeigen."
+      ]
+    },
+    {
+      "id": "choices",
+      "title": "6. Werbe- und Tracking-Einstellungen",
+      "paragraphs": [
+        "Unter Android fragt das Spiel beim ersten Start nach personalisierter Werbung und initialisiert das Werbe-SDK nach deiner Auswahl. Wenn du ablehnst, sendet es ein Signal gegen Personalisierung sowie gegen Verkauf und Weitergabe. Du kannst deine Wahl in den Spieleinstellungen ändern und die Werbe-ID in den Android-Datenschutzeinstellungen zurücksetzen oder löschen.",
+        "Unter iOS kannst du die Tracking-Erlaubnis von Apple (App Tracking Transparency, ATT) in den Einstellungen unter Datenschutz & Sicherheit > Tracking verwalten. Du kannst mit deaktiviertem Tracking spielen. Ohne Erlaubnis stellt iOS keine nutzbare Werbekennung (IDFA) bereit. Die Anbieterkennung (IDFV) ist eine eigene Kennung, die iOS Apps desselben Anbieters zur Verfügung stellt."
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "7. Problemmeldungen",
+      "paragraphs": [
+        "Eine Meldung wird gesendet, wenn du dem Versand in den Einstellungen zustimmst und auf Senden tippst. Sie enthält deinen Text (bis zu 2.000 Zeichen), die Art der Anfrage, App-Name und -Version, Bildschirm, Sprache, Gerätemodell, Android- oder iOS-Version und eine zufällige Meldungsnummer. Wenn du aktuelle Spielaktivitäten anhängst, werden bis zu 6.000 Zeichen zu Ereignissen wie Bildschirmwechseln, Punkteständen, Werbeergebnissen und Fehlern gesendet.",
+        "Das Formular fügt Werbe-ID, Konto- oder Ranglistenprofildaten und Standort nicht automatisch hinzu. Bitte trage keine Namen oder Kontaktdaten ein. Meldungen werden per HTTPS an den von Cafe24 in der Republik Korea gehosteten TeamCP-Server gesendet. Server und Hosting-Anbieter können deine IP-Adresse protokollieren. Wir verwenden Meldungen zur Fehlerbehebung und Beantwortung von Anfragen und speichern sie 90 Tage ab Eingang oder bis zu einem früheren Löschantrag."
+      ]
+    },
+    {
+      "id": "providers",
+      "title": "8. Drittanbieter und internationale Verarbeitung",
+      "paragraphs": [
+        "Für Google Play Spiele, Android-Sicherungen und Werbedienste von Google und Unity unter Android sowie Apple Game Center und iCloud unter iOS gelten die Erklärungen der Anbieter. Die Anbieter können Daten außerhalb deines Landes verarbeiten. Angaben zu Verarbeitungsorten und Schutzmaßnahmen findest du in den verlinkten Erklärungen.",
+        "TeamCP verkauft keine personenbezogenen Daten. Nach manchen Gesetzen kann ein Teil der Datenverarbeitung für Werbung als Verkauf oder Weitergabe gelten. Du kannst beim zuständigen Anbieter widersprechen oder deine Rechte ausüben."
+      ]
+    },
+    {
+      "id": "delete-data",
+      "title": "9. Löschung und Aufbewahrung",
+      "items": [
+        "Unter Android kannst du die App deinstallieren oder ihre Daten unter Einstellungen > Apps > Nyang Merge > Speicher löschen. Google-Sicherungen verwaltest du separat in den Android-Sicherungseinstellungen. Nutze für Play-Spiele-Daten das Verfahren zum Löschen von Spieldaten bei Google Play Spiele.",
+        "Halte unter iOS die App auf dem Home-Bildschirm gedrückt und wähle App entfernen und dann App löschen. Damit entfernst du lokalen Fortschritt, Einstellungen und ausstehende Meldungen. Wenn ein iCloud-Backup App-Daten enthält, deaktiviere und lösche das App-Backup in den Einstellungen für iCloud-Speicher und Backups. Verwalte Computer-Backups separat.",
+        "Wenn du Game-Center-Daten löschen lassen möchtest, wende dich über den Datenschutzkontakt an Apple. Apple verwaltet diese Daten getrennt von der App auf deinem Gerät.",
+        "Beantrage die Löschung bereits gespeicherter Werbedaten beim jeweiligen Werbeanbieter. Nutze für Daten bei Unity das Verfahren in dessen Datenschutzerklärung oder, falls vorhanden, das Datenschutzsymbol in der Anzeige. Durch Löschen der App oder Ändern der Tracking-Einstellungen geht kein Löschantrag an die Anbieter.",
+        "Zum Löschen einer gesendeten Meldung schreibe an teamcp.channel@gmail.com und nenne das Datum und Gerätemodell oder die Meldungsnummer. Support-E-Mails speichern wir nur so lange wie nach der Antwort erforderlich. Für externe Dienste gelten die jeweiligen Aufbewahrungsregeln."
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "10. Deine Rechte",
+      "paragraphs": [
+        "Je nach Wohnort kannst du Auskunft, Berichtigung oder Löschung verlangen, die Verarbeitung einschränken lassen, eine Einwilligung widerrufen, Verkauf oder Weitergabe ablehnen oder eine Beschwerde bei einer Aufsichtsbehörde einreichen. Anfragen zu Meldungen und Support gehen an TeamCP. Richte Anfragen zu Daten von Google, Apple oder Werbeanbietern an den jeweiligen Anbieter."
+      ]
+    },
+    {
+      "id": "young-users",
+      "title": "11. Kinder und Erziehungsberechtigte",
+      "paragraphs": [
+        "Das Spiel richtet sich nicht in erster Linie an Kinder und prüft weder das Alter noch die Einwilligung von Erziehungsberechtigten. Wenn du glaubst, dass Daten eines Kindes ohne diese Einwilligung verarbeitet wurden, wende dich an TeamCP. Nach der Prüfung löschen wir die von uns gespeicherten Daten und erklären dir, wie du dich an den zuständigen Drittanbieter wenden kannst."
+      ]
+    },
+    {
+      "id": "updates",
+      "title": "12. Sicherheit und Änderungen",
+      "paragraphs": [
+        "Spielstände liegen im privaten App-Speicher. Problemmeldungen senden wir über verschlüsselte Verbindungen. Wenn sich Funktionen, SDKs oder die Datenverarbeitung ändern, aktualisieren wir diese Seite und ihr Datum. Wende dich an TeamCP, wenn Sprachversionen voneinander abweichen."
+      ]
+    }
+  ]
+}

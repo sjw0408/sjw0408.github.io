@@ -1,0 +1,127 @@
+{
+  "language": "zh-TW",
+  "title": "Nyang Merge 隱私權政策",
+  "description": "說明 Android 與 iOS 版 Nyang Merge 的裝置儲存、排行榜、備份、廣告、問題回報與資料刪除。",
+  "back": "Nyang Merge 遊戲資訊",
+  "date": "最後更新於 2026 年 12 月 6 日",
+  "version": "適用版本 1.0.0",
+  "contents": "目錄",
+  "languageLabel": "語言",
+  "resources": "第三方政策與隱私權利",
+  "contact": "隱私聯絡窗口",
+  "summary": "您無須註冊即可遊玩，遊戲進度會儲存在裝置上。Android 使用者可登入 Google Play 遊戲，iOS 使用者可登入 Apple Game Center 以使用排行榜。本政策也說明廣告、問題回報與資料刪除方式。",
+  "links": [
+    "Unity 遊戲使用者隱私權政策與權利行使",
+    "重設或刪除 Android 廣告 ID",
+    "管理 Android 備份",
+    "Google 隱私權政策",
+    "刪除 Google Play 遊戲資料",
+    "Apple Game Center 與隱私權",
+    "管理 iCloud 備份",
+    "管理 iOS 追蹤",
+    "從 iPhone 或 iPad 刪除 App",
+    "向 Apple 詢問隱私問題"
+  ],
+  "deviceStorage": "裝置儲存。Android 與 iOS 將紀錄與設定保存在 App 專用空間。僅在本政策所述情況下，這些資料才會傳送至 TeamCP 的伺服器。",
+  "deviceDeletion": "如要刪除裝置上的紀錄，請依第 9 節的方式清除 Android 資料或刪除 iOS App。",
+  "sections": [
+    {
+      "id": "scope",
+      "title": "1. 適用範圍與營運者",
+      "paragraphs": [
+        "TeamCP 營運 Android 和 iOS 版 Nyang Merge（냥이 합치기，com.teamcp.nyangmerge）。遊戲沒有自行註冊帳號、接收遊戲紀錄的 TeamCP 伺服器、聊天或 App 內購買功能。我們會用您提供的客服電子郵件地址與內容回覆問題。",
+        "在 Android 上，App 使用網路及網路狀態、震動與廣告 ID（AD_ID）權限。Android 廣告 SDK 可能包含廣告歸因與 Topics API，以及 WAKE_LOCK、RECEIVE_BOOT_COMPLETED 和 FOREGROUND_SERVICE 權限。"
+      ]
+    },
+    {
+      "id": "local",
+      "title": "2. 儲存在裝置上的資訊",
+      "paragraphs": [
+        "我們在裝置上儲存最高分數、Churu、造型與收藏進度、每日目標、避免重複發放獎勵的紀錄，以及聲音、震動、語言與廣告偏好。您已選擇送出的回報如尚未獲伺服器接收，最多可保留 50 筆並重新傳送。",
+        "遊戲沒有同步進度的雲端存檔功能。作業系統的備份方式見第 4 節。",
+        "遊戲會在裝置上記錄近期活動。您可以依第 7 節選擇將紀錄附在回報中。"
+      ]
+    },
+    {
+      "id": "play-games",
+      "title": "3. Google Play 遊戲與 Game Center",
+      "paragraphs": [
+        "在 Android 上，App 會嘗試登入 Google Play 遊戲。登入時結束一局，遊戲可能會將最高分數提交至 Google 排行榜。Google 會處理個人檔案名稱與分數，並可能在排行榜顯示。",
+        "在 iOS 上，如果您已登入 Game Center，遊戲可能會將分數提交至 Apple Game Center 排行榜並顯示排名。Apple 會處理 Game Center 個人檔案和排名資訊，其他玩家可能依您的分享設定看到這些資訊。您無須登入即可遊玩。"
+      ]
+    },
+    {
+      "id": "backup",
+      "title": "4. Android 和 iOS 備份",
+      "paragraphs": [
+        "Android 可以依裝置設定使用 Google 備份或裝置間移轉。遊戲紀錄、設定與等待傳送的回報可能包含在備份中。",
+        "在 iOS 上，App 資料也可能依裝置設定納入 iCloud 或電腦的備份。還原現有備份可能會恢復紀錄。TeamCP 無法直接存取裝置備份。"
+      ]
+    },
+    {
+      "id": "ads",
+      "title": "5. 廣告及廣告服務處理的資訊",
+      "paragraphs": [
+        "在 Android 上，Unity LevelPlay 和 Unity Ads 可能會顯示橫幅、受頻率與間隔限制的全螢幕廣告，以及可選擇觀看的獎勵廣告。您無須觀看獎勵廣告即可遊玩。",
+        "Android 廣告服務可能會處理 Google 廣告 ID 和應用程式集 ID 等識別碼、IP 位址及大致地區、裝置、作業系統、語言及網路資訊、廣告曝光、點擊、診斷資料，以及是否安裝某些 App 商店。用途為投放與衡量廣告、防止詐欺，以及在取得同意後提供個人化廣告。TeamCP 在廣告管理平台查看彙整後的收益與曝光統計。",
+        "在 iOS 上，遊戲可能會顯示宣傳 TeamCP 產品的自有橫幅。"
+      ]
+    },
+    {
+      "id": "choices",
+      "title": "6. 廣告與追蹤設定",
+      "paragraphs": [
+        "Android 版首次啟動時會詢問是否同意個人化廣告，並在您選擇後初始化廣告 SDK。若拒絕，遊戲會傳送拒絕個人化廣告及拒絕出售或分享的訊號。您可以在遊戲設定重新選擇，也可以在 Android 隱私設定重設或刪除廣告 ID。",
+        "在 iOS 上，您可以透過「設定 > 隱私權與安全性 > 追蹤」管理 Apple 的 App 追蹤透明度（ATT）權限。關閉追蹤仍可遊玩。未授權時，iOS 不會提供可用的廣告識別碼（IDFA）。供應商識別碼（IDFV）是 iOS 向同一供應商的 App 提供的另一種識別碼。"
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "7. 問題回報",
+      "paragraphs": [
+        "您在設定中同意傳送並點選送出後才會提交回報。回報包含訊息（最多 2,000 字元）、詢問類型、App 名稱與版本、畫面、語言、裝置型號、Android 或 iOS 版本，以及隨機回報編號。如果選擇附上近期遊戲活動，會加入最多 6,000 字元的事件，例如畫面切換、分數、廣告結果與錯誤。",
+        "表單不會自動附上廣告 ID、帳號或排行榜個人檔案，也不會附上位置。請勿在訊息填寫姓名或聯絡資料。回報以 HTTPS 傳送至由韓國 Cafe24 託管的 TeamCP 伺服器。伺服器與託管商可能記錄您的 IP 位址。回報用於排查問題與回覆詢問，並保留至收件後 90 天或更早的刪除請求為止。"
+      ]
+    },
+    {
+      "id": "providers",
+      "title": "8. 外部服務與跨境處理",
+      "paragraphs": [
+        "Android 的 Google Play 遊戲、備份與 Google 和 Unity 廣告服務，以及 iOS 的 Apple Game Center、iCloud，均適用各服務商的政策。服務商可能在您居住國家或地區之外處理資料。請參考下方政策了解處理地點與保護措施。",
+        "TeamCP 不會出售個人資料。部分地區可能將某些廣告資料處理視為出售或分享。您可以依相關服務商的程序拒絕或行使權利。"
+      ]
+    },
+    {
+      "id": "delete-data",
+      "title": "9. 刪除方式與保存期間",
+      "items": [
+        "Android 使用者可以解除安裝，或在「設定 > 應用程式 > Nyang Merge > 儲存空間」清除資料。請在 Android 備份設定另行管理 Google 備份。Play 遊戲紀錄請依 Google Play 遊戲的遊戲資料刪除程序處理。",
+        "iOS 使用者請在主畫面長按 App，選擇「移除 App」，再選「刪除 App」。這會刪除裝置上的進度、設定與待傳回報。若 iCloud 備份有 App 資料，請在 iCloud 儲存空間的備份設定關閉並刪除該 App 的備份。電腦備份請另行管理。",
+        "若要要求刪除 Game Center 紀錄，請聯絡 Apple 的隱私服務。Apple 保管的 Game Center 紀錄與裝置上的 App 分開管理。",
+        "廣告服務商已保存的紀錄，請向該服務商要求刪除。若為 Unity 廣告紀錄，請使用 Unity 政策載明的權利行使程序，或使用廣告中可用的隱私圖示。刪除 App 或更改追蹤設定不會向服務商送出刪除請求。",
+        "如要刪除已送達的回報，請寄信至 teamcp.channel@gmail.com，提供送出日期與裝置型號或回報編號。我們僅在回覆後必要期間內保存客服郵件。外部服務依各自政策保留資料。"
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "10. 您的權利",
+      "paragraphs": [
+        "依您居住地的法律，您可能有權存取、更正或刪除資料、限制處理、撤回同意、拒絕出售或分享，或向主管機關提出申訴。回報與客服相關要求請聯繫 TeamCP，涉及 Google、Apple 或廣告服務商管理的資料請聯繫各服務商。"
+      ]
+    },
+    {
+      "id": "young-users",
+      "title": "11. 兒童與監護人",
+      "paragraphs": [
+        "本遊戲並非主要為兒童設計，也沒有查核年齡或監護人同意的功能。若您認為兒童資料在未取得監護人同意的情況下經過處理，請聯絡 TeamCP。確認後，我們會刪除自己持有的資料並說明如何向外部服務商提出請求。"
+      ]
+    },
+    {
+      "id": "updates",
+      "title": "12. 安全措施與政策變更",
+      "paragraphs": [
+        "我們將遊戲紀錄保存在 App 專用空間，並以加密連線傳送問題回報。功能、SDK 或資料處理方式改變時，我們會更新本頁及日期。若各語言版本有差異，請聯絡 TeamCP。"
+      ]
+    }
+  ]
+}

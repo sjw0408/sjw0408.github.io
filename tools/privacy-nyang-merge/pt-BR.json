@@ -1,0 +1,127 @@
+{
+  "language": "pt-BR",
+  "title": "Política de Privacidade de Nyang Merge",
+  "description": "Armazenamento, rankings, backups, anúncios, relatos e exclusão de dados no Nyang Merge para Android e iOS.",
+  "back": "Informações de Nyang Merge",
+  "date": "Última atualização em 6 de dezembro de 2026",
+  "version": "Aplica-se à versão 1.0.0",
+  "contents": "Conteúdo",
+  "languageLabel": "Idioma",
+  "resources": "Políticas de terceiros e direitos de privacidade",
+  "contact": "Contato de privacidade",
+  "summary": "Você pode jogar sem se cadastrar. O progresso é salvo no dispositivo. Você pode usar os rankings ao entrar no Google Play Games no Android ou no Apple Game Center no iOS. Esta política também explica os anúncios, os relatos de problemas e como excluir dados.",
+  "links": [
+    "Política de privacidade da Unity e exercício de direitos",
+    "Redefinir ou excluir o ID de publicidade do Android",
+    "Gerenciar backups do Android",
+    "Política de Privacidade do Google",
+    "Excluir dados do Google Play Games",
+    "Apple Game Center e privacidade",
+    "Gerenciar backups do iCloud",
+    "Gerenciar o rastreamento no iOS",
+    "Apagar um app no iPhone ou iPad",
+    "Contatar a Apple sobre privacidade"
+  ],
+  "deviceStorage": "Armazenamento no dispositivo. O Android e o iOS guardam registros e ajustes no espaço privado do app. Esses dados só são enviados a servidores da TeamCP nas situações descritas nesta política.",
+  "deviceDeletion": "Para remover os registros locais, siga as instruções da seção 9 para limpar os dados no Android ou apagar o app no iOS.",
+  "sections": [
+    {
+      "id": "scope",
+      "title": "1. Abrangência e responsável",
+      "paragraphs": [
+        "A TeamCP opera Nyang Merge (냥이 합치기, com.teamcp.nyangmerge) no Android e no iOS. O jogo não tem cadastro de conta, servidor da TeamCP para receber registros de partidas, chat ou compras no app. Usamos seu endereço de e-mail e sua mensagem de suporte para responder.",
+        "No Android, o app usa permissões de internet e estado da rede, vibração e ID de publicidade (AD_ID). Os SDKs de anúncios do Android podem incluir APIs de atribuição e Topics, além das permissões WAKE_LOCK, RECEIVE_BOOT_COMPLETED e FOREGROUND_SERVICE."
+      ]
+    },
+    {
+      "id": "local",
+      "title": "2. Informações armazenadas no dispositivo",
+      "paragraphs": [
+        "Guardamos a melhor pontuação, Churu, progresso de trajes e da coleção, metas diárias, registros para evitar recompensas duplicadas e preferências de som, vibração, idioma e anúncios. Podemos guardar e reenviar até 50 relatos que você escolheu enviar se o servidor ainda não os recebeu.",
+        "O jogo não tem um recurso próprio de salvamento na nuvem para sincronizar o progresso. A seção 4 explica os backups do sistema operacional.",
+        "O jogo registra eventos recentes no dispositivo. Você pode anexá-los a um relato, conforme a seção 7."
+      ]
+    },
+    {
+      "id": "play-games",
+      "title": "3. Google Play Games e Game Center",
+      "paragraphs": [
+        "No Android, o app tenta iniciar sessão no Google Play Games. Ao terminar uma partida com a sessão iniciada, o jogo pode enviar sua melhor pontuação ao ranking do Google. O Google trata o nome do perfil e a pontuação e pode exibi-los no ranking.",
+        "No iOS, se você tiver iniciado sessão no Game Center, o jogo pode enviar sua pontuação ao ranking do Game Center da Apple e exibir a classificação. A Apple trata as informações do perfil e do ranking do Game Center, que outros jogadores podem ver conforme seus ajustes de compartilhamento. Você pode jogar sem iniciar sessão."
+      ]
+    },
+    {
+      "id": "backup",
+      "title": "4. Backups no Android e no iOS",
+      "paragraphs": [
+        "Conforme os ajustes do dispositivo, o Android pode usar o backup do Google ou a transferência entre dispositivos. Registros do jogo, ajustes e relatos pendentes podem ser incluídos no backup.",
+        "No iOS, os ajustes podem incluir dados do app em um backup do iCloud ou do computador. Restaurar um backup existente pode trazer os registros de volta. A TeamCP não tem acesso direto aos backups do dispositivo."
+      ]
+    },
+    {
+      "id": "ads",
+      "title": "5. Anúncios e dados tratados pelos serviços de publicidade",
+      "paragraphs": [
+        "No Android, o Unity LevelPlay e o Unity Ads podem exibir banners, anúncios de tela cheia com limites de frequência e intervalo e anúncios recompensados opcionais. Você pode jogar sem assistir a anúncios recompensados.",
+        "Os serviços de publicidade do Android podem tratar identificadores como o ID de publicidade do Google e o ID de conjunto de apps, endereço IP e região aproximada, dados do dispositivo, sistema, idioma e rede, impressões, cliques, diagnósticos e presença de algumas lojas de apps. As finalidades são exibir e medir anúncios, evitar fraudes e personalizar anúncios com consentimento. A TeamCP consulta estatísticas agregadas de receita e impressões.",
+        "No iOS, o jogo pode exibir um banner próprio que divulga produtos da TeamCP."
+      ]
+    },
+    {
+      "id": "choices",
+      "title": "6. Ajustes de anúncios e rastreamento",
+      "paragraphs": [
+        "No Android, o jogo pergunta sobre anúncios personalizados na primeira abertura e inicializa o SDK de publicidade após sua escolha. Se você recusar, ele envia a recusa da personalização e um sinal de não venda nem compartilhamento. Você pode rever a escolha nos ajustes do jogo e redefinir ou excluir o ID de publicidade nos ajustes de privacidade do Android.",
+        "No iOS, use Ajustes > Privacidade e Segurança > Rastreamento para controlar a permissão de transparência no rastreamento de apps (ATT) da Apple. Você pode jogar com o rastreamento desativado. Sem permissão, o iOS não fornece um identificador de publicidade (IDFA) utilizável. O identificador de fornecedor (IDFV) é outro identificador que o iOS fornece para apps do mesmo fornecedor."
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "7. Relatos de problemas",
+      "paragraphs": [
+        "O relato é enviado quando você concorda com o envio nos ajustes e toca em Enviar. Ele inclui a mensagem (até 2.000 caracteres), o tipo de consulta, nome e versão do app, tela, idioma, modelo do dispositivo, versão do Android ou iOS e um número aleatório. Se você optar por anexar a atividade recente, até 6.000 caracteres de eventos, como mudanças de tela, pontuações, resultados de anúncios e erros, serão enviados.",
+        "O formulário não inclui automaticamente ID de publicidade, dados de conta ou do perfil de ranking, nem localização. Evite nomes e dados de contato na mensagem. Os relatos são enviados por HTTPS ao servidor da TeamCP hospedado pela Cafe24 na República da Coreia. O servidor e a hospedagem podem registrar seu IP. Usamos os relatos para resolver problemas e responder a consultas e os guardamos por 90 dias após o recebimento ou até um pedido anterior de exclusão."
+      ]
+    },
+    {
+      "id": "providers",
+      "title": "8. Serviços de terceiros e tratamento internacional",
+      "paragraphs": [
+        "O Google Play Games, os backups do Android, os serviços de publicidade do Google e da Unity no Android e o Apple Game Center e iCloud no iOS seguem as políticas dos respectivos fornecedores. Os dados podem ser tratados fora do seu país. Consulte as políticas a seguir para saber onde ocorre o tratamento e quais medidas de proteção são aplicadas.",
+        "A TeamCP não vende informações pessoais. Algumas leis locais podem classificar parte do tratamento publicitário como venda ou compartilhamento. Você pode solicitar a recusa ou exercer seus direitos junto ao fornecedor correspondente."
+      ]
+    },
+    {
+      "id": "delete-data",
+      "title": "9. Exclusão e retenção",
+      "items": [
+        "No Android, desinstale o app ou limpe seus dados em Configurações > Apps > Nyang Merge > Armazenamento. Gerencie os backups do Google separadamente nas configurações de backup do Android. Para registros do Play Games, use o procedimento de exclusão de dados de jogos do Google Play Games.",
+        "No iOS, mantenha o app pressionado na Tela de Início, escolha Remover App e depois Apagar App. Isso apaga o progresso local, ajustes e relatos pendentes. Se os dados estiverem em um backup do iCloud, use os ajustes de armazenamento e backup do iCloud para desativar e apagar o backup do app. Gerencie separadamente os backups do computador.",
+        "Para solicitar a exclusão de registros do Game Center, use o canal de privacidade da Apple. A Apple gerencia esses registros separadamente do app no dispositivo.",
+        "Peça a exclusão dos registros já armazenados ao fornecedor de publicidade. Para registros da Unity, use o procedimento de direitos da política da Unity ou o ícone de privacidade do anúncio, quando disponível. Apagar o app ou alterar a configuração de rastreamento não envia um pedido de exclusão aos fornecedores.",
+        "Para excluir um relato enviado, escreva para teamcp.channel@gmail.com com a data e o modelo do dispositivo ou o número do relato. Guardamos e-mails de suporte pelo tempo necessário após responder. Serviços externos seguem suas próprias políticas de retenção."
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "10. Seus direitos",
+      "paragraphs": [
+        "Dependendo de onde mora, você pode ter o direito de acessar, corrigir ou excluir dados, limitar o tratamento, retirar o consentimento, recusar a venda ou o compartilhamento ou reclamar a uma autoridade. Envie solicitações sobre relatos e suporte à TeamCP e solicitações sobre dados administrados pelo Google, Apple ou um fornecedor de publicidade ao respectivo fornecedor."
+      ]
+    },
+    {
+      "id": "young-users",
+      "title": "11. Crianças e responsáveis",
+      "paragraphs": [
+        "O jogo não é destinado principalmente a crianças e não verifica a idade nem o consentimento do responsável. Se você acreditar que dados de uma criança foram tratados sem o consentimento do responsável, fale com a TeamCP. Após a verificação, excluiremos os dados que mantemos e explicaremos como solicitar a exclusão ao fornecedor externo."
+      ]
+    },
+    {
+      "id": "updates",
+      "title": "12. Segurança e alterações",
+      "paragraphs": [
+        "Guardamos os registros no espaço privado do app e enviamos relatos por conexão criptografada. Quando as funções, os SDKs ou o tratamento de dados mudarem, atualizaremos esta página e sua data. Entre em contato com a TeamCP se houver diferenças entre os idiomas."
+      ]
+    }
+  ]
+}

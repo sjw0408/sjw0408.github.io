@@ -59,6 +59,7 @@
   },
   "nyang-merge": {
    "pgs": "Play 게임즈 프로필 이름(플레이어 이름)과 리더보드 최고 점수",
+   "pgs_why": "로그인과 리더보드 제공",
    "pgs_refuse": "Play 게임즈에 로그인하지 않으면 전송되지 않으며 게임 전체를 이용할 수 있습니다. 이 경우 리더보드 기록이 남지 않습니다.",
    "backup": true,
    "report": true
@@ -882,8 +883,38 @@
   "nyang-merge": {
    "en": [
     "Play Games profile name (player name) and leaderboard best score",
-    null,
-    "Nothing is sent if you do not sign in to Play Games, and you can use the whole game. In that case no leaderboard records are kept."
+    "Sign-in and leaderboards",
+    "You can play without signing in to Play Games. If you do, the game does not submit a score."
+   ],
+   "ja": [
+    "Play ゲームのプロフィール名（プレイヤー名）とリーダーボードの最高スコア",
+    "サインインとランキングの提供",
+    "Play ゲームにサインインせずにプレイすることもできます。その場合、スコアは送信されません。"
+   ],
+   "es": [
+    "Nombre de perfil en Play Juegos y mejor puntuación de la clasificación",
+    "Inicio de sesión y clasificaciones",
+    "Puedes jugar sin iniciar sesión en Play Juegos. En ese caso, el juego no envía la puntuación."
+   ],
+   "pt-br": [
+    "Nome de perfil no Play Games e melhor pontuação do ranking",
+    "Início de sessão e rankings",
+    "Você pode jogar sem entrar no Play Games. Nesse caso, o jogo não envia a pontuação."
+   ],
+   "zh-tw": [
+    "Play 遊戲個人檔案名稱與排行榜最高分數",
+    "提供登入與排行榜",
+    "您無須登入 Play 遊戲即可遊玩。未登入時，遊戲不會提交分數。"
+   ],
+   "de": [
+    "Play-Spiele-Profilname und höchster Punktestand in der Rangliste",
+    "Anmeldung und Ranglisten",
+    "Du kannst ohne Anmeldung bei Play Spiele spielen. In diesem Fall übermittelt das Spiel keinen Punktestand."
+   ],
+   "fr": [
+    "Nom de profil Play Jeux et meilleur score au classement",
+    "Connexion et classements",
+    "Vous pouvez jouer sans vous connecter à Play Jeux. Dans ce cas, le jeu ne transmet pas de score."
    ]
   },
   "dead-frequency": {
