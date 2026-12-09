@@ -1,0 +1,47 @@
+/* designtaste 시안: 사이트 자체 시스템(보라 계열, 둥근 카드)을 기준으로 유지하고 위계·리듬만 손봄 */
+.hero-copy h1 .accent{color:#6946be}
+.hero-copy p{font-size:18px;max-width:420px;color:#3f3258}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero .button.ghost{background:transparent;color:#372457;border:1.5px solid #9c89b9}
+.hero .button{min-height:52px;padding:0 22px;font-size:15px}
+/* 타일: 이모지(🎮)만 OS 글꼴이라 나머지 3개와 톤이 달랐음 -> 같은 CSS 도형 아이콘으로 통일 */
+.tile.games .tile-icon{font-size:0}
+.tile.games .tile-icon::before{content:"";width:22px;height:14px;border-radius:7px;background:#6946be;box-shadow:inset 5px 0 0 -2px #fff,inset -5px 0 0 -2px #e9d9ff}
+.tile{min-height:96px}
+.tile strong{font-size:17px}
+/* 카드: 아이콘 키우고 설명 가독성 확보 */
+.game{min-height:96px;padding:14px 16px;gap:16px}
+.game-icon{width:64px;height:64px;border-radius:16px}
+.game-copy strong{font-size:18px}
+.game-copy small{font-size:14px;color:#4a4260}
+.game:hover,.tile:hover{box-shadow:0 8px 22px #6542a31f}
+/* 섹션 리듬: 큰 구획 사이 간격 확대, 제목에 보라 막대 */
+section[aria-labelledby]{margin-top:56px}
+.section-head h2{display:flex;align-items:center;gap:12px;font-size:30px}
+.section-head h2::before{content:"";width:6px;height:26px;border-radius:3px;background:#6946be}
+.home-books,.home-apps{margin-top:56px}
+/* 책: 표지 키우고 주 구매처 1개만 강조, 나머지는 보조 버튼 */
+.featured-book{grid-template-columns:clamp(96px,22%,150px) minmax(0,1fr);gap:22px;padding:22px}
+.featured-book .book-title{font-size:22px}
+.featured-book .item-actions a:nth-child(2){background:#f7f1ff;color:#513492;border:1px solid #9c89b9}
+.footer{margin-top:20px}
+@media(max-width:560px){
+ .hero-actions .button{flex:1 1 140px;justify-content:center}
+ .tile small{font-size:12px}
+ .game-icon{width:56px;height:56px}
+ .section-head h2{font-size:24px}
+ .section-head h2::before{height:20px}
+ section[aria-labelledby],.home-books,.home-apps{margin-top:40px}
+ .featured-book{grid-template-columns:84px minmax(0,1fr);gap:14px;padding:15px}
+}
+@media(prefers-color-scheme:dark){
+ .hero-copy h1 .accent{color:#c5a2ff}
+ .hero-copy p{color:var(--muted)}
+ .hero .button.ghost{color:#eedfff;border-color:#9c83ba}
+ .game-copy small{color:var(--muted)}
+ .section-head h2::before{background:#c5a2ff}
+ .featured-book .item-actions a:nth-child(2){background:#382851;color:#eedfff;border-color:#9c83ba}
+ .tile.games .tile-icon::before{background:#c5a2ff}
+}
+.hero .button{white-space:nowrap}
+@media(max-width:560px){.hero-actions .button{flex:1 1 auto;padding:0 16px;gap:10px}.hero-actions .button.ghost{flex:0 0 auto}}
