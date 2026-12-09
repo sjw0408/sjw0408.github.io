@@ -129,7 +129,7 @@ small{font-size:13px;line-height:1.4;color:var(--muted)}
 .book-title{overflow-wrap:anywhere}
 .book-copy{display:flex;flex:1;flex-direction:column;min-width:0}
 .book-card .primary-action{justify-content:center;padding-inline:11px}
-.home-books{margin-top:28px}
+.home-books,.home-apps{margin-top:28px}
 .featured-book{display:grid;grid-template-columns:clamp(54px,20%,112px) minmax(0,1fr);align-items:start;gap:12px}
 .featured-book .cover{margin:0}
 .contact{margin-bottom:29px}
