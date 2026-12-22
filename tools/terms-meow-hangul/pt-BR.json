@@ -1,0 +1,147 @@
+{
+  "language": "pt-BR",
+  "title": "Termos de Uso do Meow Hangul",
+  "description": "Estes são os Termos de Uso do aplicativo de aprendizado de coreano Meow Hangul.",
+  "date": "Data de vigência: 23 de dezembro de 2026",
+  "contents": "Índice",
+  "privacy": "Política de Privacidade",
+  "contact": "Contato",
+  "sections": [
+    {
+      "title": "Artigo 1 (Objetivo)",
+      "paragraphs": [
+        "Estes Termos têm como objetivo estabelecer os direitos e deveres, bem como as responsabilidades, entre a TeamCP e o usuário, em relação ao uso do aplicativo de aprendizado de coreano “Meow Hangul” (doravante, o “serviço”)."
+      ],
+      "items": []
+    },
+    {
+      "title": "Artigo 2 (Informações do operador)",
+      "paragraphs": [],
+      "items": [
+        "O operador é a TeamCP.",
+        "As dúvidas podem ser enviadas para o seguinte e-mail."
+      ]
+    },
+    {
+      "title": "Artigo 3 (Público-alvo)",
+      "paragraphs": [],
+      "items": [
+        "O serviço é destinado a pessoas com 14 anos ou mais.",
+        "Na primeira execução, será verificado se o usuário tem 14 anos ou mais.",
+        "Se tiver menos de 14 anos, não será possível iniciar o estudo."
+      ]
+    },
+    {
+      "title": "Artigo 4 (Cadastro de usuário etc.)",
+      "paragraphs": [],
+      "items": [
+        "O serviço não exige cadastro nem login.",
+        "Os registros de estudo são salvos apenas no dispositivo do usuário.",
+        "Se o app for excluído ou se o dispositivo for trocado, os registros de estudo podem ser perdidos.",
+        "Como a TeamCP não mantém os registros de estudo separadamente, não é possível restaurar registros perdidos."
+      ]
+    },
+    {
+      "title": "Artigo 5 (Conteúdo do serviço)",
+      "paragraphs": [],
+      "items": [
+        "O serviço é um aplicativo para aprendizado de coreano.",
+        "O serviço não garante aprovação em exames nem melhora de desempenho.",
+        "Os resultados do estudo podem variar de acordo com o método de estudo e a situação do usuário."
+      ]
+    },
+    {
+      "title": "Artigo 6 (Anúncios)",
+      "paragraphs": [],
+      "items": [
+        "O serviço é fornecido gratuitamente.",
+        "Pode haver anúncios de banner exibidos na parte inferior.",
+        "Pode haver anúncios premiados exibidos apenas quando o usuário optar por vê-los.",
+        "Se o usuário assistir ao anúncio premiado até o fim, serão fornecidas 12 questões de Prática extra.",
+        "Se não houver anúncios ou se a veiculação de anúncios falhar, talvez não seja possível usar anúncios premiados."
+      ]
+    },
+    {
+      "title": "Artigo 7 (Compras dentro do app)",
+      "paragraphs": [],
+      "items": [
+        "A versão do Google Play não tem compras dentro do app.",
+        "As versões da ONE store e da Apple App Store podem ter o produto “Remover anúncios”.",
+        "O produto “Remover anúncios” é um produto de uso contínuo após uma única compra. Se você reinstalar o app, pode restaurá-lo com “Restaurar compras”.",
+        "O preço é exibido na tela de compra.",
+        "O pagamento e o reembolso seguem os procedimentos de cada loja.",
+        "O direito de arrependimento e os direitos de reembolso garantidos por lei não são limitados por estes Termos."
+      ]
+    },
+    {
+      "title": "Artigo 8 (Uso do microfone)",
+      "paragraphs": [],
+      "items": [
+        "O microfone é usado apenas no recurso “Ouvir e repetir”.",
+        "O microfone só é usado quando o usuário toca em gravar.",
+        "A gravação não sai do dispositivo.",
+        "O tratamento de dados pessoais relacionado ao uso do microfone segue uma Política de Privacidade separada."
+      ]
+    },
+    {
+      "title": "Artigo 9 (Relato de erros)",
+      "paragraphs": [],
+      "items": [
+        "Os relatos de erros só são enviados quando o próprio usuário os envia.",
+        "Não enviamos informações de relato de erros que o usuário não tenha enviado."
+      ]
+    },
+    {
+      "title": "Artigo 10 (Direitos)",
+      "paragraphs": [],
+      "items": [
+        "Os direitos sobre as imagens, áudios e questões incluídos no serviço pertencem à TeamCP ou ao titular legítimo dos direitos.",
+        "O usuário só pode usá-los para estudo pessoal.",
+        "Não é permitido copiar ou redistribuir sem autorização nem adulterar o app."
+      ]
+    },
+    {
+      "title": "Artigo 11 (Alteração e encerramento do serviço)",
+      "paragraphs": [],
+      "items": [
+        "A TeamCP pode alterar o conteúdo do serviço ou encerrá-lo.",
+        "Pode alterar estes Termos.",
+        "Nesse caso, avisará no app ou na página dos Termos com pelo menos 7 dias de antecedência da aplicação.",
+        "Alterações desfavoráveis ao usuário e o encerramento do serviço serão comunicados com pelo menos 30 dias de antecedência."
+      ]
+    },
+    {
+      "title": "Artigo 12 (Responsabilidade)",
+      "paragraphs": [],
+      "items": [
+        "A TeamCP se esforça para fornecer o serviço de forma estável.",
+        "Se o usuário sofrer danos por dolo ou negligência da TeamCP, ela responderá de acordo com as leis aplicáveis."
+      ]
+    },
+    {
+      "title": "Artigo 13 (Dados pessoais)",
+      "paragraphs": [],
+      "items": [
+        "As questões relativas ao tratamento de dados pessoais seguem uma Política de Privacidade separada.",
+        "A Política de Privacidade pode ser consultada no serviço."
+      ]
+    },
+    {
+      "title": "Artigo 14 (Lei aplicável e disputas)",
+      "paragraphs": [],
+      "items": [
+        "Estes Termos são regidos pelas leis da República da Coreia.",
+        "Os direitos previstos nas leis de proteção ao consumidor do país em que o usuário reside permanecem assegurados.",
+        "Se surgir uma disputa, ela será resolvida de acordo com as leis aplicáveis."
+      ]
+    },
+    {
+      "title": "Artigo 15 (Outras disposições)",
+      "paragraphs": [],
+      "items": [
+        "Os casos não previstos nestes Termos seguirão as leis aplicáveis e as práticas comerciais gerais.",
+        "As dúvidas relacionadas ao uso do serviço podem ser enviadas para o e-mail indicado no Artigo 2."
+      ]
+    }
+  ]
+}

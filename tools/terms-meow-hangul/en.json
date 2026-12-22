@@ -1,0 +1,147 @@
+{
+  "language": "en",
+  "title": "Meow Hangul Terms of Use",
+  "description": "These Terms of Use govern the Meow Hangul Korean learning app.",
+  "date": "Effective Date: December 23, 2026",
+  "contents": "Contents",
+  "privacy": "Privacy Policy",
+  "contact": "Contact",
+  "sections": [
+    {
+      "title": "Article 1 (Purpose)",
+      "paragraphs": [
+        "These Terms are intended to set out the rights, obligations, and responsibilities between TeamCP and users in connection with the use of the Korean learning app \"Meow Hangul\" (the \"Service\")."
+      ],
+      "items": []
+    },
+    {
+      "title": "Article 2 (Operator Information)",
+      "paragraphs": [],
+      "items": [
+        "The operator is TeamCP.",
+        "You may send inquiries to the following email address."
+      ]
+    },
+    {
+      "title": "Article 3 (Eligibility)",
+      "paragraphs": [],
+      "items": [
+        "The Service is for users who are at least 14 years old.",
+        "At first launch, we check whether you are at least 14 years old.",
+        "If you are under 14 years old, you cannot start learning."
+      ]
+    },
+    {
+      "title": "Article 4 (Membership Registration, etc.)",
+      "paragraphs": [],
+      "items": [
+        "The Service does not require membership registration or login.",
+        "Learning records are stored only on your device.",
+        "If you delete the app or change devices, your learning records may be lost.",
+        "Because TeamCP does not separately store learning records, we cannot restore lost records."
+      ]
+    },
+    {
+      "title": "Article 5 (Content of the Service)",
+      "paragraphs": [],
+      "items": [
+        "The Service is an app for learning Korean.",
+        "The Service does not guarantee passing any test or improving your skills.",
+        "Learning results may vary depending on your study method and circumstances."
+      ]
+    },
+    {
+      "title": "Article 6 (Advertisements)",
+      "paragraphs": [],
+      "items": [
+        "The Service is provided free of charge.",
+        "Banner ads may be displayed at the bottom of the screen.",
+        "There may be rewarded ads that you can watch only when you choose to.",
+        "If you watch a rewarded ad to completion, 12 extra practice questions will be provided.",
+        "If there are no ads or ad delivery fails, rewarded ads may not be available."
+      ]
+    },
+    {
+      "title": "Article 7 (In-App Purchases)",
+      "paragraphs": [],
+      "items": [
+        "The Google Play version does not have in-app purchases.",
+        "The ONE store version and the Apple App Store version may offer the \"Remove Ads\" product.",
+        "\"Remove Ads\" is a product you can use continuously after a one-time purchase. If you reinstall the app, you can restore it with \"Restore Purchases.\"",
+        "The price is shown on the purchase screen.",
+        "Payment and refunds follow each store's procedures.",
+        "The statutory right to withdraw from a purchase and the refund rights guaranteed by law are not limited by these Terms."
+      ]
+    },
+    {
+      "title": "Article 8 (Microphone Use)",
+      "paragraphs": [],
+      "items": [
+        "The microphone is used only for the \"Listen and Repeat\" feature.",
+        "The microphone is used only when you press record.",
+        "Recordings do not leave the device.",
+        "Personal data processing related to microphone use is governed by the separate Privacy Policy."
+      ]
+    },
+    {
+      "title": "Article 9 (Error Reports)",
+      "paragraphs": [],
+      "items": [
+        "Error reports are transmitted only when you send them yourself.",
+        "We do not transmit error report information that you did not send."
+      ]
+    },
+    {
+      "title": "Article 10 (Rights)",
+      "paragraphs": [],
+      "items": [
+        "The rights to the images, audio, and questions included in the Service belong to TeamCP or the legitimate rights holder.",
+        "You may use them only for your personal learning purposes.",
+        "Unauthorized copying, unauthorized redistribution, and tampering with the app are not permitted."
+      ]
+    },
+    {
+      "title": "Article 11 (Changes to and Termination of the Service)",
+      "paragraphs": [],
+      "items": [
+        "TeamCP may change the content of the Service or terminate it.",
+        "TeamCP may amend these Terms.",
+        "In such cases, we will notify users through the app or the Terms page at least 7 days before the change takes effect.",
+        "For changes that are unfavorable to users and for termination of the Service, we will notify users at least 30 days in advance."
+      ]
+    },
+    {
+      "title": "Article 12 (Liability)",
+      "paragraphs": [],
+      "items": [
+        "TeamCP strives to provide the Service reliably.",
+        "If damage is caused to you by TeamCP's intent or negligence, TeamCP will be liable in accordance with applicable laws."
+      ]
+    },
+    {
+      "title": "Article 13 (Personal Information)",
+      "paragraphs": [],
+      "items": [
+        "Matters concerning the processing of personal information are governed by the separate Privacy Policy.",
+        "You can review the Privacy Policy in the Service."
+      ]
+    },
+    {
+      "title": "Article 14 (Governing Law and Disputes)",
+      "paragraphs": [],
+      "items": [
+        "These Terms are governed by the laws of the Republic of Korea.",
+        "The rights provided by the consumer protection laws of the country where you live remain in effect.",
+        "If a dispute arises, it will be resolved in accordance with applicable laws."
+      ]
+    },
+    {
+      "title": "Article 15 (Miscellaneous)",
+      "paragraphs": [],
+      "items": [
+        "Matters not specified in these Terms will be governed by applicable laws and general commercial practice.",
+        "You may send inquiries related to the use of the Service to the email address in Article 2."
+      ]
+    }
+  ]
+}
