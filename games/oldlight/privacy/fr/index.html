@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101318">
   <meta name="description" content="Aucune inscription n&#x27;est nécessaire. Les photos sont traitées sur votre appareil et ne sont pas envoyées aux serveurs de TeamCP. Les services publicitaires traitent les informations de l&#x27;appareil nécessaires à la publicité. Les différences entre Android et iPhone/iPad sont indiquées séparément.">
-  <meta name="policy-revision" content="2026-12-23-v5">
+  <meta name="policy-revision" content="2026-12-25-v6">
   <title>Vieille Lumière: Argentique — Politique de confidentialité</title>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Vieille Lumière: Argentique — Politique de confidentialité">
@@ -81,7 +81,7 @@
   <main>
     <a class="back" href="/apps/">← Applications TeamCP</a>
     <nav class="languages" aria-label="Language">
-      <a href="/games/oldlight/privacy/" lang="ko" hreflang="ko">한국어</a>
+      <a href="/games/oldlight/privacy/?lang=ko" lang="ko" hreflang="ko">한국어</a>
       <a href="/games/oldlight/privacy/en/" lang="en" hreflang="en">English</a>
       <a href="/games/oldlight/privacy/ja/" lang="ja" hreflang="ja">日本語</a>
       <a href="/games/oldlight/privacy/es/" lang="es" hreflang="es">Español</a>
@@ -91,7 +91,7 @@
       <a href="/games/oldlight/privacy/fr/" lang="fr" hreflang="fr" aria-current="page">Français</a>
     </nav>
     <h1>Vieille Lumière: Argentique — Politique de confidentialité</h1>
-    <p class="effective">En vigueur et mise à jour : 2026-12-24 · Application : com.teamcp.oldlight (Android, iOS/iPadOS)</p>
+    <p class="effective">En vigueur et mise à jour : 2026-12-25 · Application : com.teamcp.oldlight (Android, iOS/iPadOS)</p>
     <p class="notice">Aucune inscription n'est nécessaire. Les photos sont traitées sur votre appareil et ne sont pas envoyées aux serveurs de TeamCP. Les services publicitaires traitent les informations de l'appareil nécessaires à la publicité. Les différences entre Android et iPhone/iPad sont indiquées séparément.</p>
     <nav class="contents" aria-label="Sommaire">
       <h2>Sommaire</h2>
@@ -133,12 +133,12 @@
     </section>
     <section data-item="5" aria-labelledby="s5">
       <h2 id="s5">5. Signalements et demandes (seulement quand vous les envoyez)</h2>
-      <p>Le contenu sert uniquement à traiter votre demande et à corriger les erreurs. N'écrivez pas de données personnelles, comme votre nom ou vos coordonnées, dans la description. Il n'est pas possible de joindre des photos ou des images d'écran.</p>
+      <p>Le contenu sert uniquement à traiter votre demande et à corriger les erreurs. N'écrivez pas de données personnelles, comme votre nom ou vos coordonnées, dans la description. L'application ne joint pas automatiquement de photos ni d'images d'écran.</p>
       <p class="platform" data-os="and"><strong>Android</strong> — Le nom et la version de l'application, l'écran concerné, la langue, le modèle de l'appareil, la catégorie choisie, votre description et un numéro aléatoire créé pour chaque signalement sont envoyés de manière chiffrée à un serveur de signalement exploité par TeamCP (hébergement : Cafe24, République de Corée). L'identifiant publicitaire, le compte et la position ne sont pas inclus. En cas d'échec, le signalement est conservé sur l'appareil et renvoyé pendant que vous utilisez l'application. Le serveur et l'hébergeur peuvent traiter votre adresse IP dans des journaux d'accès lors de la communication.</p>
       <p class="platform" data-os="and"><strong>Android</strong> — Les signalements enregistrés sur le serveur de signalement sont conservés 365 jours à compter de leur réception ; ceux qui ont dépassé ce délai sont supprimés lors de la purge automatique suivante.</p>
       <p class="platform" data-os="and"><strong>Android</strong> — Les notifications internes envoyées à l’opérateur n’incluent pas ce que vous avez écrit ni les informations de votre appareil. Elles ne contiennent que les informations nécessaires pour retrouver le signalement, comme le nom de l’application, la catégorie, la version de l’application et le numéro de signalement.</p>
       <p class="platform" data-os="and"><strong>Android</strong> — Les copies de sauvegarde conservées séparément ne sont pas concernées par l’effacement automatique ci-dessus, donc elles peuvent rester un moment après la suppression d’un signalement du serveur.</p>
-      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — Rien n'est envoyé à un serveur de TeamCP : un écran de rédaction de courriel s'ouvre. Le message contient déjà la catégorie, la version de l'application, la version d'iOS, le modèle de l'appareil, la langue, l'écran et le dernier code d'erreur. Il ne contient ni numéro aléatoire, ni photos, ni identifiant publicitaire, ni position. Il n'est envoyé que si vous touchez « Envoyer » ; TeamCP reçoit alors votre adresse e-mail et le message.</p>
+      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — Rien n'est envoyé à un serveur de TeamCP : un écran de rédaction de courriel s'ouvre. Le message contient déjà la catégorie, la version de l'application, la version d'iOS, le modèle de l'appareil, la langue et le dernier code d'erreur. L'application n'y ajoute ni numéro aléatoire, ni photos, ni identifiant publicitaire, ni position. Ce que vous ajoutez vous-même au courriel est envoyé avec celui-ci. Il n'est envoyé que si vous touchez « Envoyer » ; TeamCP reçoit alors votre adresse e-mail et le message.</p>
     </section>
     <section data-item="6" aria-labelledby="s6">
       <h2 id="s6">6. Publicité</h2>
@@ -149,8 +149,8 @@
       <p class="platform" data-os="and"><strong>Android</strong> — Le menu « Choix de consentement pub » des réglages est toujours affiché pour tous les utilisateurs, et vous pouvez modifier votre choix à tout moment. Lorsque vous le modifiez, les publicités chargées avec l'ancien choix sont abandonnées et rechargées.</p>
       <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — Au premier lancement, l'application affiche d'abord une fenêtre de consentement publicitaire. Vous ne pouvez pas la fermer avant de choisir une réponse, et si vous quittez puis rouvrez l'application sans avoir répondu, elle vous repose la question. Si une réponse est enregistrée, elle ne réapparaît pas. Tant que vous n'avez pas choisi, LevelPlay n'est pas démarré et aucune publicité n'est demandée.</p>
       <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — Que vous choisissiez « Accepter les pubs personnalisées » ou « Pubs non personnalisées seulement », des bannières et des publicités avec récompense peuvent apparaître, et vous pouvez aussi ouvrir des films avec une publicité avec récompense de la même façon. Si vous choisissez « Pubs non personnalisées seulement », les outils publicitaires sont informés que vous ne consentez pas à la publicité personnalisée et reçoivent une valeur d'interdiction de vente (do_not_sell), puis des publicités sont demandées. Dans ce cas aussi, les informations publicitaires indiquées plus haut peuvent être traitées.</p>
-      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — Le menu « Choix de consentement pub » des réglages vous permet de modifier votre choix à tout moment. Lorsque vous le modifiez, le nouveau choix est transmis aux outils publicitaires et les bannières sont à nouveau demandées.</p>
-      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — La demande d'autorisation de suivi n'apparaît qu'aux personnes ayant choisi « Accepter les pubs personnalisées », juste avant la première publicité avec récompense. Si vous choisissez « Pubs non personnalisées seulement », elle n'apparaît pas, et si vous passez plus tard à « Accepter les pubs personnalisées » dans les réglages, elle apparaît juste avant la publicité avec récompense suivante. Des bannières peuvent apparaître avant cette demande. L'identifiant publicitaire (IDFA) n'est disponible que si vous autorisez le suivi. Les publicités personnalisées ne sont demandées que si vous autorisez le suivi. Avant votre réponse à cette demande, ou si vous refusez le suivi, des publicités non personnalisées sont demandées, et la publicité et les fonctions de l'application restent utilisables. Vous pouvez changer ce choix dans Réglages &gt; Confidentialité et sécurité &gt; Suivi.</p>
+      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — Le menu « Choix de consentement pub » des réglages vous permet de modifier votre choix à tout moment. Si ce changement modifie les valeurs transmises aux outils publicitaires, l'application transmet les nouvelles valeurs et demande à nouveau les bannières.</p>
+      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — La demande d'autorisation de suivi n'apparaît qu'aux personnes ayant choisi « Accepter les pubs personnalisées », juste avant la première publicité avec récompense. Si vous choisissez « Pubs non personnalisées seulement », elle n'apparaît pas, et si vous passez plus tard à « Accepter les pubs personnalisées » dans les réglages, elle apparaît juste avant la publicité avec récompense suivante. Des bannières peuvent apparaître avant cette demande. L'identifiant publicitaire (IDFA) n'est disponible que si vous autorisez le suivi. Si vous l'autorisez, les sociétés publicitaires peuvent associer l'identifiant de votre appareil à des informations provenant d'applications et de sites web d'autres sociétés et l'utiliser pour la publicité personnalisée et la mesure publicitaire. Les publicités personnalisées ne sont demandées que si vous autorisez le suivi. Avant votre réponse à cette demande, ou si vous refusez le suivi, des publicités non personnalisées sont demandées, et la publicité et les fonctions de l'application restent utilisables. Vous pouvez changer ce choix dans Réglages &gt; Confidentialité et sécurité &gt; Suivi.</p>
     </section>
     <section data-item="7" aria-labelledby="s7">
       <h2 id="s7">7. Services externes et traitement à l'étranger</h2>
@@ -162,7 +162,7 @@
         <dl>
           <dt>Destinataire</dt><dd>Unity Technologies S.F. — 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, United States (voir la politique de confidentialité d'Unity pour les contacter)</dd>
           <dt>Pays</dt><dd>Les États-Unis et les pays où Unity, ses filiales (dont ironSource, Israël) et ses prestataires ont des installations</dd>
-          <dt>Données transférées</dt><dd>Identifiant publicitaire (selon les réglages de l'appareil), autres identifiants de l'appareil ou de l'application, adresse IP et position approximative, informations sur l'appareil, le système, l'application, la langue et le réseau, demandes, affichages, clics, visionnages et diagnostics publicitaires, et état de votre consentement publicitaire (y compris la valeur d'interdiction de vente en cas de refus)</dd>
+          <dt>Données transférées</dt><dd>Identifiant publicitaire (selon les réglages de l'appareil), autres identifiants de l'appareil ou de l'application, adresse IP et position approximative, informations sur l'appareil, le système, l'application, la langue et le réseau, demandes, affichages, clics, visionnages et diagnostics publicitaires, historique des achats (voir le point 6), et état de votre consentement publicitaire (y compris la valeur d'interdiction de vente en cas de refus)</dd>
           <dt>Moment et moyen</dt><dd>Envoyés directement depuis votre appareil de manière chiffrée au lancement du SDK ou lors des demandes, affichages ou mesures de publicité. LevelPlay ne démarre qu'après que vous avez choisi une réponse dans la fenêtre de consentement. L'état de votre consentement (y compris la valeur d'interdiction de vente en cas de refus) est aussi transmis aux SDK de LevelPlay et d'Unity Ads, qui peuvent le communiquer à des sociétés publicitaires.</dd>
           <dt>Finalité</dt><dd>Diffuser la publicité, limiter la fréquence, mesurer, prévenir la fraude, diagnostiquer les erreurs</dd>
           <dt>Conservation</dt><dd>Unity les conserve le temps nécessaire à ces finalités et exigé par la loi (voir sa politique)</dd>
@@ -212,7 +212,7 @@
         <li>Stockage sur l’appareil : les réglages et enregistrements de l’application sont stockés dans l’espace de stockage privé de l’application, séparé par le système d’exploitation pour chaque application.</li>
         <li>Transmission chiffrée : les signalements d’erreurs Android et les demandes liées à la publicité sont envoyés via des communications chiffrées (HTTPS/TLS). Les signalements envoyés par e-mail depuis un iPhone·iPad suivent la méthode du service de messagerie que vous utilisez.</li>
         <li>Traitement minimal : nous ne demandons pas d’inscription, de mot de passe ni de numéro de téléphone, et nous ne recevons pas vos photos sur les serveurs de TeamCP.</li>
-        <li>Notifications internes : les notifications de signalement n’incluent pas ce que vous avez écrit ni les informations de votre appareil.</li>
+        <li>Notifications internes (Android) : les notifications relatives aux signalements envoyés depuis l’application n’incluent pas ce que vous avez écrit ni les informations de votre appareil.</li>
         <li>Les mesures de sécurité pour les informations traitées par les services publicitaires suivent la politique de ces sociétés.</li>
       </ul>
       <h3>Responsable de la protection des données</h3>
