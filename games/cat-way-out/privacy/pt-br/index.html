@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#fff8ed">
   <meta name="description" content="Como o CatWayOut armazena dados no seu dispositivo, como funcionam os anúncios e o consentimento de anúncios, os relatos de erro e como excluir dados.">
-  <meta name="policy-revision" content="2026-11-19-v1">
+  <meta name="policy-revision" content="2026-12-26-v2">
   <title>Política de privacidade do CatWayOut</title>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
@@ -90,7 +90,7 @@
       <a href="/games/cat-way-out/privacy/fr/" lang="fr" hreflang="fr">Français</a>
     </nav>
     <h1>Política de privacidade do CatWayOut</h1>
-    <p class="effective">Última atualização: 23 de novembro de 2026</p>
+    <p class="effective">Última atualização: 26 de dezembro de 2026</p>
     <p class="notice">Você joga sem cadastro nem login, e seus registros de jogo ficam só no seu dispositivo. Não há compras no app. O serviço de anúncios (Unity LevelPlay + Unity Ads) trata informações do dispositivo e identificadores de publicidade necessários para exibir anúncios; na primeira abertura, o jogo pergunta se você permite anúncios personalizados e não inicia o SDK de anúncios antes da sua escolha. Um relato de erro só é enviado ao servidor de relatos da TeamCP quando você mesmo o envia em Configurações.</p>
     <p class="version">Aplica-se à versão 1.0.0. Atualizamos esta página e a data sempre que os recursos ou a configuração de anúncios mudam.</p>
     <nav class="contents" aria-label="Sumário">
@@ -120,8 +120,8 @@
       <h2 id="local">2. Informações armazenadas no seu dispositivo</h2>
       <p>Essas informações ficam apenas no armazenamento privado do app no Android, para manter seu progresso e suas configurações. Registros de jogo e configurações nunca são enviados a um servidor da TeamCP. Não há salvamento na nuvem, e o backup automático do Android está desativado para este app; por isso, ele não é incluído no backup da sua Conta do Google. O app não contém ferramentas de análise (como o Firebase Analytics) nem relatórios automáticos de falhas.</p>
       <ul>
-        <li>Registros de jogo: maior número de estrelas por fase, total de fases concluídas, uso diário de dicas e um registro das ações e dos respectivos horários</li>
-        <li>Configurações: efeitos sonoros, vibração, idioma e sua escolha sobre anúncios personalizados</li>
+        <li>Registros de jogo: maior número de estrelas por fase, total de fases concluídas, progresso da fase em andamento, uso diário de dicas e dicas disponíveis, contagem da atividade de anúncios e um registro das ações e dos respectivos horários</li>
+        <li>Configurações: música de fundo, efeitos sonoros, vibração, marcas de direção maiores, idioma e sua escolha sobre anúncios personalizados</li>
         <li>Relatos de erro não enviados: um relato que você enviou fica guardado no dispositivo (até 50) até ser aceito pelo servidor e é reenviado</li>
       </ul>
 
@@ -129,13 +129,15 @@
     <section aria-labelledby="ads">
       <h2 id="ads">3. Anúncios e o que os serviços de anúncios tratam</h2>
       <p>O jogo é gratuito e mantido por anúncios. A configuração de anúncios é Unity LevelPlay (mediação de anúncios, Unity Technologies) com Unity Ads. Não inclui AdMob, Firebase nem qualquer SDK de pagamento.</p>
-      <p>Um banner próprio da TeamCP aparece na parte inferior da tela. Depois que você escolher suas preferências de publicidade, um anúncio de banner pronto pode ocupar esse espaço. Tocar no banner próprio abre o site da TeamCP. Anúncios intersticiais podem aparecer entre uma fase concluída e a próxima, com limites de frequência e intervalo. Depois de usar as dicas grátis, você pode optar por assistir a um anúncio premiado até o fim para ganhar uma dica.</p>
+      <p>Um banner próprio da TeamCP aparece na parte inferior da tela. Depois que você escolher suas preferências de publicidade, um anúncio de banner pronto pode ocupar esse espaço. Tocar no banner próprio abre o site da TeamCP. Depois de usar as dicas grátis, você pode optar por assistir a um anúncio premiado até o fim para ganhar três dicas.</p>
       <p>Para carregar e exibir anúncios, os serviços de anúncios podem tratar as seguintes informações.</p>
       <ul>
         <li>Identificadores de publicidade e do SDK, como o ID de publicidade e o ID do conjunto de apps</li>
         <li>Informações do dispositivo, como modelo, sistema operacional, idioma, tela, tipo de rede e operadora</li>
         <li>Endereço IP e a região aproximada obtida a partir dele</li>
         <li>Interações, como impressões e cliques em anúncios, e informações de erro e diagnóstico relacionadas a anúncios</li>
+        <li>Tempo de uso do app</li>
+        <li>Esses serviços podem tratar o histórico de compras para fins como medir o desempenho dos anúncios. Este app não tem recursos de pagamento.</li>
         <li>Algumas informações sobre apps instalados no dispositivo (por exemplo, se há uma loja de apps instalada)</li>
       </ul>
       <p>As finalidades são exibir e medir anúncios, prevenir fraudes (fraude de anúncios) e, se você concordar, exibir anúncios personalizados. O app informa aos serviços de anúncios que não é direcionado a crianças. A TeamCP não recebe informações individuais de usuários coletadas pelos serviços de anúncios; vemos apenas estatísticas agregadas de receita e impressões nos painéis.</p>
@@ -145,7 +147,7 @@
       <p>Sua escolha fica armazenada apenas no dispositivo e é repassada ao serviço de anúncios (Unity LevelPlay) como sinal de consentimento. Escolher “Somente anúncios não personalizados” também envia uma recusa de consentimento nos termos do GDPR e um sinal de não venda (do-not-sell; recusa de venda/compartilhamento) previsto nas leis de alguns estados dos EUA.</p>
       <ul>
         <li>Na primeira abertura, todos os usuários escolhem entre “Permitir anúncios personalizados” e “Somente anúncios não personalizados”. Até você escolher, o SDK de anúncios não é iniciado e nenhuma solicitação de anúncio é enviada. Se você escolher “Somente anúncios não personalizados”, verá a mesma quantidade de anúncios, mas eles não serão personalizados.</li>
-        <li>Você pode escolher de novo a qualquer momento em Configurações &gt; “Consentimento de anúncios”.</li>
+        <li>Você pode escolher de novo a qualquer momento em Configurações &gt; “Rever consentimento de anúncios”.</li>
         <li>Em Configurações do Android &gt; Privacidade &gt; Anúncios, você pode redefinir ou excluir seu ID de publicidade. Quando ele é excluído, uma sequência de zeros é enviada no lugar e não pode ser usada para anúncios personalizados.</li>
         <li>Você pode solicitar acesso, exclusão ou recusa (opt-out) dos dados de anúncios pelo ícone de privacidade no anúncio ou pelo procedimento da política da Unity indicada abaixo.</li>
         <li>Se você desligar a conexão com a internet do dispositivo, nenhuma solicitação de anúncio é feita; o jogo pode ser jogado off-line.</li>
@@ -154,7 +156,7 @@
     </section>
     <section aria-labelledby="reports">
       <h2 id="reports">5. Relatos de erro</h2>
-      <p>Um relato só é enviado quando você escreve uma descrição em Configurações &gt; “Relatar um problema” e toca em enviar. Não há relatos automáticos nem relatórios de falhas. Um relato contém:</p>
+      <p>Um relato só é enviado quando você escreve uma descrição em Configurações &gt; “Relatar erro” e toca em enviar. Não há relatos automáticos nem relatórios de falhas. Um relato contém:</p>
       <ul>
         <li>A descrição que você escreve (até 2.000 caracteres) e o tipo de relato que você escolhe</li>
         <li>Anexado automaticamente: nome e versão do app, nome da tela de onde você fez o relato, idioma do app, nome do modelo do dispositivo e um número de relato aleatório criado para cada relato</li>
@@ -175,7 +177,7 @@
 <div class="xfer-item" id="xfer-ads"><h4>Anúncios — Unity LevelPlay, Unity Ads, ironSource Ads</h4><dl>
 <dt>Destinatário e contato</dt><dd>Unity Technologies (Unity Technologies S.F.) — operadora do Unity LevelPlay, Unity Ads e ironSource Ads<br>Contato: <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a> · 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, United States</dd>
 <dt>Países de destino</dt><dd>Estados Unidos e países onde a Unity tem instalações (incluindo Israel, sede da ironSource) e onde ficam os data centers dos prestadores de serviço usados pela Unity (como o Google Cloud Platform), conforme a política de privacidade da Unity para jogadores e usuários de apps</dd>
-<dt>Dados transferidos</dt><dd>Identificadores de publicidade (ID de publicidade do Google, ID do conjunto de apps etc., na medida permitida pelas configurações do dispositivo), endereço IP e localização aproximada derivada dele, modelo do dispositivo, sistema operacional, versão do app, idioma, informações de rede e informações de solicitação, impressão, clique, visualização completa, erro e diagnóstico de anúncios (detalhes na seção de anúncios desta política)</dd>
+<dt>Dados transferidos</dt><dd>Identificadores de publicidade (ID de publicidade do Google, ID do conjunto de apps etc., na medida permitida pelas configurações do dispositivo), endereço IP e localização aproximada derivada dele, modelo do dispositivo, sistema operacional, versão do app, idioma, informações de rede, informações de solicitação, impressão, clique, visualização completa, erro e diagnóstico de anúncios, tempo de uso do app e histórico de compras (detalhes na seção de anúncios desta política)</dd>
 <dt>Quando e como</dt><dd>Sempre que o SDK de anúncios é inicializado ou solicita, exibe ou mede um anúncio enquanto o app está em uso, enviado diretamente do seu dispositivo aos servidores da Unity pela internet (conexão criptografada)</dd>
 <dt>Finalidade</dt><dd>Mediação e entrega de anúncios, controle de frequência, medição de desempenho, prevenção de fraude, diagnóstico de erros</dd>
 <dt>Período de retenção</dt><dd>A Unity informa que mantém os dados pelo tempo necessário às finalidades do tratamento e que pode mantê-los por mais tempo quando necessário para obrigações legais ou para disputas e investigações (seção 10 da política da Unity, “Retention”). Como a Unity não publica um prazo fixo para dados gerais de anúncios, esta política não indica um prazo próprio.</dd>
@@ -189,7 +191,7 @@
       <h2 id="delete-data">7. Como excluir dados e prazo de retenção</h2>
       <p>Os dados do jogo no dispositivo permanecem até que você os exclua. Os relatos de erro enviados ao servidor são excluídos 90 dias após o recebimento. As informações de anúncios são retidas conforme a política de cada provedor. Os e-mails de suporte não são mantidos por mais tempo que o necessário após a resposta.</p>
       <ul>
-        <li>No dispositivo: desinstale o app ou use Configurações do Android &gt; Apps &gt; CatWayOut &gt; Armazenamento &gt; Limpar dados para excluir todos os dados do jogo, incluindo configurações e relatos não enviados. Os registros de jogo não são mantidos em nenhum servidor da TeamCP.</li>
+        <li>No dispositivo: desinstale o app ou use Configurações do Android &gt; Apps &gt; Gatinhos em fila &gt; Armazenamento &gt; Limpar dados para excluir todos os dados do jogo, incluindo configurações e relatos não enviados. Os registros de jogo não são mantidos em nenhum servidor da TeamCP.</li>
         <li>Relatos enviados: escreva para teamcp.channel@gmail.com informando a data de envio e o modelo do dispositivo (e, se possível, parte do texto), e nós o localizaremos e excluiremos.</li>
         <li>Informações de anúncios: exclua ou redefina seu ID de publicidade e use o procedimento de solicitação da política da Unity. Desinstalar o app, por si só, não exclui informações já tratadas pelos provedores de anúncios.</li>
         <li>Ajuda: escreva para teamcp.channel@gmail.com informando o nome do app e sua solicitação. Não envie senhas nem documentos de identidade. Para dados que a TeamCP não mantém, indicaremos o procedimento do provedor.</li>
@@ -204,14 +206,14 @@
     </section>
     <section aria-labelledby="young-users">
       <h2 id="young-users">9. Crianças e responsáveis</h2>
-      <p>CatWayOut é um jogo de quebra-cabeça em que você guia os gatos para fora do tabuleiro na direção para a qual estão virados. Contém anúncios e não é direcionado a crianças menores de 13 anos. O app informa aos serviços de anúncios que não é direcionado a crianças e não tem verificação de idade nem recurso de consentimento dos pais ou responsáveis.</p>
-      <p>Se você acredita que informações de uma criança menor de 13 anos foram tratadas, entre em contato conosco e explicaremos como excluí-las.</p>
+      <p>CatWayOut é um jogo de quebra-cabeça em que você guia os gatos para fora do tabuleiro na direção para a qual estão virados. Contém anúncios e não é direcionado a crianças menores de 14 anos. O app informa aos serviços de anúncios que não é direcionado a crianças e não tem verificação de idade nem recurso de consentimento dos pais ou responsáveis.</p>
+      <p>Se você acredita que informações de uma criança menor de 14 anos foram tratadas sem o consentimento do representante legal, entre em contato conosco. Após a confirmação, excluiremos sem demora as informações mantidas pela TeamCP e explicaremos como excluir as demais.</p>
 
 
     </section>
     <section aria-labelledby="updates">
       <h2 id="updates">10. Segurança e alterações desta política</h2>
-      <p>Os dados do jogo ficam no armazenamento privado do app no Android, que outros apps não conseguem ler. O tráfego de anúncios e de relatos de erro usa conexões criptografadas (HTTPS).</p>
+      <p>Os dados do jogo ficam no armazenamento próprio do app no Android. No entanto, no Android 10 e em versões anteriores, outros apps com permissão de armazenamento podem conseguir ler o arquivo do registro de jogo. O tráfego de anúncios e de relatos de erro usa conexões criptografadas (HTTPS).</p>
       <p>Se os recursos, os SDKs ou o tratamento de dados mudarem, primeiro atualizamos esta política e sua data, e anunciamos as alterações importantes nesta página. Este documento está disponível em oito idiomas; se você achar que há diferenças entre as traduções, entre em contato conosco. Prevalece a versão em coreano.</p>
 
 

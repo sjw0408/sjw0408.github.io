@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#fff8ed">
   <meta name="description" content="How CatWayOut stores data on your device, how ads and ad consent work, issue reports, and how to delete data.">
-  <meta name="policy-revision" content="2026-11-19-v1">
+  <meta name="policy-revision" content="2026-12-26-v2">
   <title>CatWayOut Privacy Policy</title>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
@@ -90,7 +90,7 @@
       <a href="/games/cat-way-out/privacy/fr/" lang="fr" hreflang="fr">Français</a>
     </nav>
     <h1>CatWayOut Privacy Policy</h1>
-    <p class="effective">Last updated: November 23, 2026</p>
+    <p class="effective">Last updated: December 26, 2026</p>
     <p class="notice">You play without signing up or logging in, and your game records stay on your device. There are no in-app purchases. The ad service (Unity LevelPlay + Unity Ads) processes device information and advertising identifiers needed to deliver ads; on first launch the game asks whether you allow personalized ads and does not start the ad SDK before you choose. An issue report is sent to TeamCP&#39;s report server only when you send one yourself from Settings.</p>
     <p class="version">Applies to version 1.0.0. We update this page and its date whenever features or the ad setup change.</p>
     <nav class="contents" aria-label="Contents">
@@ -120,8 +120,8 @@
       <h2 id="local">2. Information stored on your device</h2>
       <p>This information is kept only in the app&#39;s private Android storage to keep your progress and settings. Game records and settings are never sent to a TeamCP server. There is no cloud save, and Android auto backup is turned off for this app, so it is not included in your Google account backup. The app contains no analytics tools (such as Firebase Analytics) and no automatic crash reporting.</p>
       <ul>
-        <li>Game records: best star rating per level, clear count, daily hint use, and a play log of actions and their times</li>
-        <li>Settings: sound effects, vibration, language and your personalized-ads choice</li>
+        <li>Game records: best star rating per level, clear count, progress in the current level, daily hint use and hints held, ad activity counts, and a play log of actions and their times</li>
+        <li>Settings: background music, sound effects, vibration, larger direction marks, language and your personalized-ads choice</li>
         <li>Unsent issue reports: a report you sent is kept on the device (up to 50) until the server accepts it, then retried</li>
       </ul>
 
@@ -129,13 +129,15 @@
     <section aria-labelledby="ads">
       <h2 id="ads">3. Ads and what the ad services process</h2>
       <p>The game is free and supported by ads. The ad setup is Unity LevelPlay (ad mediation, Unity Technologies) with Unity Ads. It does not include AdMob, Firebase or any payment SDK.</p>
-      <p>A TeamCP house banner appears at the bottom of the screen. Once you choose your ad settings and a banner ad is ready, it can take that spot. Tapping the house banner opens the TeamCP website. Interstitial ads may appear between a cleared level and the next one, with limits on frequency and spacing. After your free hints run out, you can choose to watch a rewarded ad to completion for one hint.</p>
+      <p>A TeamCP house banner appears at the bottom of the screen. Once you choose your ad settings and a banner ad is ready, it can take that spot. Tapping the house banner opens the TeamCP website. After your free hints run out, you can choose to watch a rewarded ad to completion for three hints.</p>
       <p>To load and show ads, the ad services may process the following information.</p>
       <ul>
         <li>Advertising and SDK identifiers such as the advertising ID and app set ID</li>
         <li>Device information such as model, operating system, language, screen, network type and carrier</li>
         <li>IP address and the approximate region derived from it</li>
         <li>Interactions such as ad impressions and clicks, and ad-related error and diagnostic information</li>
+        <li>App usage time</li>
+        <li>These services may process purchase history for purposes such as measuring ad performance. This app has no payment features.</li>
         <li>Some information about apps installed on the device (for example, whether an app store is installed)</li>
       </ul>
       <p>The purposes are showing and measuring ads, preventing fraud (ad fraud), and, if you agree, personalized ads. The app tells the ad services that it is not directed at children. TeamCP does not receive individual user information collected by the ad services; we only see aggregated revenue and impression statistics in the dashboards.</p>
@@ -145,7 +147,7 @@
       <p>Your choice is stored only on the device and passed to the ad service (Unity LevelPlay) as a consent signal. Choosing “Only non-personalized ads” also sends a GDPR consent refusal and a do-not-sell (sale/sharing opt-out) signal under certain U.S. state laws.</p>
       <ul>
         <li>On first launch every user chooses between “Allow personalized ads” and “Only non-personalized ads”. Until you choose, the ad SDK is not started and no ad requests are sent. If you choose non-personalized ads, you see the same number of ads, but they are not personalized.</li>
-        <li>You can choose again at any time in Settings &gt; “Ad consent”.</li>
+        <li>You can choose again at any time in Settings &gt; “Review ad consent”.</li>
         <li>In Android Settings &gt; Privacy &gt; Ads you can reset or delete your advertising ID. When it is deleted, a string of zeros is sent instead and cannot be used for personalized ads.</li>
         <li>You can ask to access, delete or opt out of ad data through the privacy icon in an ad or the procedure in Unity&#39;s policy below.</li>
         <li>If you turn off the internet connection, no ad requests are made; the game can be played offline.</li>
@@ -175,7 +177,7 @@
 <div class="xfer-item" id="xfer-ads"><h4>Ads — Unity LevelPlay, Unity Ads, ironSource Ads</h4><dl>
 <dt>Recipient and contact</dt><dd>Unity Technologies (Unity Technologies S.F.) — operator of Unity LevelPlay, Unity Ads and ironSource Ads<br>Contact: <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a> · 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, United States</dd>
 <dt>Destination countries</dt><dd>The United States, plus countries where Unity has facilities (including Israel, where ironSource is headquartered) and countries with data centers of service providers Unity uses (such as Google Cloud Platform) — as stated in Unity’s Game Player and App User Privacy Policy</dd>
-<dt>Data transferred</dt><dd>Advertising identifiers (Google advertising ID, app set ID, etc., to the extent device settings allow), IP address and approximate location derived from it, device model, operating system, app version, language, network information, and ad request, impression, click, completed-view, error and diagnostic information (details in the ads section of this policy)</dd>
+<dt>Data transferred</dt><dd>Advertising identifiers (Google advertising ID, app set ID, etc., to the extent device settings allow), IP address and approximate location derived from it, device model, operating system, app version, language, network information, and ad request, impression, click, completed-view, error and diagnostic information, app usage time and purchase history (details in the ads section of this policy)</dd>
 <dt>When and how</dt><dd>Each time the ad SDK initializes or requests, shows or measures an ad while the app is running, sent directly from your device to Unity’s servers over the internet (encrypted connection)</dd>
 <dt>Purpose</dt><dd>Ad mediation and delivery, frequency capping, performance measurement, fraud prevention, error diagnosis</dd>
 <dt>Retention period</dt><dd>Unity states that it keeps data for as long as needed for the processing purposes and may keep it longer when needed for legal obligations or for disputes or investigations (Unity policy section 10, “Retention”). Because Unity does not publish a fixed retention period for general ad data, this policy does not state a separate period.</dd>
@@ -189,7 +191,7 @@
       <h2 id="delete-data">7. How to delete data, and retention</h2>
       <p>Game data on the device remains until you delete it. Issue reports sent to the server are deleted 90 days after they are received. Ad information is retained according to each provider&#39;s policy. Support emails are not kept longer than needed after we have answered.</p>
       <ul>
-        <li>On the device: uninstall the app, or use Android Settings &gt; Apps &gt; CatWayOut &gt; Storage &gt; Clear data to delete all game data, including settings and unsent reports. Game records are not kept on any TeamCP server.</li>
+        <li>On the device: uninstall the app, or use Android Settings &gt; Apps &gt; Cat Way Out &gt; Storage &gt; Clear data to delete all game data, including settings and unsent reports. Game records are not kept on any TeamCP server.</li>
         <li>Reports you sent: email teamcp.channel@gmail.com with the date you sent it and your device model (and, if possible, part of the text), and we will find and delete it.</li>
         <li>Ad information: delete or reset your advertising ID and use the request procedure in Unity&#39;s policy. Uninstalling the app alone does not delete information already processed by ad providers.</li>
         <li>Help: email teamcp.channel@gmail.com with the app name and your request. Do not send passwords or ID documents. For data TeamCP does not hold, we will point you to the provider&#39;s procedure.</li>
@@ -204,14 +206,14 @@
     </section>
     <section aria-labelledby="young-users">
       <h2 id="young-users">9. Children and parents</h2>
-      <p>CatWayOut is a puzzle game about guiding cats off the board in the direction they face. It contains ads and is not directed at children under 13. The app tells the ad services that it is not directed at children, and it has no age check or parental consent feature.</p>
-      <p>If you believe information from a child under 13 has been processed, please contact us and we will explain how to delete it.</p>
+      <p>CatWayOut is a puzzle game about guiding cats off the board in the direction they face. It contains ads and is not directed at children under 14. The app tells the ad services that it is not directed at children, and it has no age check or parental consent feature.</p>
+      <p>If you believe information from a child under 14 has been processed without a legal guardian's consent, please contact us. Once confirmed, we will delete the information TeamCP holds without delay and explain how to delete any other information.</p>
 
 
     </section>
     <section aria-labelledby="updates">
       <h2 id="updates">10. Security and changes to this policy</h2>
-      <p>Game data is kept in the app&#39;s private Android storage, which other apps cannot read. Ad and issue-report traffic uses encrypted connections (HTTPS).</p>
+      <p>Game data is kept in the app&#39;s own Android storage. On Android 10 and earlier, however, other apps that have storage permission may be able to read the play log file. Ad and issue-report traffic uses encrypted connections (HTTPS).</p>
       <p>If features, SDKs or processing change, we update this policy and its date first and announce important changes on this page. This document is available in eight languages; if you think the translations differ, please contact us. The Korean version prevails.</p>
 
 

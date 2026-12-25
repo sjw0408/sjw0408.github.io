@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#fff8ed">
   <meta name="description" content="Wie CatWayOut Daten auf deinem Gerät speichert, wie Werbung und Werbeeinwilligung funktionieren, Fehlermeldungen und wie du Daten löschst.">
-  <meta name="policy-revision" content="2026-11-19-v1">
+  <meta name="policy-revision" content="2026-12-26-v2">
   <title>Datenschutzerklärung von CatWayOut</title>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
@@ -90,7 +90,7 @@
       <a href="/games/cat-way-out/privacy/fr/" lang="fr" hreflang="fr">Français</a>
     </nav>
     <h1>Datenschutzerklärung von CatWayOut</h1>
-    <p class="effective">Zuletzt aktualisiert: 23. November 2026</p>
+    <p class="effective">Zuletzt aktualisiert: 26. Dezember 2026</p>
     <p class="notice">Du spielst ohne Registrierung oder Anmeldung, und deine Spielstände bleiben auf deinem Gerät. Es gibt keine In-App-Käufe. Der Werbedienst (Unity LevelPlay + Unity Ads) verarbeitet Geräteinformationen und Werbe-IDs, die für die Auslieferung von Werbung nötig sind; beim ersten Start fragt das Spiel, ob du personalisierte Werbung erlaubst, und startet das Werbe-SDK erst, nachdem du gewählt hast. Eine Fehlermeldung wird nur dann an den Meldungsserver von TeamCP gesendet, wenn du sie selbst in den Einstellungen absendest.</p>
     <p class="version">Gilt für Version 1.0.0. Wenn sich Funktionen oder die Werbeeinbindung ändern, aktualisieren wir diese Seite und ihr Datum.</p>
     <nav class="contents" aria-label="Inhalt">
@@ -120,8 +120,8 @@
       <h2 id="local">2. Auf deinem Gerät gespeicherte Informationen</h2>
       <p>Diese Informationen werden nur im privaten Android-Speicher der App aufbewahrt, um deinen Fortschritt und deine Einstellungen zu erhalten. Spielstände und Einstellungen werden nie an einen Server von TeamCP gesendet. Es gibt keine Cloud-Speicherung, und die automatische Android-Sicherung ist für diese App deaktiviert, daher sind diese Daten nicht in der Sicherung deines Google-Kontos enthalten. Die App enthält keine Analysetools (wie Firebase Analytics) und keine automatische Absturzberichterstattung.</p>
       <ul>
-        <li>Spielstände: beste Sternebewertung je Level, Anzahl der abgeschlossenen Runden, tägliche Nutzung von Hinweisen und ein Spielprotokoll mit Aktionen und Zeitpunkten</li>
-        <li>Einstellungen: Soundeffekte, Vibration, Sprache und deine Wahl zu personalisierter Werbung</li>
+        <li>Spielstände: beste Sternebewertung je Level, Anzahl der abgeschlossenen Runden, Fortschritt im laufenden Level, tägliche Nutzung von Hinweisen und vorhandene Hinweise, Zähler zur Werbenutzung und ein Spielprotokoll mit Aktionen und Zeitpunkten</li>
+        <li>Einstellungen: Hintergrundmusik, Soundeffekte, Vibration, größere Richtungsmarken, Sprache und deine Wahl zu personalisierter Werbung</li>
         <li>Nicht gesendete Fehlermeldungen: Eine von dir abgeschickte Meldung wird auf dem Gerät aufbewahrt (bis zu 50), bis der Server sie annimmt, und erneut gesendet</li>
       </ul>
 
@@ -129,13 +129,15 @@
     <section aria-labelledby="ads">
       <h2 id="ads">3. Werbung und was die Werbedienste verarbeiten</h2>
       <p>Das Spiel ist kostenlos und finanziert sich über Werbung. Die Werbeeinbindung besteht aus Unity LevelPlay (Werbe-Mediation, Unity Technologies) mit Unity Ads. AdMob, Firebase oder ein Zahlungs-SDK sind nicht enthalten.</p>
-      <p>Am unteren Bildschirmrand erscheint ein eigenes Banner von TeamCP. Wenn du deine Werbeauswahl getroffen hast und eine Banneranzeige bereitsteht, kann sie diesen Platz einnehmen. Beim Antippen des eigenen Banners öffnet sich die TeamCP-Website. Zwischen einem abgeschlossenen und dem nächsten Level kann mit begrenzter Häufigkeit und festgelegten Abständen eine Interstitial-Anzeige erscheinen. Sind die kostenlosen Hinweise aufgebraucht, kannst du freiwillig eine Prämienanzeige vollständig ansehen, um einen Hinweis zu erhalten.</p>
+      <p>Am unteren Bildschirmrand erscheint ein eigenes Banner von TeamCP. Wenn du deine Werbeauswahl getroffen hast und eine Banneranzeige bereitsteht, kann sie diesen Platz einnehmen. Beim Antippen des eigenen Banners öffnet sich die TeamCP-Website. Sind die kostenlosen Hinweise aufgebraucht, kannst du freiwillig eine Prämienanzeige vollständig ansehen, um drei Hinweise zu erhalten.</p>
       <p>Um Anzeigen zu laden und anzuzeigen, können die Werbedienste folgende Informationen verarbeiten.</p>
       <ul>
         <li>Werbe- und SDK-Kennungen wie die Werbe-ID und die App-Set-ID</li>
         <li>Geräteinformationen wie Modell, Betriebssystem, Sprache, Bildschirm, Netzwerktyp und Mobilfunkanbieter</li>
         <li>IP-Adresse und die daraus abgeleitete ungefähre Region</li>
         <li>Interaktionen wie Anzeigenimpressionen und -klicks sowie werbebezogene Fehler- und Diagnoseinformationen</li>
+        <li>Nutzungsdauer der App</li>
+        <li>Diese Dienste können den Kaufverlauf verarbeiten, etwa um die Werbeleistung zu messen. Diese App hat keine Zahlungsfunktionen.</li>
         <li>Einige Informationen über auf dem Gerät installierte Apps (zum Beispiel, ob ein App-Store installiert ist)</li>
       </ul>
       <p>Die Zwecke sind die Anzeige und Messung von Werbung, die Verhinderung von Betrug (Werbebetrug) und, wenn du einwilligst, personalisierte Werbung. Die App teilt den Werbediensten mit, dass sie sich nicht an Kinder richtet. TeamCP erhält keine Informationen über einzelne Nutzer, die von den Werbediensten erhoben werden; wir sehen in den Dashboards nur zusammengefasste Umsatz- und Impressionsstatistiken.</p>
@@ -145,7 +147,7 @@
       <p>Deine Wahl wird nur auf dem Gerät gespeichert und als Einwilligungssignal an den Werbedienst (Unity LevelPlay) übermittelt. Wenn du „Nur nicht personalisierte Werbung“ wählst, werden außerdem eine Verweigerung der Einwilligung nach der GDPR und ein Do-not-sell-Signal (Widerspruch gegen Verkauf/Weitergabe) nach den Gesetzen bestimmter US-Bundesstaaten gesendet.</p>
       <ul>
         <li>Beim ersten Start wählen alle Nutzer zwischen „Personalisierte Werbung erlauben“ und „Nur nicht personalisierte Werbung“. Bis du gewählt hast, wird das Werbe-SDK nicht gestartet und es werden keine Werbeanfragen gesendet. Wenn du „Nur nicht personalisierte Werbung“ wählst, siehst du gleich viele Anzeigen, die aber nicht personalisiert sind.</li>
-        <li>Du kannst jederzeit unter Einstellungen &gt; „Werbe-Einwilligung“ erneut wählen.</li>
+        <li>Du kannst jederzeit unter Einstellungen &gt; „Werbeeinwilligung ansehen“ erneut wählen.</li>
         <li>In Android unter Einstellungen &gt; Datenschutz &gt; Werbung kannst du deine Werbe-ID zurücksetzen oder löschen. Wenn sie gelöscht ist, wird stattdessen eine Folge von Nullen gesendet, die nicht für personalisierte Werbung genutzt werden kann.</li>
         <li>Über das Datenschutzsymbol in einer Anzeige oder über das Verfahren in der unten genannten Richtlinie von Unity kannst du Auskunft über Werbedaten oder deren Löschung verlangen oder widersprechen (Opt-out).</li>
         <li>Wenn du die Internetverbindung des Geräts ausschaltest, werden keine Werbeanfragen gestellt; das Spiel ist auch offline spielbar.</li>
@@ -154,7 +156,7 @@
     </section>
     <section aria-labelledby="reports">
       <h2 id="reports">5. Fehlermeldungen</h2>
-      <p>Eine Meldung wird nur gesendet, wenn du unter Einstellungen &gt; „Problem melden“ eine Beschreibung schreibst und auf Senden tippst. Es gibt keine automatischen Meldungen und keine Absturzberichte. Eine Meldung enthält:</p>
+      <p>Eine Meldung wird nur gesendet, wenn du unter Einstellungen &gt; „Fehler melden“ eine Beschreibung schreibst und auf Senden tippst. Es gibt keine automatischen Meldungen und keine Absturzberichte. Eine Meldung enthält:</p>
       <ul>
         <li>Die von dir geschriebene Beschreibung (bis zu 2.000 Zeichen) und die von dir gewählte Art der Meldung</li>
         <li>Automatisch angehängt: Name und Version der App, Name des Bildschirms, von dem aus du gemeldet hast, App-Sprache, Modellname des Geräts und eine zufällige Meldungsnummer, die für jede Meldung neu erzeugt wird</li>
@@ -175,7 +177,7 @@
 <div class="xfer-item" id="xfer-ads"><h4>Werbung — Unity LevelPlay, Unity Ads, ironSource Ads</h4><dl>
 <dt>Empfänger und Kontakt</dt><dd>Unity Technologies (Unity Technologies S.F.) — Betreiber von Unity LevelPlay, Unity Ads und ironSource Ads<br>Kontakt: <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a> · 116 New Montgomery Street, Suite 200, San Francisco, CA 94105, United States</dd>
 <dt>Zielländer</dt><dd>Die USA sowie Länder, in denen Unity Einrichtungen hat (einschließlich Israel, Sitz von ironSource), und Länder mit Rechenzentren der von Unity genutzten Dienstleister (etwa Google Cloud Platform) — laut Unitys Datenschutzrichtlinie für Spieler und App-Nutzer</dd>
-<dt>Übermittelte Daten</dt><dd>Werbe-IDs (Google-Werbe-ID, App-Set-ID usw., soweit die Geräteeinstellungen es zulassen), IP-Adresse und daraus abgeleiteter ungefährer Standort, Gerätemodell, Betriebssystem, App-Version, Sprache, Netzwerkinformationen sowie Informationen zu Werbeanfragen, Einblendungen, Klicks, vollständigen Ansichten, Fehlern und Diagnose (Einzelheiten im Werbeabschnitt dieser Richtlinie)</dd>
+<dt>Übermittelte Daten</dt><dd>Werbe-IDs (Google-Werbe-ID, App-Set-ID usw., soweit die Geräteeinstellungen es zulassen), IP-Adresse und daraus abgeleiteter ungefährer Standort, Gerätemodell, Betriebssystem, App-Version, Sprache, Netzwerkinformationen sowie Informationen zu Werbeanfragen, Einblendungen, Klicks, vollständigen Ansichten, Fehlern und Diagnose, Nutzungsdauer der App und Kaufverlauf (Einzelheiten im Werbeabschnitt dieser Richtlinie)</dd>
 <dt>Zeitpunkt und Art</dt><dd>Jedes Mal, wenn das Werbe-SDK während der App-Nutzung startet oder eine Anzeige anfordert, zeigt oder misst, direkt von deinem Gerät über das Internet (verschlüsselte Verbindung) an Unitys Server</dd>
 <dt>Zweck</dt><dd>Vermittlung und Auslieferung von Werbung, Frequenzsteuerung, Erfolgsmessung, Betrugsverhinderung, Fehlerdiagnose</dd>
 <dt>Speicherdauer</dt><dd>Unity gibt an, Daten so lange zu speichern, wie es für die Verarbeitungszwecke nötig ist, und sie länger aufzubewahren, wenn rechtliche Pflichten oder Streitigkeiten bzw. Ermittlungen es erfordern (Unity-Richtlinie Abschnitt 10, „Retention“). Da Unity keine feste Speicherdauer für allgemeine Werbedaten veröffentlicht, nennt diese Richtlinie keine eigene Frist.</dd>
@@ -189,7 +191,7 @@
       <h2 id="delete-data">7. Löschen von Daten und Speicherdauer</h2>
       <p>Spieldaten auf dem Gerät bleiben erhalten, bis du sie löschst. An den Server gesendete Fehlermeldungen werden 90 Tage nach dem Eingang gelöscht. Werbeinformationen werden gemäß der Richtlinie des jeweiligen Anbieters aufbewahrt. Support-E-Mails werden nach der Beantwortung nicht länger als nötig aufbewahrt.</p>
       <ul>
-        <li>Auf dem Gerät: Deinstalliere die App oder nutze in Android Einstellungen &gt; Apps &gt; CatWayOut &gt; Speicher &gt; Daten löschen, um alle Spieldaten einschließlich Einstellungen und nicht gesendeter Meldungen zu löschen. Spielstände werden auf keinem Server von TeamCP gespeichert.</li>
+        <li>Auf dem Gerät: Deinstalliere die App oder nutze in Android Einstellungen &gt; Apps &gt; Katzen-Ausgang &gt; Speicher &gt; Daten löschen, um alle Spieldaten einschließlich Einstellungen und nicht gesendeter Meldungen zu löschen. Spielstände werden auf keinem Server von TeamCP gespeichert.</li>
         <li>Gesendete Meldungen: Schreib an teamcp.channel@gmail.com mit dem Sendedatum und deinem Gerätemodell (und wenn möglich einem Teil des Textes); wir suchen die Meldung heraus und löschen sie.</li>
         <li>Werbeinformationen: Lösche deine Werbe-ID oder setze sie zurück und nutze das Antragsverfahren in der Richtlinie von Unity. Das Deinstallieren der App allein löscht keine Informationen, die Werbeanbieter bereits verarbeitet haben.</li>
         <li>Hilfe: Schreib an teamcp.channel@gmail.com mit dem Namen der App und deinem Anliegen. Sende keine Passwörter oder Ausweisdokumente. Für Daten, die TeamCP nicht speichert, nennen wir dir das Verfahren des jeweiligen Anbieters.</li>
@@ -204,14 +206,14 @@
     </section>
     <section aria-labelledby="young-users">
       <h2 id="young-users">9. Kinder und Eltern</h2>
-      <p>CatWayOut ist ein Puzzlespiel, bei dem du Katzen in ihrer Blickrichtung aus dem Spielfeld führst. Es enthält Werbung und richtet sich nicht an Kinder unter 13 Jahren. Die App teilt den Werbediensten mit, dass sie sich nicht an Kinder richtet, und hat weder eine Altersprüfung noch eine Funktion für die Einwilligung der Eltern.</p>
-      <p>Wenn du glaubst, dass Informationen eines Kindes unter 13 Jahren verarbeitet wurden, kontaktiere uns bitte; wir erklären dir dann, wie sie gelöscht werden können.</p>
+      <p>CatWayOut ist ein Puzzlespiel, bei dem du Katzen in ihrer Blickrichtung aus dem Spielfeld führst. Es enthält Werbung und richtet sich nicht an Kinder unter 14 Jahren. Die App teilt den Werbediensten mit, dass sie sich nicht an Kinder richtet, und hat weder eine Altersprüfung noch eine Funktion für die Einwilligung der Eltern.</p>
+      <p>Wenn du glaubst, dass Informationen eines Kindes unter 14 Jahren ohne Einwilligung der gesetzlichen Vertretung verarbeitet wurden, kontaktiere uns bitte. Nach Bestätigung löschen wir die bei TeamCP gespeicherten Informationen unverzüglich und erklären dir, wie die übrigen gelöscht werden können.</p>
 
 
     </section>
     <section aria-labelledby="updates">
       <h2 id="updates">10. Sicherheit und Änderungen dieser Erklärung</h2>
-      <p>Spieldaten werden im privaten Android-Speicher der App aufbewahrt, den andere Apps nicht lesen können. Der Datenverkehr für Werbung und Fehlermeldungen nutzt verschlüsselte Verbindungen (HTTPS).</p>
+      <p>Spieldaten werden im eigenen Android-Speicher der App aufbewahrt. Unter Android 10 und älter können jedoch andere Apps mit Speicherberechtigung die Datei mit dem Spielprotokoll unter Umständen lesen. Der Datenverkehr für Werbung und Fehlermeldungen nutzt verschlüsselte Verbindungen (HTTPS).</p>
       <p>Wenn sich Funktionen, SDKs oder die Verarbeitung ändern, aktualisieren wir zuerst diese Erklärung und ihr Datum und kündigen wichtige Änderungen auf dieser Seite an. Dieses Dokument ist in acht Sprachen verfügbar; wenn du glaubst, dass sich die Übersetzungen unterscheiden, kontaktiere uns bitte. Maßgeblich ist die koreanische Fassung.</p>
 
 
