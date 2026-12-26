@@ -45,3 +45,10 @@ section[aria-labelledby]{margin-top:56px}
 }
 .hero .button{white-space:nowrap}
 @media(max-width:560px){.hero-actions .button{flex:1 1 auto;padding:0 16px;gap:10px}.hero-actions .button.ghost{flex:0 0 auto}}
+/* 첫 화면 출시 게임 전체: 아이콘+이름 작은 카드 격자 */
+.games-grid.all-games{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.all-games .game{flex-direction:column;justify-content:flex-start;gap:9px;min-width:0;min-height:96px;padding:12px 6px;text-align:center}
+.all-games .game-copy{flex:none;max-width:100%}
+.all-games .game-copy strong{font-size:14px;line-height:1.35;word-break:keep-all;overflow-wrap:break-word}
+@media(max-width:820px){.games-grid.all-games{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.games-grid.all-games{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.all-games .game-copy strong{font-size:13px}}
