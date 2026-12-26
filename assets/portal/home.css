@@ -6,7 +6,7 @@
 .hero .button{min-height:52px;padding:0 22px;font-size:15px}
 /* 타일: 이모지(🎮)만 OS 글꼴이라 나머지 3개와 톤이 달랐음 -> 같은 CSS 도형 아이콘으로 통일 */
 .tile.games .tile-icon{font-size:0}
-.tile.games .tile-icon::before{content:"";width:22px;height:14px;border-radius:7px;background:#6946be;box-shadow:inset 5px 0 0 -2px #fff,inset -5px 0 0 -2px #e9d9ff}
+.tile.games .tile-icon::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:24px;height:16px;border-radius:8px;--mark:#fff;background:linear-gradient(var(--mark),var(--mark)) 3px 7px/8px 2px no-repeat,linear-gradient(var(--mark),var(--mark)) 6px 4px/2px 8px no-repeat,radial-gradient(circle at 15.5px 10px,var(--mark) 1.5px,transparent 2px),radial-gradient(circle at 19.5px 6px,var(--mark) 1.5px,transparent 2px),#6946be}
 .tile{min-height:96px}
 .tile strong{font-size:17px}
 /* 카드: 아이콘 키우고 설명 가독성 확보 */
@@ -41,7 +41,7 @@ section[aria-labelledby]{margin-top:56px}
  .game-copy small{color:var(--muted)}
  .section-head h2::before{background:#c5a2ff}
  .featured-book .item-actions a:nth-child(2){background:#382851;color:#eedfff;border-color:#9c83ba}
- .tile.games .tile-icon::before{background:#c5a2ff}
+ .tile.games .tile-icon::before{--mark:#2b1c48;background-color:#c5a2ff}
 }
 .hero .button{white-space:nowrap}
 @media(max-width:560px){.hero-actions .button{flex:1 1 auto;padding:0 16px;gap:10px}.hero-actions .button.ghost{flex:0 0 auto}}
