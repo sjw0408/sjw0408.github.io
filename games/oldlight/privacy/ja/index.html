@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#101318">
   <meta name="description" content="会員登録は不要です。写真は端末内で処理し、TeamCPのサーバーには送りません。広告サービスは広告に必要な端末情報を処理します。AndroidとiPhone・iPadで異なる点は分けて記載します。">
-  <meta name="policy-revision" content="2026-12-25-v6">
+  <meta name="policy-revision" content="2026-12-30-v6">
   <title>オールドライト: フィルムカメラ プライバシーポリシー</title>
   <meta property="og:type" content="website">
   <meta property="og:title" content="オールドライト: フィルムカメラ プライバシーポリシー">
@@ -91,7 +91,7 @@
       <a href="/games/oldlight/privacy/fr/" lang="fr" hreflang="fr">Français</a>
     </nav>
     <h1>オールドライト: フィルムカメラ プライバシーポリシー</h1>
-    <p class="effective">施行・更新日: 2026-12-25 · 対象アプリ: com.teamcp.oldlight（Android、iOS・iPadOS）</p>
+    <p class="effective">施行・更新日: 2026-12-30 · 対象アプリ: com.teamcp.oldlight（Android、iOS・iPadOS）</p>
     <p class="notice">会員登録は不要です。写真は端末内で処理し、TeamCPのサーバーには送りません。広告サービスは広告に必要な端末情報を処理します。AndroidとiPhone・iPadで異なる点は分けて記載します。</p>
     <nav class="contents" aria-label="目次">
       <h2>目次</h2>
@@ -116,8 +116,8 @@
     <section data-item="2" aria-labelledby="s2">
       <h2 id="s2">2. 写真・カメラと権限</h2>
       <p>カメラ権限はプレビューと撮影にのみ使います。写真は端末内でのみ処理し、TeamCPのサーバーには送りません。読み込みでは、システムの選択画面で選んだ写真だけを読みます。権限は端末の設定で変更できます。</p>
-      <p class="platform" data-os="and"><strong>Android</strong> — 仕上がった写真は端末の「Old Light」アルバムに保存します。Android 9以前では写真の保存にストレージ権限を使います。アプリで撮った写真のファイルには撮影日時とタイムゾーンを記録し、読み込んだ写真では元の写真にあった撮影日時だけを引き継ぎます。無音撮影ボタンを表示するかどうかを決めるため、SIM・通信網・端末の地域の国情報を端末内で確認し、TeamCPのサーバーには送りません。</p>
-      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — 写真ライブラリには「追加のみ」の権限を求め、ライブラリ全体を読む権限は求めません。仕上がった写真は専用アルバムを作らずライブラリに保存します。アプリ内の表示画面で共有ボタンを押すと、選んだアプリに写真のコピーが渡ります。アプリで撮った写真のファイルには、撮影日時などの撮影情報を記録します。無音撮影ボタンを表示するかどうかを決めるため、端末に設定された地域だけを端末内で確認し、TeamCPのサーバーには送りません。</p>
+      <p class="platform" data-os="and"><strong>Android</strong> — 仕上がった写真は端末の「Old Light」アルバムに保存します。Android 9以前では写真の保存にストレージ権限を使います。Androidアプリのバージョンによっては、アプリが保存した最近の写真を端末の写真ストレージから探してアプリ内に一覧表示します。アプリで撮った写真のファイルには撮影日時とタイムゾーンを記録し、読み込んだ写真では元の写真にあった撮影日時だけを引き継ぎます。無音撮影ボタンを表示するかどうかを決めるため、SIM・通信網・端末の地域の国情報を端末内で確認し、TeamCPのサーバーには送りません。</p>
+      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — 写真ライブラリには「追加のみ」の権限を求め、ライブラリ全体を読む権限は求めません。仕上がった写真は専用アルバムを作らずライブラリに保存します。iPhone・iPadアプリには、アプリ独自の写真表示・共有画面はありません。アプリで撮った写真のファイルには、撮影日時などの撮影情報を記録します。無音撮影ボタンを表示するかどうかを決めるため、端末に設定された地域だけを端末内で確認し、TeamCPのサーバーには送りません。</p>
     </section>
     <section data-item="3" aria-labelledby="s3">
       <h2 id="s3">3. 位置情報</h2>
@@ -128,7 +128,7 @@
       <p>設定、お気に入り、広告で開いたフィルムグループの記録を端末に保存します。アルバムやライブラリに保存した写真、送信済みの不具合報告やメールは、アプリを削除しても残ります。</p>
       <p class="platform" data-os="and"><strong>Android</strong> — このほか「最後の写真」の値、「自撮りの左右反転」設定、未送信の不具合報告を保存します。アプリを削除すると消えます。Androidの自動バックアップは使わず、広告で開いたフィルムグループの記録は端末間の移行からも除外します。Android 12以降の端末間の直接移行では、設定とお気に入りが新しい端末に移る場合があります。</p>
       <p class="platform" data-os="and"><strong>Android</strong> — 広告の同意の選択は端末に保存し、同意の有無はLevelPlayとUnity AdsのSDKにも渡します。SDKはこれを広告会社に伝えることがあります。</p>
-      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — 保存した写真の縮小コピー（長辺2048ピクセル、最大50枚）をアプリ内に置きます。このコピーと広告で開いたフィルムグループの記録は端末のバックアップから除外します。設定とお気に入りはバックアップに含まれる場合があります。アプリを削除すると、アプリ内の情報とコピーは消えます。撮った写真が写真ライブラリに保存されるまで、元の写真を最大3枚までアプリ内に一時的に置きます。保存を確認すると削除し、保存できなかった元の写真は次にアプリを開いたときに保存し直します。これらは外部に送らず、端末のバックアップからも除外します。</p>
+      <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — iPhone・iPadアプリは、保存した写真の縮小コピーをアプリ内に保管しません。以前のビルドで作られたアプリ専用コピーは、アプリの起動時に削除します。広告で開いたフィルムグループの記録は端末のバックアップから除外します。設定とお気に入りはバックアップに含まれる場合があります。アプリを削除すると、アプリ内の情報は消えます。撮った写真が写真ライブラリに保存されるまで、元の写真を最大3枚までアプリ内に一時的に置きます。保存を確認すると削除し、保存できなかった元の写真は次にアプリを開いたときに保存し直します。これらは外部に送らず、端末のバックアップからも除外します。</p>
       <p class="platform" data-os="ios"><strong>iPhone·iPad</strong> — 広告の同意の選択は端末に保存し、同意の有無はLevelPlayとUnity AdsのSDKにも渡します。SDKはこれを広告会社に伝えることがあります。</p>
     </section>
     <section data-item="5" aria-labelledby="s5">
