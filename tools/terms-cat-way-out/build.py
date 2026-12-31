@@ -8,7 +8,7 @@ sys.path.insert(0, str(ROOT))
 import content_cjk, content_eu
 # 약관 시행일
 EFFECTIVE = (2027, 1, 1)
-REVISION = 'terms-draft-v1'
+REVISION = '2027-01-01-v1'
 
 LANGS = ['ko', 'en', 'ja', 'es', 'pt-br', 'zh-tw', 'de', 'fr']
 CODE = {'pt-br': 'pt-BR', 'zh-tw': 'zh-TW'}
