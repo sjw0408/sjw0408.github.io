@@ -512,15 +512,20 @@ ${shareTags(waterBuddy.name[0] + ' · TeamCP', waterBuddy.description[0], appPat
 </html>
 `, false);
 
-for (const game of policyProducts) {
-  const root = '/games/' + game.slug + '/privacy/';
+function addDocumentRoutes(root) {
   if (existsSync(siteFile(root.slice(1) + 'index.html'))) sitemap.add(root);
+  if (!existsSync(siteFile(root.slice(1)))) return;
   for (const entry of readdirSync(siteFile(root.slice(1)), { withFileTypes: true })) {
     if (entry.isDirectory() && existsSync(siteFile(root.slice(1) + entry.name + '/index.html'))) {
       sitemap.add(root + entry.name + '/');
     }
   }
 }
+
+for (const game of policyProducts) {
+  addDocumentRoutes('/games/' + game.slug + '/privacy/');
+}
+addDocumentRoutes('/games/cat-way-out/terms/');
 writeOutput('/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${[...sitemap].sort().map(path => `  <url><loc>${escape(origin + path)}</loc></url>`).join('\n')}

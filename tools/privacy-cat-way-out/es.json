@@ -3,16 +3,16 @@
   "title": "Política de privacidad de CatWayOut",
   "description": "Qué guarda CatWayOut en tu dispositivo, cómo funcionan los anuncios y el consentimiento publicitario, los informes de errores y cómo eliminar tus datos.",
   "back": "Información del juego CatWayOut",
-  "date": "Última actualización: 23 de noviembre de 2026",
-  "version": "Se aplica a la versión 1.0.0. Actualizamos esta página y su fecha siempre que cambian las funciones o la configuración de anuncios.",
-  "summary": "Juegas sin registrarte ni iniciar sesión, y tus registros de juego se guardan solo en tu dispositivo. No hay compras dentro de la aplicación. El servicio de anuncios (Unity LevelPlay + Unity Ads) trata la información del dispositivo y los identificadores publicitarios necesarios para mostrar anuncios; al abrir el juego por primera vez se te pregunta si permites los anuncios personalizados, y el SDK de anuncios no se inicia hasta que eliges. Un informe de error solo se envía al servidor de informes de TeamCP cuando tú mismo lo envías desde Ajustes.",
+  "date": "Última actualización: 1 de enero de 2027",
+  "version": "Se aplica a la versión Android 1.0.0 y iPhone/iPad 1.0. Actualizamos esta página y su fecha siempre que cambian las funciones o la configuración de anuncios.",
+  "summary": "Juegas sin registrarte ni iniciar sesión, y tus registros de juego se guardan en tu dispositivo y no se envían a los servidores de TeamCP. Las compras dentro de la aplicación dependen de la edición: la de Google Play no tiene ninguna; la de iPhone/iPad tiene la compra única «Quitar anuncios», y en la de ONE store puedes comprar «Quitar anuncios» si la tienda del juego lo ofrece (sección 1). El servicio de anuncios (Unity LevelPlay + Unity Ads) trata la información del dispositivo y los identificadores publicitarios necesarios para mostrar anuncios; al abrir el juego por primera vez se te pregunta si permites los anuncios personalizados, y el SDK de anuncios no se inicia hasta que eliges. Un informe de error solo se envía al servidor de informes de TeamCP cuando tú mismo lo envías desde Ajustes.",
   "contents": "Contenido",
   "resources": "Políticas de terceros y ejercicio de tus derechos",
   "contact": "Contacto sobre privacidad",
   "links": [
     "Política de privacidad de Unity para jugadores y solicitudes de derechos",
     "Cómo restablecer o eliminar tu ID de publicidad de Android",
-    "Información sobre la seguridad de los datos en Google Play",
+    "Información sobre la seguridad de los datos en Google Play (edición Android)",
     "Política de privacidad de Google"
   ],
   "sections": [
@@ -20,36 +20,38 @@
       "id": "scope",
       "title": "1. Ámbito y operador",
       "paragraphs": [
-        "TeamCP desarrolla y gestiona el juego para Android «CatWayOut» (냥냥 길 비켜, com.teamcp.catwayout). Esta política explica qué información trata el juego y qué opciones tienes. Contacto: teamcp.channel@gmail.com.",
-        "El juego no tiene registro, inicio de sesión, chat ni compras dentro de la aplicación. No solicita ni recopila tu nombre, correo electrónico, número de teléfono, ubicación precisa (GPS), contactos, micrófono, cámara, fotos ni almacenamiento. Los permisos que usa la propia aplicación son internet y estado de la red (anuncios e informes de errores), vibración (efectos) y el ID de publicidad (AD_ID). Las API de atribución y de temas de los servicios de anuncios de Android y los permisos WAKE_LOCK, RECEIVE_BOOT_COMPLETED y FOREGROUND_SERVICE provienen de las bibliotecas del SDK de anuncios. Si escribes al correo de asistencia, usamos tu dirección de respuesta y tu mensaje solo para contestarte."
+        "TeamCP desarrolla y gestiona el juego para Android, iPhone y iPad «CatWayOut» (냥냥 길 비켜, com.teamcp.catwayout). Esta política explica qué información trata el juego y qué opciones tienes. Contacto: teamcp.channel@gmail.com. En esta política, «edición Android» se refiere a las ediciones de Google Play y ONE store. Lo que no indica una edición se aplica a todas.",
+        "El juego no tiene registro, inicio de sesión ni chat. No solicita ni recopila tu nombre, correo electrónico, número de teléfono, ubicación precisa (GPS), contactos, micrófono, cámara, fotos ni almacenamiento. En la edición Android, los permisos que usa la propia aplicación son internet y estado de la red (anuncios e informes de errores), vibración (efectos) y el ID de publicidad (AD_ID). Las API de atribución y de temas de los servicios de anuncios de Android y los permisos WAKE_LOCK, RECEIVE_BOOT_COMPLETED y FOREGROUND_SERVICE provienen de las bibliotecas del SDK de anuncios. La edición para iPhone/iPad puede pedir el permiso de seguimiento de Apple para los anuncios personalizados (sección 4). Si escribes al correo de asistencia, usamos tu dirección de respuesta y tu mensaje solo para contestarte."
       ]
     },
     {
       "id": "local",
       "title": "2. Información guardada en tu dispositivo",
       "items": [
-        "Registros de juego: mejor número de estrellas por nivel, niveles completados, uso diario de pistas y un registro de acciones y sus horas",
-        "Ajustes: efectos de sonido, vibración, idioma y tu elección sobre los anuncios personalizados",
+        "Registros de juego: mejor número de estrellas por nivel, niveles completados, progreso del nivel en curso, uso diario de pistas y pistas disponibles, recuento de la actividad de anuncios y un registro de acciones y sus horas (edición Android)",
+        "Ajustes: música de fondo, efectos de sonido, vibración, marcas de dirección grandes, idioma y tu elección sobre los anuncios personalizados, si tienes «Quitar anuncios» (ediciones de ONE store e iPhone/iPad)",
         "Informes de errores no enviados: un informe que enviaste se guarda en el dispositivo (hasta 50) hasta que el servidor lo recibe, y se vuelve a enviar"
       ],
       "paragraphs": [
-        "Esta información se guarda solo en el almacenamiento privado de la aplicación en Android para conservar tu progreso y tus ajustes. Los registros de juego y los ajustes nunca se envían a un servidor de TeamCP. No hay guardado en la nube, y la copia de seguridad automática de Android está desactivada para esta aplicación, por lo que no se incluye en la copia de seguridad de tu cuenta de Google. La aplicación no contiene herramientas de análisis (como Firebase Analytics) ni informes automáticos de fallos."
+        "Esta información se guarda en el almacenamiento de la aplicación en tu dispositivo para conservar tu progreso y tus ajustes. Los registros de juego y los ajustes nunca se envían a un servidor de TeamCP. La aplicación no tiene guardado en la nube. La edición Android tiene desactivada la copia de seguridad automática de Android, por lo que no se incluye en la copia de seguridad de tu cuenta de Google. Los registros de la edición para iPhone/iPad pueden incluirse en la copia de seguridad del dispositivo si la tienes activada (los informes de errores no enviados se excluyen de la copia). La aplicación no contiene herramientas de análisis (como Firebase Analytics) ni informes automáticos de fallos."
       ]
     },
     {
       "id": "ads",
       "title": "3. Anuncios y qué tratan los servicios de anuncios",
       "paragraphs": [
-        "El juego es gratuito y se financia con anuncios. La configuración de anuncios es Unity LevelPlay (mediación de anuncios, Unity Technologies) con Unity Ads. No incluye AdMob, Firebase ni ningún SDK de pagos.",
-        "Hay un banner propio de TeamCP al pie de la pantalla. Una vez hecha tu elección de privacidad, si hay un anuncio de banner listo, podrá ocupar ese lugar. Si tocas el banner propio, se abre el sitio de TeamCP. Pueden mostrarse anuncios intersticiales al pasar de un nivel completado al siguiente, con límites de frecuencia e intervalo. Cuando agotes las pistas gratuitas, puedes elegir ver un anuncio con recompensa hasta el final para obtener una pista.",
+        "El juego es gratuito y se financia con anuncios. La configuración de anuncios es Unity LevelPlay (mediación de anuncios, Unity Technologies) con Unity Ads. No incluye AdMob ni Firebase. La edición de Google Play tampoco tiene ningún SDK de pagos. La función de compra de la edición de ONE store usa el SDK de pagos de ONE store, y las compras de la edición para iPhone/iPad usan Apple StoreKit. La edición para iPhone/iPad incluye además el SDK ironSource Ad Quality.",
+        "Hay un banner propio de TeamCP al pie de la pantalla. Una vez hecha tu elección de privacidad, si hay un anuncio de banner listo, podrá ocupar ese lugar. Si tocas el banner propio, se abre el sitio de TeamCP. Cuando agotes las pistas gratuitas, puedes elegir ver un anuncio con recompensa hasta el final para obtener tres pistas. Si has comprado «Quitar anuncios», no se muestra el banner inferior y recibes las pistas sin anuncios.",
         "Para cargar y mostrar anuncios, los servicios de anuncios pueden tratar la siguiente información."
       ],
       "items": [
-        "Identificadores publicitarios y del SDK, como el ID de publicidad y el ID del conjunto de aplicaciones",
+        "Identificadores publicitarios y del SDK, como el ID de publicidad (en iPhone/iPad, el IDFA si permites el seguimiento) y el ID del conjunto de aplicaciones (Android)",
         "Información del dispositivo, como modelo, sistema operativo, idioma, pantalla, tipo de red y operador",
         "Dirección IP y la región aproximada que se deduce de ella",
         "Interacciones, como impresiones y clics en anuncios, e información de errores y diagnóstico relacionada con los anuncios",
-        "Cierta información sobre las aplicaciones instaladas en el dispositivo (por ejemplo, si hay una tienda de aplicaciones instalada)"
+        "Tiempo de uso de la aplicación",
+        "Estos servicios pueden tratar el historial de compras para fines como medir el rendimiento de los anuncios. Que haya compras en la aplicación depende de la edición; consulta la sección 1.",
+        "(Edición Android) Cierta información sobre las aplicaciones instaladas en el dispositivo (por ejemplo, si hay una tienda de aplicaciones instalada)"
       ],
       "after": [
         "Las finalidades son mostrar y medir anuncios, prevenir el fraude (fraude publicitario) y, si das tu consentimiento, mostrar anuncios personalizados. La aplicación indica a los servicios de anuncios que no está dirigida a niños. TeamCP no recibe información individual de los usuarios recopilada por los servicios de anuncios; solo vemos estadísticas agregadas de ingresos e impresiones en los paneles."
@@ -59,21 +61,22 @@
       "id": "choices",
       "title": "4. Tus opciones sobre los anuncios",
       "items": [
-        "Al abrir la aplicación por primera vez, todos los usuarios eligen entre «Permitir anuncios personalizados» y «Solo anuncios no personalizados». Hasta que eliges, el SDK de anuncios no se inicia y no se envía ninguna solicitud de anuncios. Si eliges «Solo anuncios no personalizados», ves la misma cantidad de anuncios, pero no personalizados.",
-        "Puedes volver a elegir en cualquier momento en Ajustes > «Consentimiento de anuncios».",
-        "En Ajustes de Android > Privacidad > Anuncios puedes restablecer o eliminar tu ID de publicidad. Si lo eliminas, en su lugar se envía una cadena de ceros que no puede usarse para anuncios personalizados.",
+        "Al abrir la aplicación por primera vez, todos los usuarios eligen entre «Permitir anuncios personalizados» y «Solo anuncios no personalizados». Hasta que eliges, el SDK de anuncios no se inicia y no se envía ninguna solicitud de anuncios. Si eliges «Solo anuncios no personalizados», ves la misma cantidad de anuncios, pero no personalizados. La primera pantalla de la edición para iPhone/iPad ofrece además «Decidir más tarde»; si lo eliges, el SDK de anuncios no se inicia. En esa primera pantalla debes marcar la casilla «Este juego es para mayores de 14 años» para poder pulsar los botones.",
+        "Edición para iPhone/iPad: si elegiste «Permitir anuncios personalizados» y aún no has respondido, al intentar ver un anuncio para obtener pistas aparece el aviso de Apple que pide permiso de seguimiento. Solo se solicitan anuncios personalizados cuando has dado el consentimiento para ellos y además has permitido el seguimiento. Puedes jugar sin permitir el seguimiento y puedes desactivar el permiso en los Ajustes del iPhone/iPad.",
+        "Puedes volver a elegir en cualquier momento en Ajustes > «Revisar consentimiento de anuncios».",
+        "Edición Android: En Ajustes de Android > Privacidad > Anuncios puedes restablecer o eliminar tu ID de publicidad. Si lo eliminas, en su lugar se envía una cadena de ceros que no puede usarse para anuncios personalizados.",
         "Puedes solicitar el acceso, la eliminación o la exclusión de los datos publicitarios mediante el icono de privacidad del anuncio o el procedimiento de la política de Unity que figura más abajo.",
         "Si desactivas la conexión a internet del dispositivo, no se realizan solicitudes de anuncios; el juego se puede jugar sin conexión."
       ],
       "paragraphs": [
-        "Tu elección se guarda solo en el dispositivo y se transmite al servicio de anuncios (Unity LevelPlay) como señal de consentimiento. Elegir «Solo anuncios no personalizados» también envía la denegación del consentimiento conforme al GDPR y una señal de exclusión de la venta o el uso compartido (do-not-sell) conforme a las leyes de ciertos estados de EE. UU."
+        "Tu elección se guarda solo en el dispositivo y se transmite al servicio de anuncios (Unity LevelPlay) como señal de consentimiento. Elegir «Solo anuncios no personalizados» también envía la denegación del consentimiento conforme al GDPR y una señal de exclusión de la venta o el uso compartido (do-not-sell) conforme a las leyes de ciertos estados de EE. UU. En la edición para iPhone/iPad, aunque hayas permitido los anuncios personalizados, si no se permite el seguimiento de apps de Apple se envían las mismas señales de rechazo y se solicitan anuncios no personalizados."
       ]
     },
     {
       "id": "reports",
       "title": "5. Informes de errores",
       "paragraphs": [
-        "Solo se envía un informe cuando escribes una descripción en Ajustes > «Informar de un problema» y tocas enviar. No hay informes automáticos ni informes de fallos. Un informe contiene:"
+        "Solo se envía un informe cuando escribes una descripción en Ajustes > «Informar de un error» y tocas enviar. No hay informes automáticos ni informes de fallos. Un informe contiene:"
       ],
       "items": [
         "La descripción que escribes (hasta 2000 caracteres) y el tipo de informe que eliges",
@@ -87,7 +90,7 @@
       "id": "providers",
       "title": "6. Servicios de terceros y tratamiento internacional",
       "paragraphs": [
-        "Los servicios de Unity LevelPlay/Unity Technologies y de Google (servicios de anuncios de Android) se rigen por sus propias políticas. La información publicitaria puede tratarse fuera de tu país; consulta la política de cada proveedor para conocer los destinatarios, las ubicaciones y las garantías. Los informes de errores se guardan en un servidor de alojamiento en la República de Corea.",
+        "Los servicios de Unity LevelPlay/Unity Technologies y de Google (servicios de anuncios de Android) se rigen por sus propias políticas. La información publicitaria puede tratarse fuera de tu país; consulta la política de cada proveedor para conocer los destinatarios, las ubicaciones y las garantías. Los informes de errores se guardan en un servidor de alojamiento en la República de Corea. Los servicios de anuncios de Android de Google corresponden a la edición Android. Las compras en la aplicación las procesa ONE store (edición de ONE store) o Apple (edición para iPhone/iPad), y se aplica la política de cada empresa.",
         "TeamCP no vende la información de los usuarios. Sin embargo, el tratamiento de datos en el ecosistema publicitario puede considerarse una «venta» o un «uso compartido» según algunas leyes locales, por lo que te recomendamos revisar también la información sobre exclusión y derechos de los proveedores que figura más abajo."
       ]
     },
@@ -95,9 +98,9 @@
       "id": "delete-data",
       "title": "7. Cómo eliminar los datos y plazos de conservación",
       "items": [
-        "En el dispositivo: desinstala la aplicación o ve a Ajustes de Android > Aplicaciones > CatWayOut > Almacenamiento > Borrar datos para eliminar todos los datos del juego, incluidos los ajustes y los informes no enviados. Los registros de juego no se guardan en ningún servidor de TeamCP.",
+        "Edición Android — En el dispositivo: desinstala la aplicación o ve a Ajustes de Android > Aplicaciones > Gatitos a un lado > Almacenamiento > Borrar datos para eliminar todos los datos del juego, incluidos los ajustes y los informes no enviados. Los registros de juego no se guardan en ningún servidor de TeamCP. En la edición para iPhone/iPad, al borrar la aplicación se eliminan los registros de juego, los ajustes y los informes no enviados guardados en el dispositivo. Es posible que las copias incluidas en una copia de seguridad del dispositivo no se eliminen solo con borrar la aplicación. La compra «Quitar anuncios» puede volver a aplicarse con «Restaurar compras».",
         "Informes enviados: escribe a teamcp.channel@gmail.com indicando la fecha de envío y el modelo de tu dispositivo (y, si es posible, parte del texto), y lo buscaremos y eliminaremos.",
-        "Información publicitaria: elimina o restablece tu ID de publicidad y usa el procedimiento de solicitud de la política de Unity. Desinstalar la aplicación no elimina por sí solo la información que los proveedores de anuncios ya han tratado.",
+        "Información publicitaria: en la edición Android elimina o restablece tu ID de publicidad, en la edición para iPhone/iPad desactiva el seguimiento en Ajustes, y usa el procedimiento de solicitud de la política de Unity. Desinstalar la aplicación no elimina por sí solo la información que los proveedores de anuncios ya han tratado.",
         "Ayuda: escribe a teamcp.channel@gmail.com indicando el nombre de la aplicación y tu solicitud. No envíes contraseñas ni documentos de identidad. Para los datos que TeamCP no conserva, te indicaremos el procedimiento del proveedor correspondiente."
       ],
       "paragraphs": [
@@ -115,17 +118,42 @@
       "id": "young-users",
       "title": "9. Niños y padres",
       "paragraphs": [
-        "CatWayOut es un juego de puzles en el que guías a los gatos fuera del tablero en la dirección en la que miran. Contiene anuncios y no está dirigido a menores de 13 años. La aplicación indica a los servicios de anuncios que no está dirigida a niños y no tiene verificación de edad ni función de consentimiento parental.",
-        "Si crees que se ha tratado información de un menor de 13 años, ponte en contacto con nosotros y te explicaremos cómo eliminarla."
+        "CatWayOut es un juego de puzles en el que guías a los gatos fuera del tablero en la dirección en la que miran. Contiene anuncios y no está dirigido a menores de 14 años. La aplicación indica a los servicios de anuncios que no está dirigida a niños y no tiene verificación de edad ni función de consentimiento parental. La casilla de 14 años o más de la primera pantalla de la edición para iPhone/iPad la marca el propio usuario y no verifica la edad real.",
+        "Si crees que se ha tratado información de un menor de 14 años sin el consentimiento de su representante legal, ponte en contacto con nosotros. Tras confirmarlo, eliminaremos sin demora la información que conserve TeamCP y te explicaremos cómo eliminar el resto."
       ]
     },
     {
       "id": "updates",
       "title": "10. Seguridad y cambios en esta política",
       "paragraphs": [
-        "Los datos del juego se guardan en el almacenamiento privado de la aplicación en Android, que otras aplicaciones no pueden leer. Las comunicaciones de anuncios y de informes de errores usan conexiones cifradas (HTTPS).",
+        "Edición Android: Los datos del juego se guardan en el almacenamiento propio de la aplicación en Android. No obstante, en Android 10 y versiones anteriores, otras aplicaciones con permiso de almacenamiento podrían leer el archivo del registro de juego. Las comunicaciones de anuncios y de informes de errores usan conexiones cifradas (HTTPS). En la edición para iPhone/iPad, los datos del juego se guardan en el almacenamiento de la aplicación en iOS.",
         "Si cambian las funciones, los SDK o el tratamiento de datos, primero actualizamos esta política y su fecha, y anunciamos los cambios importantes en esta página. Este documento está disponible en ocho idiomas; si crees que hay diferencias entre las traducciones, ponte en contacto con nosotros. Prevalece la versión en coreano."
       ]
     }
-  ]
+  ],
+  "revision": "2027-01-01-v1",
+  "purchases": [
+    [
+      "Compras en la aplicación: edición de Google Play",
+      ": no tiene función de compra en la aplicación ni ningún SDK de pagos."
+    ],
+    [
+      "Compras en la aplicación: edición de ONE store",
+      ": si en Ajustes > Tienda se ofrece «Quitar anuncios» (compra única), ONE store procesa el pago y TeamCP no recibe los datos de tu tarjeta. La aplicación comprueba la compra mediante el SDK de pagos de ONE store, guarda en el dispositivo si la tienes y no la envía a los servidores de TeamCP. Puedes volver a aplicarla con «Restaurar compras». Al comprarla desaparece el banner inferior y recibes las pistas sin anuncios; la cantidad que puedes recibir es la misma. «Quitar anuncios» es el único artículo de pago."
+    ],
+    [
+      "Compras en la aplicación: edición para iPhone/iPad",
+      ": en Ajustes > Tienda puedes comprar «Quitar anuncios» (compra única) o usar «Restaurar compras». Apple procesa el pago y TeamCP no recibe los datos de tu tarjeta. Si la tienes o no se guarda en el dispositivo y no se envía a los servidores de TeamCP. Al comprarla desaparecen el banner publicitario inferior y el banner propio de TeamCP y recibes las pistas al momento sin anuncios; la cantidad que puedes recibir es la misma. Si vuelves a abrir la aplicación con la compra confirmada, los servicios de anuncios no se inician. Si se detecta un reembolso u otra cancelación de la compra, se desactiva la eliminación de anuncios. «Quitar anuncios» es el único artículo de pago."
+    ]
+  ],
+  "notice": {
+    "transferredAdData": "Identificadores publicitarios (ID de publicidad de Google e ID de conjunto de apps en Android, IDFA en iPhone/iPad si se permite el seguimiento, etc., en la medida en que lo permitan los ajustes del dispositivo), dirección IP y ubicación aproximada derivada de ella, modelo de dispositivo, sistema operativo, versión de la app, idioma, información de red, información de solicitudes, impresiones, clics, visualizaciones completas, errores y diagnóstico de anuncios, tiempo de uso de la app e historial de compras (detalles en la sección de anuncios de esta política)",
+    "adTransferRefusal": "Si desactivas la conexión a internet, no se producen solicitudes de anuncios ni transferencias. En la edición Android, si eliminas el ID de publicidad en los ajustes de Android, no se envía. En la edición para iPhone/iPad, si no permites el seguimiento, no se envía el identificador publicitario (IDFA). Si no quieres ninguna transferencia, puedes dejar de usar la app y desinstalarla; en ese caso no podrás usar los anuncios ni sus recompensas. Para acceder a la información ya transferida o eliminarla, contacta con Unity (DPO@unity3d.com) o usa el icono de privacidad del anuncio.",
+    "deviceDeletion": "La información guardada solo en tu dispositivo (registros y ajustes de la app, etc.) no la conserva TeamCP, por lo que puedes borrarla tú mismo borrando el almacenamiento de la app en los ajustes de Android (edición Android) o desinstalando la app.",
+    "rightsProviders": "Para la información que tratan proveedores externos como los servicios de anuncios y Google, también puedes dirigirte a cada proveedor en el contacto indicado en el aviso de transferencia internacional anterior. Para la información sobre compras en la aplicación, también puedes dirigirte a Apple (edición para iPhone/iPad) o a ONE store (edición de ONE store).",
+    "childrenFacts": "Esta app no pide que introduzcas la fecha de nacimiento ni la edad y no tiene verificación de edad ni forma de confirmar el consentimiento del representante legal. Como no trata a los usuarios de forma distinta según la edad, el tratamiento descrito en esta política también se aplica a los menores de 14 años. La app indica a los servicios de anuncios, a nivel de app, que «no está dirigida a niños». Esto no es el resultado de verificar la edad de cada usuario. La casilla de 14 años o más de la primera pantalla de la edición para iPhone/iPad la marca el propio usuario y no verifica la edad real.",
+    "childrenAds": "Anuncios personalizados: en el primer inicio la app pregunta si permites anuncios personalizados y no inicia el SDK de anuncios hasta que eliges. Los menores de 14 años no deben permitir anuncios personalizados y deben elegir la opción no personalizada. Si ya se permitieron, puedes cambiarlo en los ajustes de la app. La edición para iPhone/iPad también tiene «Decidir más tarde», y los anuncios personalizados requieren además el permiso de seguimiento de Apple.",
+    "deviceStorage": "Almacenamiento en el dispositivo: los registros y ajustes de la app se guardan en el almacenamiento privado que Android o iOS separan para cada app, y no se envían a servidores gestionados por TeamCP salvo en los casos descritos en esta política.",
+    "securityProviders": "La seguridad de la información que tratan proveedores externos como los servicios de anuncios y Google se rige por la política de cada proveedor. Lo mismo se aplica a la información de pago que tratan Apple u ONE store."
+  }
 }

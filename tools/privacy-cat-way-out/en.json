@@ -3,16 +3,16 @@
   "title": "CatWayOut Privacy Policy",
   "description": "How CatWayOut stores data on your device, how ads and ad consent work, issue reports, and how to delete data.",
   "back": "CatWayOut game information",
-  "date": "Last updated: November 23, 2026",
-  "version": "Applies to version 1.0.0. We update this page and its date whenever features or the ad setup change.",
-  "summary": "You play without signing up or logging in, and your game records stay on your device. There are no in-app purchases. The ad service (Unity LevelPlay + Unity Ads) processes device information and advertising identifiers needed to deliver ads; on first launch the game asks whether you allow personalized ads and does not start the ad SDK before you choose. An issue report is sent to TeamCP's report server only when you send one yourself from Settings.",
+  "date": "Last updated: January 1, 2027",
+  "version": "Applies to Android version 1.0.0 and iPhone/iPad version 1.0. We update this page and its date whenever features or the ad setup change.",
+  "summary": "You play without signing up or logging in, and your game records are stored on your device and are not sent to TeamCP’s servers. In-app purchases differ by edition: the Google Play edition has none; the iPhone/iPad edition has a one-time “Remove ads” purchase; and in the ONE store edition you can buy “Remove ads” if the shop offers it (section 1). The ad service (Unity LevelPlay + Unity Ads) processes device information and advertising identifiers needed to deliver ads; on first launch the game asks whether you allow personalized ads and does not start the ad SDK before you choose. An issue report is sent to TeamCP's report server only when you send one yourself from Settings.",
   "contents": "Contents",
   "resources": "Third-party policies and your rights",
   "contact": "Privacy contact",
   "links": [
     "Unity game player privacy policy and rights requests",
     "How to reset or delete your Android advertising ID",
-    "Google Play data safety information",
+    "Google Play data safety information (Android edition)",
     "Google Privacy Policy"
   ],
   "sections": [
@@ -20,36 +20,38 @@
       "id": "scope",
       "title": "1. Scope and operator",
       "paragraphs": [
-        "TeamCP develops and operates the Android game “CatWayOut” (냥냥 길 비켜, com.teamcp.catwayout). This policy explains what information the game handles and the choices you have. Contact: teamcp.channel@gmail.com.",
-        "The game has no sign-up, login, chat or in-app purchases. It does not ask for or collect your name, email, phone number, precise location (GPS), contacts, microphone, camera, photos or storage. The permissions the app itself uses are internet and network state (ads and issue reports), vibration (effects) and the advertising ID (AD_ID). The Android ad services attribution and topics APIs and the WAKE_LOCK, RECEIVE_BOOT_COMPLETED and FOREGROUND_SERVICE permissions come from the ad SDK libraries. If you email support, we use your reply address and message only to answer you."
+        "TeamCP develops and operates the Android, iPhone and iPad game “CatWayOut” (냥냥 길 비켜, com.teamcp.catwayout). This policy explains what information the game handles and the choices you have. Contact: teamcp.channel@gmail.com. In this policy, “Android edition” means the Google Play and ONE store editions. Anything that does not name an edition applies to all editions.",
+        "The game has no sign-up, login or chat. It does not ask for or collect your name, email, phone number, precise location (GPS), contacts, microphone, camera, photos or storage. In the Android edition, the permissions the app itself uses are internet and network state (ads and issue reports), vibration (effects) and the advertising ID (AD_ID). The Android ad services attribution and topics APIs and the WAKE_LOCK, RECEIVE_BOOT_COMPLETED and FOREGROUND_SERVICE permissions come from the ad SDK libraries. The iPhone/iPad edition may ask for Apple’s app tracking permission for personalized ads (section 4). If you email support, we use your reply address and message only to answer you."
       ]
     },
     {
       "id": "local",
       "title": "2. Information stored on your device",
       "items": [
-        "Game records: best star rating per level, clear count, daily hint use, and a play log of actions and their times",
-        "Settings: sound effects, vibration, language and your personalized-ads choice",
+        "Game records: best star rating per level, clear count, progress in the current level, daily hint use and hints held, ad activity counts, and a play log of actions and their times (Android edition)",
+        "Settings: background music, sound effects, vibration, larger direction marks, language and your personalized-ads choice, whether you own “Remove ads” (ONE store and iPhone/iPad editions)",
         "Unsent issue reports: a report you sent is kept on the device (up to 50) until the server accepts it, then retried"
       ],
       "paragraphs": [
-        "This information is kept only in the app's private Android storage to keep your progress and settings. Game records and settings are never sent to a TeamCP server. There is no cloud save, and Android auto backup is turned off for this app, so it is not included in your Google account backup. The app contains no analytics tools (such as Firebase Analytics) and no automatic crash reporting."
+        "This information is stored in the app’s storage on your device to keep your progress and settings. Game records and settings are never sent to a TeamCP server. The app has no cloud save feature. The Android edition has Android auto backup turned off, so it is not included in your Google account backup. Records in the iPhone/iPad edition may be included in your device backup if you have it turned on (unsent issue reports are excluded from backup). The app contains no analytics tools (such as Firebase Analytics) and no automatic crash reporting."
       ]
     },
     {
       "id": "ads",
       "title": "3. Ads and what the ad services process",
       "paragraphs": [
-        "The game is free and supported by ads. The ad setup is Unity LevelPlay (ad mediation, Unity Technologies) with Unity Ads. It does not include AdMob, Firebase or any payment SDK.",
-        "A TeamCP house banner appears at the bottom of the screen. Once you choose your ad settings and a banner ad is ready, it can take that spot. Tapping the house banner opens the TeamCP website. Interstitial ads may appear between a cleared level and the next one, with limits on frequency and spacing. After your free hints run out, you can choose to watch a rewarded ad to completion for one hint.",
+        "The game is free and supported by ads. The ad setup is Unity LevelPlay (ad mediation, Unity Technologies) with Unity Ads. It does not include AdMob or Firebase. The Google Play edition has no payment SDK either. The purchase feature in the ONE store edition uses the ONE store payment SDK, and purchases in the iPhone/iPad edition use Apple StoreKit. The iPhone/iPad edition also includes the ironSource Ad Quality SDK.",
+        "A TeamCP house banner appears at the bottom of the screen. Once you choose your ad settings and a banner ad is ready, it can take that spot. Tapping the house banner opens the TeamCP website. After your free hints run out, you can choose to watch a rewarded ad to completion for three hints. If you have bought “Remove ads”, the bottom banner is not shown and you get hints without ads.",
         "To load and show ads, the ad services may process the following information."
       ],
       "items": [
-        "Advertising and SDK identifiers such as the advertising ID and app set ID",
+        "Advertising and SDK identifiers such as the advertising ID (on iPhone/iPad, the IDFA when you allow tracking) and the app set ID (Android)",
         "Device information such as model, operating system, language, screen, network type and carrier",
         "IP address and the approximate region derived from it",
         "Interactions such as ad impressions and clicks, and ad-related error and diagnostic information",
-        "Some information about apps installed on the device (for example, whether an app store is installed)"
+        "App usage time",
+        "These services may process purchase history for purposes such as measuring ad performance. Whether there are in-app purchases depends on the edition; see section 1.",
+        "(Android edition) Some information about apps installed on the device (for example, whether an app store is installed)"
       ],
       "after": [
         "The purposes are showing and measuring ads, preventing fraud (ad fraud), and, if you agree, personalized ads. The app tells the ad services that it is not directed at children. TeamCP does not receive individual user information collected by the ad services; we only see aggregated revenue and impression statistics in the dashboards."
@@ -59,14 +61,15 @@
       "id": "choices",
       "title": "4. Your ad choices",
       "items": [
-        "On first launch every user chooses between “Allow personalized ads” and “Only non-personalized ads”. Until you choose, the ad SDK is not started and no ad requests are sent. If you choose non-personalized ads, you see the same number of ads, but they are not personalized.",
-        "You can choose again at any time in Settings > “Ad consent”.",
-        "In Android Settings > Privacy > Ads you can reset or delete your advertising ID. When it is deleted, a string of zeros is sent instead and cannot be used for personalized ads.",
+        "On first launch every user chooses between “Allow personalized ads” and “Only non-personalized ads”. Until you choose, the ad SDK is not started and no ad requests are sent. If you choose non-personalized ads, you see the same number of ads, but they are not personalized. The first screen of the iPhone/iPad edition also offers “Decide later”; if you choose it, the ad SDK is not started. On that first screen you must tick the box “This game is for ages 14 and up” before the buttons work.",
+        "iPhone/iPad edition: if you chose “Allow personalized ads” and have not answered yet, Apple’s app tracking permission prompt appears when you try to watch a hint ad. Personalized ads are requested only when you have both consented to personalized ads and allowed tracking. You can play without allowing tracking, and you can turn the permission off in iPhone/iPad Settings.",
+        "You can choose again at any time in Settings > “Review ad consent”.",
+        "Android edition: In Android Settings > Privacy > Ads you can reset or delete your advertising ID. When it is deleted, a string of zeros is sent instead and cannot be used for personalized ads.",
         "You can ask to access, delete or opt out of ad data through the privacy icon in an ad or the procedure in Unity's policy below.",
         "If you turn off the internet connection, no ad requests are made; the game can be played offline."
       ],
       "paragraphs": [
-        "Your choice is stored only on the device and passed to the ad service (Unity LevelPlay) as a consent signal. Choosing “Only non-personalized ads” also sends a GDPR consent refusal and a do-not-sell (sale/sharing opt-out) signal under certain U.S. state laws."
+        "Your choice is stored only on the device and passed to the ad service (Unity LevelPlay) as a consent signal. Choosing “Only non-personalized ads” also sends a GDPR consent refusal and a do-not-sell (sale/sharing opt-out) signal under certain U.S. state laws. In the iPhone/iPad edition, even if you allowed personalized ads, when Apple app tracking is not allowed the same refusal signals are sent and non-personalized ads are requested."
       ]
     },
     {
@@ -87,7 +90,7 @@
       "id": "providers",
       "title": "6. Third-party services and international processing",
       "paragraphs": [
-        "Services from Unity LevelPlay/Unity Technologies and Google (Android ad services) are governed by their own policies. Ad information may be processed outside your country; see each provider's policy for recipients, locations and safeguards. Issue reports are stored on a hosting server in the Republic of Korea.",
+        "Services from Unity LevelPlay/Unity Technologies and Google (Android ad services) are governed by their own policies. Ad information may be processed outside your country; see each provider's policy for recipients, locations and safeguards. Issue reports are stored on a hosting server in the Republic of Korea. Google’s Android ad services apply to the Android edition. In-app purchases are processed by ONE store (ONE store edition) or Apple (iPhone/iPad edition), and each company’s policy applies.",
         "TeamCP does not sell user information. However, data processing in the ad ecosystem may count as a “sale” or “sharing” under some local laws, so please also review the providers' opt-out and rights information below."
       ]
     },
@@ -95,9 +98,9 @@
       "id": "delete-data",
       "title": "7. How to delete data, and retention",
       "items": [
-        "On the device: uninstall the app, or use Android Settings > Apps > CatWayOut > Storage > Clear data to delete all game data, including settings and unsent reports. Game records are not kept on any TeamCP server.",
+        "Android edition — On the device: uninstall the app, or use Android Settings > Apps > Cat Way Out > Storage > Clear data to delete all game data, including settings and unsent reports. Game records are not kept on any TeamCP server. In the iPhone/iPad edition, deleting the app removes the game records, settings and unsent reports stored on the device. Copies in a device backup may not be removed by deleting the app alone. A purchased “Remove ads” can be applied again with “Restore purchases”.",
         "Reports you sent: email teamcp.channel@gmail.com with the date you sent it and your device model (and, if possible, part of the text), and we will find and delete it.",
-        "Ad information: delete or reset your advertising ID and use the request procedure in Unity's policy. Uninstalling the app alone does not delete information already processed by ad providers.",
+        "Ad information: in the Android edition delete or reset your advertising ID, in the iPhone/iPad edition turn off app tracking in Settings, and use the request procedure in Unity's policy. Uninstalling the app alone does not delete information already processed by ad providers.",
         "Help: email teamcp.channel@gmail.com with the app name and your request. Do not send passwords or ID documents. For data TeamCP does not hold, we will point you to the provider's procedure."
       ],
       "paragraphs": [
@@ -115,17 +118,42 @@
       "id": "young-users",
       "title": "9. Children and parents",
       "paragraphs": [
-        "CatWayOut is a puzzle game about guiding cats off the board in the direction they face. It contains ads and is not directed at children under 13. The app tells the ad services that it is not directed at children, and it has no age check or parental consent feature.",
-        "If you believe information from a child under 13 has been processed, please contact us and we will explain how to delete it."
+        "CatWayOut is a puzzle game about guiding cats off the board in the direction they face. It contains ads and is not directed at children under 14. The app tells the ad services that it is not directed at children, and it has no age check or parental consent feature. The age 14+ box on the first screen of the iPhone/iPad edition is ticked by the user and does not verify actual age.",
+        "If you believe information from a child under 14 has been processed without a legal guardian's consent, please contact us. Once confirmed, we will delete the information TeamCP holds without delay and explain how to delete any other information."
       ]
     },
     {
       "id": "updates",
       "title": "10. Security and changes to this policy",
       "paragraphs": [
-        "Game data is kept in the app's private Android storage, which other apps cannot read. Ad and issue-report traffic uses encrypted connections (HTTPS).",
+        "Android edition: Game data is kept in the app's own Android storage. On Android 10 and earlier, however, other apps that have storage permission may be able to read the play log file. Ad and issue-report traffic uses encrypted connections (HTTPS). In the iPhone/iPad edition, game data is kept in the app’s storage on iOS.",
         "If features, SDKs or processing change, we update this policy and its date first and announce important changes on this page. This document is available in eight languages; if you think the translations differ, please contact us. The Korean version prevails."
       ]
     }
-  ]
+  ],
+  "revision": "2027-01-01-v1",
+  "purchases": [
+    [
+      "In-app purchases — Google Play edition",
+      ": it has no in-app purchase feature and no payment SDK."
+    ],
+    [
+      "In-app purchases — ONE store edition",
+      ": if “Remove ads” (one-time purchase) is offered under Settings > Shop, ONE store processes the payment and TeamCP does not receive your payment card details. The app checks the purchase through the ONE store payment SDK, stores whether you own it on the device, and does not send it to TeamCP’s servers. You can apply it again with “Restore purchases”. Once bought, the bottom banner disappears and you get hints without ads; the number you can get stays the same. “Remove ads” is the only item for purchase."
+    ],
+    [
+      "In-app purchases — iPhone/iPad edition",
+      ": under Settings > Shop you can buy “Remove ads” (one-time purchase) or use “Restore purchases”. Apple processes the payment and TeamCP does not receive your payment card details. Whether you own it is stored on the device and is not sent to TeamCP’s servers. Once bought, the bottom ad banner and the TeamCP house banner disappear and you get hints right away without ads; the number you can get stays the same. If you open the app again with the purchase confirmed, the ad services are not started. If a refund or other cancellation of the purchase is detected, ad removal is turned off. “Remove ads” is the only item for purchase."
+    ]
+  ],
+  "notice": {
+    "transferredAdData": "Advertising identifiers (Google advertising ID and app set ID on Android, the IDFA on iPhone/iPad when tracking is allowed, etc., to the extent device settings allow), IP address and approximate location derived from it, device model, operating system, app version, language, network information, and ad request, impression, click, completed-view, error and diagnostic information, app usage time and purchase history (details in the ads section of this policy)",
+    "adTransferRefusal": "If you turn off the internet connection, no ad requests or transfers take place. In the Android edition, if you delete the advertising ID in Android settings, it is not sent. In the iPhone/iPad edition, if you do not allow app tracking, the advertising identifier (IDFA) is not sent. If you do not want any transfer, you can stop using and uninstall the app; in that case you cannot use ads or ad rewards. To access or delete information already transferred, contact Unity (DPO@unity3d.com) or use the privacy icon in the ad.",
+    "deviceDeletion": "Information stored only on your device (app records, settings, and so on) is not held by TeamCP, so you can delete it yourself by clearing the app’s storage in Android settings (Android edition) or by uninstalling the app.",
+    "rightsProviders": "For information processed by outside providers such as the ad services and Google, you can also contact each provider at the contact listed in the overseas transfer notice above. For information about in-app purchases, you can also ask Apple (iPhone/iPad edition) or ONE store (ONE store edition).",
+    "childrenFacts": "This app does not ask you to enter a date of birth or age, and it has no age check or way to confirm a guardian’s consent. Because it does not treat users differently by age, the processing described in this policy also applies to users under 14. The app tells the ad services, at app level, that it is “not directed to children”. This is not the result of checking any individual user’s age. The age 14+ box on the first screen of the iPhone/iPad edition is ticked by the user and does not verify actual age.",
+    "childrenAds": "Personalized ads: on first launch the app asks whether to allow personalized ads and does not start the ad SDK until you choose. Users under 14 should not allow personalized ads and should choose the non-personalized option. If personalized ads were already allowed, you can change this in the app settings. The iPhone/iPad edition also has “Decide later”, and personalized ads additionally require Apple’s app tracking permission.",
+    "deviceStorage": "On-device storage: app records and settings are stored in the app-private storage that Android or iOS keeps separate for each app, and are not sent to servers operated by TeamCP except as described in this policy.",
+    "securityProviders": "Security for information processed by outside providers such as the ad services and Google follows each provider’s policy. The same applies to payment information processed by Apple or ONE store."
+  }
 }

@@ -26,6 +26,8 @@ const base = '/games/cat-way-out/privacy/';
 const origin = 'https://sjw0408.github.io';
 const route = code => code === 'ko' ? base : `${base}${code.toLowerCase()}/`;
 const esc = text => String(text).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+const purchases = entries => entries.map(([label, text]) =>
+  `      <p><strong>${esc(label)}</strong>${esc(text)}</p>`).join('\n');
 const paragraph = list => (list ?? []).map(text => `      <p>${esc(text)}</p>`).join('\n');
 const list = items => items?.length ? `      <ul>\n${items.map(text => `        <li>${esc(text)}</li>`).join('\n')}\n      </ul>` : '';
 const forbidden = ['Yarn Tangle Cats', 'com.teamcp.yarntangle', '냥이 털실 풀기'];
@@ -36,12 +38,21 @@ for (const [code, nativeName] of Object.entries(languages)) {
   for (const name of forbidden) assert.ok(!raw.includes(name), `${code}: forbidden name ${name}`);
   const data = JSON.parse(raw);
   assert.equal(data.language, code);
-  for (const key of ['title', 'description', 'back', 'date', 'version', 'summary', 'contents', 'resources', 'contact']) {
+  for (const key of ['title', 'description', 'back', 'date', 'revision', 'version', 'summary', 'contents', 'resources', 'contact']) {
     assert.equal(typeof data[key], 'string', `${code}: ${key}`);
     assert.ok(data[key].trim());
   }
   assert.deepEqual(data.sections.map(section => section.id), ids, `${code}: section drift`);
   assert.equal(data.links.length, 4);
+  assert.equal(data.purchases.length, 3);
+  for (const entry of data.purchases) {
+    assert.equal(entry.length, 2);
+    assert.ok(entry.every(value => typeof value === 'string' && value.trim()), `${code}: purchase text`);
+  }
+  for (const key of ['transferredAdData', 'adTransferRefusal', 'deviceDeletion', 'rightsProviders',
+    'childrenFacts', 'childrenAds', 'deviceStorage', 'securityProviders']) {
+    assert.ok(typeof data.notice[key] === 'string' && data.notice[key].trim(), `${code}: notice ${key}`);
+  }
   for (const section of data.sections) {
     assert.ok(section.title.trim());
     const text = [...(section.paragraphs ?? []), ...(section.items ?? []), ...(section.after ?? [])];
@@ -63,7 +74,7 @@ for (const [code, nativeName] of Object.entries(languages)) {
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#fff8ed">
   <meta name="description" content="${esc(data.description)}">
-  <meta name="policy-revision" content="2026-11-19-v1">
+  <meta name="policy-revision" content="${esc(data.revision)}">
   <title>${esc(data.title)}</title>
 ${shareTags(data.title, data.description, route(code), code)}
   <link rel="canonical" href="${origin}${route(code)}">
@@ -89,7 +100,7 @@ ${data.sections.map(section => `        <li><a href="#${section.id}">${esc(secti
     </nav>
 ${data.sections.map(section => `    <section aria-labelledby="${section.id}">
       <h2 id="${section.id}">${esc(section.title)}</h2>
-${paragraph(section.paragraphs)}
+${paragraph(section.paragraphs)}${section.id === 'scope' ? '\n' + purchases(data.purchases) : ''}
 ${list(section.items)}
 ${paragraph(section.after)}
     </section>`).join('\n')}
@@ -110,7 +121,8 @@ ${resources.map((href, i) => `        <li><a href="${href}">${esc(data.links[i])
 </html>
 `;
   // 개인정보 보호법 추가 고지(국외 이전·권리·만 14세 미만·안전성·보호책임자): tools/policy-notice.json
-  const html = applyPolicyNotice(baseHtml, 'cat-way-out', code);
+  const html = applyPolicyNotice(baseHtml, 'cat-way-out', code,
+    Object.fromEntries(Object.entries(data.notice).map(([key, value]) => [key, esc(value)])));
   assert.equal((html.match(/id="delete-data"/g) ?? []).length, 1, `${code}: #delete-data`);
   const target = resolve(root, `.${route(code)}`, 'index.html');
   let existing = null;

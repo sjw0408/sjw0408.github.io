@@ -21,15 +21,15 @@ export function officerHtml(lang) {
   return `<ul class="pipa-officer">${rows}</ul>${NL}<p>${D.officerNote[lang]}</p>`;
 }
 
-function pipaBlock(g, lang, { childrenAds, adPlatform, deviceStorage, deviceDeletion }) {
+function pipaBlock(g, lang, { childrenAds, adPlatform, deviceStorage, deviceDeletion, rightsProviders, childrenFacts, securityProviders }) {
   const t = D.pipa[lang], c = D.games[g];
   const mail = s => s.replaceAll('{mail}', D.mail);
-  const rights = [t.r_1, mail(t.r_2), t.r_3, deviceDeletion ?? t.r_4, t.r_5, t.r_6];
+  const rights = [t.r_1, mail(t.r_2), t.r_3, deviceDeletion ?? t.r_4, rightsProviders ?? t.r_5, t.r_6];
   const mode = D.adsMode[g] ?? 'choice';
   const adText = text => adPlatform ? `${adPlatform} · ${text}` : text;
   const signal = D.noSignal.includes(g) ? '' : ' ' + adText(t.c_signal);
   const ads = childrenAds ?? t['c_ads_' + { choice: 'choice', np: 'default_np', eea: 'eea', os: 'os' }[mode]];
-  const kids = [t.c_law, t.c_facts + signal, adText(ads), t.c_no_pi, t.c_guardian, t.c_delete];
+  const kids = [t.c_law, childrenFacts ?? (t.c_facts + signal), adText(ads), t.c_no_pi, t.c_guardian, t.c_delete];
   const parts = [adText(t.p_ads)];
   if (c.pgs || c.backup) parts.push(t.p_google);
   if (c.report) parts.push(t.p_report);
@@ -42,7 +42,7 @@ function pipaBlock(g, lang, { childrenAds, adPlatform, deviceStorage, deviceDele
   if (c.report) sec.push(t.s_ret_report);
   if (c.firebase) sec.push(t.s_ret_fb);
   if (!c.report && !c.firebase) sec.push(t.s_ret_none);
-  sec.push(t.s_ret_mail, t.s_third);
+  sec.push(t.s_ret_mail, securityProviders ?? t.s_third);
   return [D.pipaStyle,
     '<section id="pipa-notice" class="pipa" aria-labelledby="pipa-notice-h">',
     `<h2 id="pipa-notice-h">${t.title}</h2>`, `<p>${t.intro}</p>`,
@@ -53,10 +53,10 @@ function pipaBlock(g, lang, { childrenAds, adPlatform, deviceStorage, deviceDele
     `<p>${mail(t.o_contact)}</p>`, '</section>'].join(NL);
 }
 
-function xferForeign(g, lang, advertisingDataNote, adPlatform) {
+function xferForeign(g, lang, { advertisingDataNote, adPlatform, transferredAdData, adTransferRefusal }) {
   const x = D.xfer[lang], c = D.games[g], L = x.L;
   const out = [D.xferStyle, '<div class="xfer" id="overseas-transfer">', `<h3>${x.h}</h3>`, `<p>${x.intro}</p>`,
-    dl(adPlatform ? `${adPlatform} · ${x.ads_t}` : x.ads_t, 'xfer-ads', L, [x.u_who, x.u_country, [x.u_items, advertisingDataNote].filter(Boolean).join('<br>'), x.u_when, x.u_why, x.u_keep, x.u_basis, x.u_refuse])];
+    dl(adPlatform ? `${adPlatform} · ${x.ads_t}` : x.ads_t, 'xfer-ads', L, [x.u_who, x.u_country, [transferredAdData ?? x.u_items, advertisingDataNote].filter(Boolean).join('<br>'), x.u_when, x.u_why, x.u_keep, x.u_basis, adTransferRefusal ?? x.u_refuse])];
   const pgs = c.pgs, bk = c.backup;
   if (pgs || bk) {
     const p = pgs ? D.pgs[g][lang] : null;
@@ -78,11 +78,11 @@ function xferForeign(g, lang, advertisingDataNote, adPlatform) {
   return out.join(NL);
 }
 
-function xferKo(g, advertisingDataNote, adPlatform) {
+function xferKo(g, { advertisingDataNote, adPlatform, transferredAdData, adTransferRefusal }) {
   const k = D.xferKo, c = D.games[g], u = k.unity;
   const L = ['이전받는 자·연락처', '이전 국가', '이전 항목', '이전 시기·방법', '이전 목적', '보유·이용 기간', '이전 근거', '거부 방법과 효과'];
   const out = [D.xferStyle, '<div class="xfer" id="overseas-transfer">', `<h3>국외 이전 세부 고지 (${k.date} 추가)</h3>`, `<p>${k.intro}</p>`,
-    dl(adPlatform ? `${adPlatform} · ${k.ads_t}` : k.ads_t, 'xfer-ads', L, [u.who, u.country, [u.items, advertisingDataNote].filter(Boolean).join('<br>'), u.when, u.why, u.keep, u.basis, u.refuse])];
+    dl(adPlatform ? `${adPlatform} · ${k.ads_t}` : k.ads_t, 'xfer-ads', L, [u.who, u.country, [transferredAdData ?? u.items, advertisingDataNote].filter(Boolean).join('<br>'), u.when, u.why, u.keep, u.basis, adTransferRefusal ?? u.refuse])];
   if (c.pgs || c.backup) {
     const items = [], purpose = [], refuse = [];
     if (c.pgs) { items.push((c.pgs_label ?? 'Google Play 게임즈: ') + c.pgs); purpose.push(c.pgs_why ?? k.pgs_why_default); refuse.push(c.pgs_refuse); }
@@ -104,7 +104,7 @@ function xferKo(g, advertisingDataNote, adPlatform) {
 // 절의 끝(</section>) 바로 앞에 블록을 넣는다. 들여쓰기 공백은 블록 앞 줄에 그대로 남는다(기존 게시본과 같은 모양).
 function insertAt(s, pos, block) { return s.slice(0, pos) + NL + block + NL + s.slice(pos); }
 
-function insertXfer(s, g, lang, advertisingDataNote, adPlatform) {
+function insertXfer(s, g, lang, options) {
   if (lang === 'ko') {
     let m = null;
     for (const re of [/<h2[^>]*>[^<]*(국외 처리|해외 처리|외부 서비스와 정보 처리)[^<]*<\/h2>/, /<h2[^>]*>[^<]*광고와 선택[^<]*<\/h2>/]) {
@@ -113,12 +113,12 @@ function insertXfer(s, g, lang, advertisingDataNote, adPlatform) {
     if (!m) throw new Error(`${g}/${lang}: 국외 이전 고지 위치(국외 처리 절)를 찾지 못함`);
     const end = m.index + m[0].length;
     const nxt = /<\/section>|<h2/.exec(s.slice(end));
-    return insertAt(s, end + nxt.index, xferKo(g, advertisingDataNote, adPlatform));
+    return insertAt(s, end + nxt.index, xferKo(g, options));
   }
   let m = null;
   for (const id of ['providers', 'ads']) { m = new RegExp(`<h2 id="${id}"`).exec(s); if (m) break; }
   if (!m) throw new Error(`${g}/${lang}: providers·ads 절 없음`);
-  return insertAt(s, s.indexOf('</section>', m.index + m[0].length), xferForeign(g, lang, advertisingDataNote, adPlatform));
+  return insertAt(s, s.indexOf('</section>', m.index + m[0].length), xferForeign(g, lang, options));
 }
 
 function insertBeforeFooter(s, block) {
@@ -153,7 +153,7 @@ export function applyPolicyNotice(html, game, code, options = {}) {
   const lang = code.toLowerCase();
   if (!D.games[game]) throw new Error(`policy-notice.json에 ${game} 설정 없음`);
   let s = applyInserts(html, game, lang);
-  s = insertXfer(s, game, lang, options.advertisingDataNote, options.adPlatform);
+  s = insertXfer(s, game, lang, options);
   s = insertBeforeFooter(s, pipaBlock(game, lang, options));
   return addToc(s, D.toc[lang]);
 }
