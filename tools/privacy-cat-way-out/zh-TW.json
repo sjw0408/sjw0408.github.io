@@ -5,7 +5,7 @@
   "back": "CatWayOut 遊戲資訊",
   "date": "更新日期：2027年1月1日",
   "version": "適用版本：Android 1.0.0、iPhone・iPad 1.0。功能或廣告配置變更時，我們會修改本頁與更新日期。",
-  "summary": "無須註冊或登入即可遊玩，遊戲紀錄儲存在你的裝置上，不會傳送到 TeamCP 的伺服器。應用程式內購買依版本而異：Google Play 版沒有；iPhone・iPad 版有一次性購買的「移除廣告」；ONE store 版則在商店提供「移除廣告」時可以購買（第 1 項）。廣告服務（Unity LevelPlay + Unity Ads）會處理投放廣告所需的裝置資訊與廣告識別碼；首次啟動時會詢問你是否同意個人化廣告，在你做出選擇前不會啟動廣告 SDK。只有在你自行從設定送出問題回報時，回報內容才會傳送到 TeamCP 的回報接收伺服器。",
+  "summary": "無須註冊或登入即可遊玩，遊戲紀錄儲存在你的裝置上，不會傳送到 TeamCP 的伺服器。應用程式內購買依版本而異：Google Play 版與 iPhone・iPad 版沒有；ONE store 版則在商店提供「移除廣告」時可以購買（第 1 項）。廣告服務（Unity LevelPlay + Unity Ads）會處理投放廣告所需的裝置資訊與廣告識別碼；首次啟動時會詢問你是否同意個人化廣告，在你做出選擇前不會啟動廣告 SDK。只有在你自行從設定送出問題回報時，回報內容才會傳送到 TeamCP 的回報接收伺服器。",
   "contents": "目錄",
   "resources": "外部服務的政策與權利行使",
   "contact": "隱私權相關聯絡",
@@ -29,7 +29,7 @@
       "title": "2. 儲存在裝置上的資訊",
       "items": [
         "遊戲紀錄：各關最高星數、通關次數、目前關卡的進度、每日提示使用次數與持有提示數、廣告使用次數，以及遊玩操作與時間紀錄（Android 版）",
-        "設定：背景音樂、音效、震動、放大方向標記、語言，以及個人化廣告同意的選擇；另含是否已購買「移除廣告」（ONE store 版・iPhone・iPad 版）",
+        "設定：背景音樂、音效、震動、放大方向標記、語言，以及個人化廣告同意的選擇；另含是否已購買「移除廣告」（ONE store 版）",
         "尚未送出的問題回報：你送出的回報在伺服器接收前會保存在裝置上（最多 50 筆），並重新傳送"
       ],
       "paragraphs": [
@@ -40,8 +40,8 @@
       "id": "ads",
       "title": "3. 廣告與廣告服務處理的資訊",
       "paragraphs": [
-        "本遊戲免費，以廣告收入營運。廣告配置為 Unity LevelPlay（廣告中介，Unity Technologies）與 Unity Ads。不包含 AdMob 與 Firebase。Google Play 版也沒有付款 SDK。ONE store 版的購買功能使用 ONE store 付款 SDK，iPhone・iPad 版的購買使用 Apple StoreKit。iPhone・iPad 版還包含 ironSource Ad Quality SDK。",
-        "畫面底部會顯示 TeamCP 自家橫幅。你選擇廣告偏好後，如有已準備好的橫幅廣告，就可顯示在同一位置。點選自家橫幅會開啟 TeamCP 網站。免費提示用完後，你可以自行選擇看完獎勵型廣告來取得三個提示。若已購買「移除廣告」，不會顯示底部橫幅，取得提示也不需看廣告。",
+        "本遊戲免費，以廣告收入營運。廣告配置為 Unity LevelPlay（廣告中介，Unity Technologies）與 Unity Ads。不包含 AdMob 與 Firebase。Google Play 版也沒有付款 SDK。ONE store 版的購買功能使用 ONE store 付款 SDK。iPhone・iPad 版沒有應用程式內購買。iPhone・iPad 版還包含 ironSource Ad Quality SDK。",
+        "畫面底部會顯示 TeamCP 自家橫幅。你選擇廣告偏好後，如有已準備好的橫幅廣告，就可顯示在同一位置。點選自家橫幅會開啟 TeamCP 網站。免費提示用完後，你可以自行選擇看完獎勵型廣告來取得三個提示。ONE store 版若已購買「移除廣告」，不會顯示底部橫幅，取得提示也不需看廣告。iPhone・iPad 版沒有該購買。",
         "為了載入並顯示廣告，廣告服務可能會處理下列資訊。"
       ],
       "items": [
@@ -90,7 +90,7 @@
       "id": "providers",
       "title": "6. 外部服務與境外處理",
       "paragraphs": [
-        "Unity LevelPlay、Unity Technologies 與 Google（Android 廣告服務）的服務適用各業者自己的政策。廣告資訊可能在你居住的國家以外處理，接收者、處理地區與保護措施請參閱各業者的政策。問題回報儲存在大韓民國的代管伺服器。Google 的 Android 廣告服務適用於 Android 版。應用程式內購買由 ONE store（ONE store 版）或 Apple（iPhone・iPad 版）處理，適用各業者的政策。",
+        "Unity LevelPlay、Unity Technologies 與 Google（Android 廣告服務）的服務適用各業者自己的政策。廣告資訊可能在你居住的國家以外處理，接收者、處理地區與保護措施請參閱各業者的政策。問題回報儲存在大韓民國的代管伺服器。Google 的 Android 廣告服務適用於 Android 版。ONE store 版的應用程式內購買由 ONE store 處理，適用該業者的政策。iPhone・iPad 版沒有應用程式內購買。",
         "TeamCP 不會出售使用者資訊。不過，廣告生態系中的資料處理在部分地區的法律下可能被歸類為「出售」或「分享」，因此請一併參閱下方各業者的拒絕與權利行使說明。"
       ]
     },
@@ -98,7 +98,7 @@
       "id": "delete-data",
       "title": "7. 刪除方式與保存期間",
       "items": [
-        "Android 版 — 在裝置上：解除安裝應用程式，或前往 Android 的設定 > 應用程式 > 喵喵借過一下 > 儲存空間 > 清除資料，即可刪除包括設定與尚未送出的回報在內的所有遊戲資料。遊戲紀錄不會保存在 TeamCP 的伺服器。iPhone・iPad 版：刪除應用程式後，裝置上儲存的遊戲紀錄、設定與尚未送出的回報會一併刪除。裝置備份中的副本可能不會僅因刪除應用程式而刪除。已購買的「移除廣告」可用「恢復購買」重新套用。",
+        "Android 版 — 在裝置上：解除安裝應用程式，或前往 Android 的設定 > 應用程式 > 喵喵借過一下 > 儲存空間 > 清除資料，即可刪除包括設定與尚未送出的回報在內的所有遊戲資料。遊戲紀錄不會保存在 TeamCP 的伺服器。iPhone・iPad 版：刪除應用程式後，裝置上儲存的遊戲紀錄、設定與尚未送出的回報會一併刪除。裝置備份中的副本可能不會僅因刪除應用程式而刪除。ONE store 版已購買的「移除廣告」可用「恢復購買」重新套用。iPhone・iPad 版沒有「恢復購買」。",
         "已送出的問題回報：請寄信至 teamcp.channel@gmail.com，告知送出日期與裝置型號（如可能，請附上部分回報內容），我們會找出並刪除。",
         "廣告資訊：Android 版請刪除或重設廣告 ID，iPhone・iPad 版請在設定中關閉 App 追蹤許可，並使用 Unity 政策所載的請求程序。僅解除安裝應用程式，並不會刪除廣告業者已處理的資訊。",
         "協助請求：請寄信至 teamcp.channel@gmail.com，告知應用程式名稱與請求內容。請勿寄送密碼或身分證件。對於 TeamCP 未保存的資料，我們會說明相關業者的程序。"
@@ -131,7 +131,7 @@
       ]
     }
   ],
-  "revision": "2027-01-01-v1",
+  "revision": "2027-01-01-v2",
   "purchases": [
     [
       "應用程式內購買 — Google Play 版",
@@ -143,17 +143,17 @@
     ],
     [
       "應用程式內購買 — iPhone・iPad 版",
-      "：可在「設定」的「商店」購買「移除廣告」（一次性購買）或使用「恢復購買」。付款由 Apple 處理，TeamCP 不會收到你的付款卡資料。是否已購買儲存在裝置上，不會傳送到 TeamCP 的伺服器。購買後底部的廣告橫幅與 TeamCP 自有橫幅會消失，不需看廣告即可直接取得提示，可取得的次數相同。在已確認購買的狀態下重新開啟應用程式時，不會啟動廣告服務。若確認因退款等原因取消購買，移除廣告將被解除。可購買的商品只有「移除廣告」。"
+      "：沒有應用程式內購買、商店或「恢復購買」。"
     ]
   ],
   "notice": {
     "transferredAdData": "廣告識別碼（Android 的 Google 廣告 ID・應用程式集 ID、允許追蹤時 iPhone・iPad 的廣告識別碼（IDFA）等，在裝置設定允許的範圍內）、IP 位址及據此推估的大略位置、裝置型號・作業系統・App 版本・語言・網路資訊、廣告請求・曝光・點擊・觀看完成・錯誤・診斷資訊、App 使用時間、購買紀錄（詳見本政策的廣告項目）",
     "adTransferRefusal": "關閉網際網路連線後，不會發生廣告請求與傳送。Android 版：在 Android 設定中刪除廣告 ID 後，不會傳送廣告 ID。iPhone・iPad 版：未允許 App 追蹤時，不會傳送廣告識別碼（IDFA）。若不希望有任何傳送，可停止使用並刪除 App，此時將無法使用廣告與廣告獎勵。已移轉資訊的查閱・刪除，可向 Unity（DPO@unity3d.com）或透過廣告中的隱私權圖示提出。",
     "deviceDeletion": "僅儲存在裝置上的資訊（App 紀錄、設定等）不由 TeamCP 保存，您可在 Android 設定中清除 App 儲存空間（Android 版），或解除安裝 App 自行刪除。",
-    "rightsProviders": "廣告服務、Google 等外部業者處理的資訊，也可透過上方國外移轉告知中列出的各業者聯絡方式提出要求。應用程式內購買的相關資訊，也可向 Apple（iPhone・iPad 版）或 ONE store（ONE store 版）提出要求。",
+    "rightsProviders": "廣告服務、Google 等外部業者處理的資訊，也可透過上方國外移轉告知中列出的各業者聯絡方式提出要求。應用程式內購買的相關資訊，也可向 ONE store（ONE store 版）提出要求。iPhone・iPad 版沒有應用程式內購買。",
     "childrenFacts": "本 App 不要求輸入出生日期或年齡，也沒有年齡確認或確認法定代理人同意的功能。由於不依年齡區分處理方式，本政策所述的處理同樣適用於未滿 14 歲的使用者。 App 以 App 為單位向廣告服務傳送「非以兒童為對象」的訊號，這並非確認個別使用者年齡的結果。iPhone・iPad 版首次畫面的 14 歲以上確認欄由使用者自行勾選，並不核實實際年齡。",
     "childrenAds": "個人化廣告：首次啟動時，App 會詢問是否允許個人化廣告，在您選擇前不會啟動廣告 SDK。未滿 14 歲的使用者請勿允許個人化廣告，並選擇非個人化廣告。若已允許，可在 App 設定中變更。iPhone・iPad 版另有「稍後再決定」，個人化廣告還需要 Apple 的 App 追蹤許可。",
     "deviceStorage": "裝置內儲存：App 紀錄與設定儲存在 Android 或 iOS 為每個 App 分開管理的 App 專用儲存空間，除本政策所述情形外，不會傳送到 TeamCP 營運的伺服器。",
-    "securityProviders": "廣告服務、Google 等外部業者處理之資訊的安全措施，依各業者的政策辦理。Apple、ONE store 處理的付款資訊亦同。"
+    "securityProviders": "廣告服務、Google 等外部業者處理之資訊的安全措施，依各業者的政策辦理。ONE store 處理的付款資訊亦同。"
   }
 }

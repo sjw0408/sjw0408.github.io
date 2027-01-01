@@ -5,7 +5,7 @@
   "back": "Spielinformationen zu CatWayOut",
   "date": "Zuletzt aktualisiert: 1. Januar 2027",
   "version": "Gilt für Version Android 1.0.0 und iPhone/iPad 1.0. Wenn sich Funktionen oder die Werbeeinbindung ändern, aktualisieren wir diese Seite und ihr Datum.",
-  "summary": "Du spielst ohne Registrierung oder Anmeldung, und deine Spielstände werden auf deinem Gerät gespeichert und nicht an Server von TeamCP gesendet. In-App-Käufe hängen von der Ausgabe ab: Die Google-Play-Ausgabe hat keine, die iPhone/iPad-Ausgabe hat den Einmalkauf „Werbung entfernen“, und in der ONE-store-Ausgabe kannst du „Werbung entfernen“ kaufen, wenn der Shop es anbietet (Abschnitt 1). Der Werbedienst (Unity LevelPlay + Unity Ads) verarbeitet Geräteinformationen und Werbe-IDs, die für die Auslieferung von Werbung nötig sind; beim ersten Start fragt das Spiel, ob du personalisierte Werbung erlaubst, und startet das Werbe-SDK erst, nachdem du gewählt hast. Eine Fehlermeldung wird nur dann an den Meldungsserver von TeamCP gesendet, wenn du sie selbst in den Einstellungen absendest.",
+  "summary": "Du spielst ohne Registrierung oder Anmeldung, und deine Spielstände werden auf deinem Gerät gespeichert und nicht an Server von TeamCP gesendet. In-App-Käufe hängen von der Ausgabe ab: Die Google-Play-Ausgabe und die iPhone/iPad-Ausgabe haben keine, und in der ONE-store-Ausgabe kannst du „Werbung entfernen“ kaufen, wenn der Shop es anbietet (Abschnitt 1). Der Werbedienst (Unity LevelPlay + Unity Ads) verarbeitet Geräteinformationen und Werbe-IDs, die für die Auslieferung von Werbung nötig sind; beim ersten Start fragt das Spiel, ob du personalisierte Werbung erlaubst, und startet das Werbe-SDK erst, nachdem du gewählt hast. Eine Fehlermeldung wird nur dann an den Meldungsserver von TeamCP gesendet, wenn du sie selbst in den Einstellungen absendest.",
   "contents": "Inhalt",
   "resources": "Richtlinien von Drittanbietern und deine Rechte",
   "contact": "Kontakt zum Datenschutz",
@@ -29,7 +29,7 @@
       "title": "2. Auf deinem Gerät gespeicherte Informationen",
       "items": [
         "Spielstände: beste Sternebewertung je Level, Anzahl der abgeschlossenen Runden, Fortschritt im laufenden Level, tägliche Nutzung von Hinweisen und vorhandene Hinweise, Zähler zur Werbenutzung und ein Spielprotokoll mit Aktionen und Zeitpunkten (Android-Ausgabe)",
-        "Einstellungen: Hintergrundmusik, Soundeffekte, Vibration, größere Richtungsmarken, Sprache und deine Wahl zu personalisierter Werbung, ob du „Werbung entfernen“ besitzt (ONE-store- und iPhone/iPad-Ausgabe)",
+        "Einstellungen: Hintergrundmusik, Soundeffekte, Vibration, größere Richtungsmarken, Sprache und deine Wahl zu personalisierter Werbung, ob du „Werbung entfernen“ besitzt (ONE-store-Ausgabe)",
         "Nicht gesendete Fehlermeldungen: Eine von dir abgeschickte Meldung wird auf dem Gerät aufbewahrt (bis zu 50), bis der Server sie annimmt, und erneut gesendet"
       ],
       "paragraphs": [
@@ -40,8 +40,8 @@
       "id": "ads",
       "title": "3. Werbung und was die Werbedienste verarbeiten",
       "paragraphs": [
-        "Das Spiel ist kostenlos und finanziert sich über Werbung. Die Werbeeinbindung besteht aus Unity LevelPlay (Werbe-Mediation, Unity Technologies) mit Unity Ads. AdMob und Firebase sind nicht enthalten. Die Google-Play-Ausgabe hat auch kein Zahlungs-SDK. Die Kauffunktion der ONE-store-Ausgabe nutzt das Zahlungs-SDK von ONE store, Käufe in der iPhone/iPad-Ausgabe nutzen Apple StoreKit. Die iPhone/iPad-Ausgabe enthält außerdem das ironSource Ad Quality SDK.",
-        "Am unteren Bildschirmrand erscheint ein eigenes Banner von TeamCP. Wenn du deine Werbeauswahl getroffen hast und eine Banneranzeige bereitsteht, kann sie diesen Platz einnehmen. Beim Antippen des eigenen Banners öffnet sich die TeamCP-Website. Sind die kostenlosen Hinweise aufgebraucht, kannst du freiwillig eine Prämienanzeige vollständig ansehen, um drei Hinweise zu erhalten. Wenn du „Werbung entfernen“ gekauft hast, wird das Banner am unteren Rand nicht angezeigt und du erhältst Hinweise ohne Werbung.",
+        "Das Spiel ist kostenlos und finanziert sich über Werbung. Die Werbeeinbindung besteht aus Unity LevelPlay (Werbe-Mediation, Unity Technologies) mit Unity Ads. AdMob und Firebase sind nicht enthalten. Die Google-Play-Ausgabe hat auch kein Zahlungs-SDK. Die Kauffunktion der ONE-store-Ausgabe nutzt das Zahlungs-SDK von ONE store. Die iPhone/iPad-Ausgabe hat keine In-App-Käufe. Die iPhone/iPad-Ausgabe enthält außerdem das ironSource Ad Quality SDK.",
+        "Am unteren Bildschirmrand erscheint ein eigenes Banner von TeamCP. Wenn du deine Werbeauswahl getroffen hast und eine Banneranzeige bereitsteht, kann sie diesen Platz einnehmen. Beim Antippen des eigenen Banners öffnet sich die TeamCP-Website. Sind die kostenlosen Hinweise aufgebraucht, kannst du freiwillig eine Prämienanzeige vollständig ansehen, um drei Hinweise zu erhalten. Wenn du in der ONE-store-Ausgabe „Werbung entfernen“ gekauft hast, wird das Banner am unteren Rand nicht angezeigt und du erhältst Hinweise ohne Werbung. Die iPhone/iPad-Ausgabe hat diesen Kauf nicht.",
         "Um Anzeigen zu laden und anzuzeigen, können die Werbedienste folgende Informationen verarbeiten."
       ],
       "items": [
@@ -90,7 +90,7 @@
       "id": "providers",
       "title": "6. Drittanbieterdienste und Verarbeitung im Ausland",
       "paragraphs": [
-        "Für die Dienste von Unity LevelPlay/Unity Technologies und Google (Android-Werbedienste) gelten deren eigene Richtlinien. Werbeinformationen können außerhalb deines Landes verarbeitet werden; Empfänger, Orte und Schutzmaßnahmen findest du in der Richtlinie des jeweiligen Anbieters. Fehlermeldungen werden auf einem Hosting-Server in der Republik Korea gespeichert. Die Android-Werbedienste von Google betreffen die Android-Ausgabe. In-App-Käufe werden von ONE store (ONE-store-Ausgabe) oder Apple (iPhone/iPad-Ausgabe) abgewickelt; es gilt die Richtlinie des jeweiligen Unternehmens.",
+        "Für die Dienste von Unity LevelPlay/Unity Technologies und Google (Android-Werbedienste) gelten deren eigene Richtlinien. Werbeinformationen können außerhalb deines Landes verarbeitet werden; Empfänger, Orte und Schutzmaßnahmen findest du in der Richtlinie des jeweiligen Anbieters. Fehlermeldungen werden auf einem Hosting-Server in der Republik Korea gespeichert. Die Android-Werbedienste von Google betreffen die Android-Ausgabe. In-App-Käufe der ONE-store-Ausgabe werden von ONE store abgewickelt; es gilt dessen Richtlinie. Die iPhone/iPad-Ausgabe hat keine In-App-Käufe.",
         "TeamCP verkauft keine Nutzerdaten. Die Datenverarbeitung im Werbe-Ökosystem kann jedoch nach manchen örtlichen Gesetzen als „Verkauf“ oder „Weitergabe“ gelten; bitte lies daher auch die unten aufgeführten Informationen der Anbieter zu Widerspruch und Rechten."
       ]
     },
@@ -98,7 +98,7 @@
       "id": "delete-data",
       "title": "7. Löschen von Daten und Speicherdauer",
       "items": [
-        "Android-Ausgabe – Auf dem Gerät: Deinstalliere die App oder nutze in Android Einstellungen > Apps > Katzen-Ausgang > Speicher > Daten löschen, um alle Spieldaten einschließlich Einstellungen und nicht gesendeter Meldungen zu löschen. Spielstände werden auf keinem Server von TeamCP gespeichert. In der iPhone/iPad-Ausgabe werden beim Löschen der App die auf dem Gerät gespeicherten Spielstände, Einstellungen und nicht gesendeten Meldungen gelöscht. Kopien in einer Gerätesicherung werden durch das Löschen der App allein möglicherweise nicht entfernt. Ein gekauftes „Werbung entfernen“ kannst du mit „Käufe wiederherstellen“ erneut anwenden.",
+        "Android-Ausgabe – Auf dem Gerät: Deinstalliere die App oder nutze in Android Einstellungen > Apps > Katzen-Ausgang > Speicher > Daten löschen, um alle Spieldaten einschließlich Einstellungen und nicht gesendeter Meldungen zu löschen. Spielstände werden auf keinem Server von TeamCP gespeichert. In der iPhone/iPad-Ausgabe werden beim Löschen der App die auf dem Gerät gespeicherten Spielstände, Einstellungen und nicht gesendeten Meldungen gelöscht. Kopien in einer Gerätesicherung werden durch das Löschen der App allein möglicherweise nicht entfernt. In der ONE-store-Ausgabe kannst du ein gekauftes „Werbung entfernen“ mit „Käufe wiederherstellen“ erneut anwenden. Die iPhone/iPad-Ausgabe hat keine „Käufe wiederherstellen“-Funktion.",
         "Gesendete Meldungen: Schreib an teamcp.channel@gmail.com mit dem Sendedatum und deinem Gerätemodell (und wenn möglich einem Teil des Textes); wir suchen die Meldung heraus und löschen sie.",
         "Werbeinformationen: Lösche in der Android-Ausgabe deine Werbe-ID oder setze sie zurück, schalte in der iPhone/iPad-Ausgabe das Tracking in den Einstellungen aus und nutze das Antragsverfahren in der Richtlinie von Unity. Das Deinstallieren der App allein löscht keine Informationen, die Werbeanbieter bereits verarbeitet haben.",
         "Hilfe: Schreib an teamcp.channel@gmail.com mit dem Namen der App und deinem Anliegen. Sende keine Passwörter oder Ausweisdokumente. Für Daten, die TeamCP nicht speichert, nennen wir dir das Verfahren des jeweiligen Anbieters."
@@ -131,7 +131,7 @@
       ]
     }
   ],
-  "revision": "2027-01-01-v1",
+  "revision": "2027-01-01-v2",
   "purchases": [
     [
       "In-App-Käufe – Google-Play-Ausgabe",
@@ -143,17 +143,17 @@
     ],
     [
       "In-App-Käufe – iPhone/iPad-Ausgabe",
-      ": Unter Einstellungen > Shop kannst du „Werbung entfernen“ (Einmalkauf) kaufen oder „Käufe wiederherstellen“ nutzen. Apple wickelt die Zahlung ab, und TeamCP erhält deine Zahlungskartendaten nicht. Ob du den Kauf besitzt, wird auf dem Gerät gespeichert und nicht an Server von TeamCP gesendet. Nach dem Kauf verschwinden das Werbebanner am unteren Rand und das eigene TeamCP-Banner, und du erhältst Hinweise sofort ohne Werbung; wie viele du erhalten kannst, bleibt gleich. Wenn du die App mit bestätigtem Kauf neu startest, werden die Werbedienste nicht gestartet. Wird eine Erstattung oder sonstige Stornierung des Kaufs festgestellt, wird die Werbeentfernung aufgehoben. „Werbung entfernen“ ist der einzige Kaufartikel."
+      ": Es gibt keine In-App-Käufe, keinen Shop und keine „Käufe wiederherstellen“-Funktion."
     ]
   ],
   "notice": {
     "transferredAdData": "Werbe-IDs (Google-Werbe-ID und App-Set-ID unter Android, IDFA auf iPhone/iPad bei erlaubtem Tracking usw., soweit die Geräteeinstellungen es zulassen), IP-Adresse und daraus abgeleiteter ungefährer Standort, Gerätemodell, Betriebssystem, App-Version, Sprache, Netzwerkinformationen sowie Informationen zu Werbeanfragen, Einblendungen, Klicks, vollständigen Ansichten, Fehlern und Diagnose, Nutzungsdauer der App und Kaufverlauf (Einzelheiten im Werbeabschnitt dieser Richtlinie)",
     "adTransferRefusal": "Wenn du die Internetverbindung ausschaltest, finden keine Werbeanfragen und Übermittlungen statt. In der Android-Ausgabe wird die Werbe-ID nicht gesendet, wenn du sie in den Android-Einstellungen löschst. In der iPhone/iPad-Ausgabe wird die Werbekennung (IDFA) nicht gesendet, wenn du das App-Tracking nicht erlaubst. Wenn du gar keine Übermittlung möchtest, kannst du die App nicht mehr nutzen und deinstallieren; dann kannst du Werbung und Werbe-Belohnungen nicht nutzen. Auskunft über oder Löschung von bereits übermittelten Daten kannst du bei Unity (DPO@unity3d.com) oder über das Datenschutzsymbol in der Anzeige beantragen.",
     "deviceDeletion": "Daten, die nur auf deinem Gerät gespeichert sind (App-Verlauf, Einstellungen usw.), werden nicht von TeamCP gespeichert. Du kannst sie selbst durch Löschen des App-Speichers in den Android-Einstellungen (Android-Ausgabe) oder durch Deinstallieren der App entfernen.",
-    "rightsProviders": "Für Daten, die externe Anbieter wie die Werbedienste und Google verarbeiten, kannst du dich auch an den jeweiligen Anbieter unter dem im obigen Hinweis zur Übermittlung ins Ausland genannten Kontakt wenden. Zu Daten über In-App-Käufe kannst du dich auch an Apple (iPhone/iPad-Ausgabe) oder ONE store (ONE-store-Ausgabe) wenden.",
+    "rightsProviders": "Für Daten, die externe Anbieter wie die Werbedienste und Google verarbeiten, kannst du dich auch an den jeweiligen Anbieter unter dem im obigen Hinweis zur Übermittlung ins Ausland genannten Kontakt wenden. Zu Daten über In-App-Käufe kannst du dich auch an ONE store (ONE-store-Ausgabe) wenden. Die iPhone/iPad-Ausgabe hat keine In-App-Käufe.",
     "childrenFacts": "Diese App verlangt keine Eingabe von Geburtsdatum oder Alter und hat weder eine Altersprüfung noch eine Möglichkeit, die Einwilligung eines gesetzlichen Vertreters zu bestätigen. Da sie Nutzer nicht nach Alter unterscheidet, gilt die in dieser Richtlinie beschriebene Verarbeitung auch für Nutzer unter 14 Jahren. Die App teilt den Werbediensten auf App-Ebene mit, dass sie „nicht an Kinder gerichtet“ ist. Das ist nicht das Ergebnis einer Altersprüfung einzelner Nutzer. Das Kästchen „ab 14 Jahren“ auf dem ersten Bildschirm der iPhone/iPad-Ausgabe kreuzt der Nutzer selbst an; das tatsächliche Alter wird damit nicht geprüft.",
     "childrenAds": "Personalisierte Werbung: Beim ersten Start fragt die App, ob personalisierte Werbung erlaubt werden soll, und startet das Werbe-SDK erst nach deiner Auswahl. Nutzer unter 14 Jahren sollten personalisierte Werbung nicht erlauben und die nicht personalisierte Option wählen. Wurde sie bereits erlaubt, kannst du das in den App-Einstellungen ändern. Die iPhone/iPad-Ausgabe hat außerdem „Später entscheiden“, und personalisierte Werbung erfordert zusätzlich Apples Tracking-Erlaubnis.",
     "deviceStorage": "Speicherung auf dem Gerät: App-Verlauf und Einstellungen werden im App-eigenen Speicher abgelegt, den Android oder iOS für jede App getrennt halten, und – außer in den in dieser Richtlinie beschriebenen Fällen – nicht an von TeamCP betriebene Server gesendet.",
-    "securityProviders": "Für die Sicherheit von Daten, die externe Anbieter wie die Werbedienste und Google verarbeiten, gelten die Richtlinien des jeweiligen Anbieters. Dasselbe gilt für Zahlungsdaten, die Apple oder ONE store verarbeiten."
+    "securityProviders": "Für die Sicherheit von Daten, die externe Anbieter wie die Werbedienste und Google verarbeiten, gelten die Richtlinien des jeweiligen Anbieters. Dasselbe gilt für Zahlungsdaten, die ONE store verarbeitet."
   }
 }

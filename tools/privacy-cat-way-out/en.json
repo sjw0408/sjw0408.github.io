@@ -5,7 +5,7 @@
   "back": "CatWayOut game information",
   "date": "Last updated: January 1, 2027",
   "version": "Applies to Android version 1.0.0 and iPhone/iPad version 1.0. We update this page and its date whenever features or the ad setup change.",
-  "summary": "You play without signing up or logging in, and your game records are stored on your device and are not sent to TeamCP’s servers. In-app purchases differ by edition: the Google Play edition has none; the iPhone/iPad edition has a one-time “Remove ads” purchase; and in the ONE store edition you can buy “Remove ads” if the shop offers it (section 1). The ad service (Unity LevelPlay + Unity Ads) processes device information and advertising identifiers needed to deliver ads; on first launch the game asks whether you allow personalized ads and does not start the ad SDK before you choose. An issue report is sent to TeamCP's report server only when you send one yourself from Settings.",
+  "summary": "You play without signing up or logging in, and your game records are stored on your device and are not sent to TeamCP’s servers. In-app purchases differ by edition: the Google Play and iPhone/iPad editions have none; in the ONE store edition you can buy “Remove ads” if the shop offers it (section 1). The ad service (Unity LevelPlay + Unity Ads) processes device information and advertising identifiers needed to deliver ads; on first launch the game asks whether you allow personalized ads and does not start the ad SDK before you choose. An issue report is sent to TeamCP's report server only when you send one yourself from Settings.",
   "contents": "Contents",
   "resources": "Third-party policies and your rights",
   "contact": "Privacy contact",
@@ -29,7 +29,7 @@
       "title": "2. Information stored on your device",
       "items": [
         "Game records: best star rating per level, clear count, progress in the current level, daily hint use and hints held, ad activity counts, and a play log of actions and their times (Android edition)",
-        "Settings: background music, sound effects, vibration, larger direction marks, language and your personalized-ads choice, whether you own “Remove ads” (ONE store and iPhone/iPad editions)",
+        "Settings: background music, sound effects, vibration, larger direction marks, language and your personalized-ads choice, whether you own “Remove ads” (ONE store edition)",
         "Unsent issue reports: a report you sent is kept on the device (up to 50) until the server accepts it, then retried"
       ],
       "paragraphs": [
@@ -40,8 +40,8 @@
       "id": "ads",
       "title": "3. Ads and what the ad services process",
       "paragraphs": [
-        "The game is free and supported by ads. The ad setup is Unity LevelPlay (ad mediation, Unity Technologies) with Unity Ads. It does not include AdMob or Firebase. The Google Play edition has no payment SDK either. The purchase feature in the ONE store edition uses the ONE store payment SDK, and purchases in the iPhone/iPad edition use Apple StoreKit. The iPhone/iPad edition also includes the ironSource Ad Quality SDK.",
-        "A TeamCP house banner appears at the bottom of the screen. Once you choose your ad settings and a banner ad is ready, it can take that spot. Tapping the house banner opens the TeamCP website. After your free hints run out, you can choose to watch a rewarded ad to completion for three hints. If you have bought “Remove ads”, the bottom banner is not shown and you get hints without ads.",
+        "The game is free and supported by ads. The ad setup is Unity LevelPlay (ad mediation, Unity Technologies) with Unity Ads. It does not include AdMob or Firebase. The Google Play edition has no payment SDK either. The purchase feature in the ONE store edition uses the ONE store payment SDK. The iPhone/iPad edition has no in-app purchases. The iPhone/iPad edition also includes the ironSource Ad Quality SDK.",
+        "A TeamCP house banner appears at the bottom of the screen. Once you choose your ad settings and a banner ad is ready, it can take that spot. Tapping the house banner opens the TeamCP website. After your free hints run out, you can choose to watch a rewarded ad to completion for three hints. In the ONE store edition, if you have bought “Remove ads”, the bottom banner is not shown and you get hints without ads. The iPhone/iPad edition has no such purchase.",
         "To load and show ads, the ad services may process the following information."
       ],
       "items": [
@@ -90,7 +90,7 @@
       "id": "providers",
       "title": "6. Third-party services and international processing",
       "paragraphs": [
-        "Services from Unity LevelPlay/Unity Technologies and Google (Android ad services) are governed by their own policies. Ad information may be processed outside your country; see each provider's policy for recipients, locations and safeguards. Issue reports are stored on a hosting server in the Republic of Korea. Google’s Android ad services apply to the Android edition. In-app purchases are processed by ONE store (ONE store edition) or Apple (iPhone/iPad edition), and each company’s policy applies.",
+        "Services from Unity LevelPlay/Unity Technologies and Google (Android ad services) are governed by their own policies. Ad information may be processed outside your country; see each provider's policy for recipients, locations and safeguards. Issue reports are stored on a hosting server in the Republic of Korea. Google’s Android ad services apply to the Android edition. In-app purchases in the ONE store edition are processed by ONE store, and its policy applies. The iPhone/iPad edition has no in-app purchases.",
         "TeamCP does not sell user information. However, data processing in the ad ecosystem may count as a “sale” or “sharing” under some local laws, so please also review the providers' opt-out and rights information below."
       ]
     },
@@ -98,7 +98,7 @@
       "id": "delete-data",
       "title": "7. How to delete data, and retention",
       "items": [
-        "Android edition — On the device: uninstall the app, or use Android Settings > Apps > Cat Way Out > Storage > Clear data to delete all game data, including settings and unsent reports. Game records are not kept on any TeamCP server. In the iPhone/iPad edition, deleting the app removes the game records, settings and unsent reports stored on the device. Copies in a device backup may not be removed by deleting the app alone. A purchased “Remove ads” can be applied again with “Restore purchases”.",
+        "Android edition — On the device: uninstall the app, or use Android Settings > Apps > Cat Way Out > Storage > Clear data to delete all game data, including settings and unsent reports. Game records are not kept on any TeamCP server. In the iPhone/iPad edition, deleting the app removes the game records, settings and unsent reports stored on the device. Copies in a device backup may not be removed by deleting the app alone. In the ONE store edition, a purchased “Remove ads” can be applied again with “Restore purchases”. The iPhone/iPad edition has no “Restore purchases”.",
         "Reports you sent: email teamcp.channel@gmail.com with the date you sent it and your device model (and, if possible, part of the text), and we will find and delete it.",
         "Ad information: in the Android edition delete or reset your advertising ID, in the iPhone/iPad edition turn off app tracking in Settings, and use the request procedure in Unity's policy. Uninstalling the app alone does not delete information already processed by ad providers.",
         "Help: email teamcp.channel@gmail.com with the app name and your request. Do not send passwords or ID documents. For data TeamCP does not hold, we will point you to the provider's procedure."
@@ -131,7 +131,7 @@
       ]
     }
   ],
-  "revision": "2027-01-01-v1",
+  "revision": "2027-01-01-v2",
   "purchases": [
     [
       "In-app purchases — Google Play edition",
@@ -143,17 +143,17 @@
     ],
     [
       "In-app purchases — iPhone/iPad edition",
-      ": under Settings > Shop you can buy “Remove ads” (one-time purchase) or use “Restore purchases”. Apple processes the payment and TeamCP does not receive your payment card details. Whether you own it is stored on the device and is not sent to TeamCP’s servers. Once bought, the bottom ad banner and the TeamCP house banner disappear and you get hints right away without ads; the number you can get stays the same. If you open the app again with the purchase confirmed, the ad services are not started. If a refund or other cancellation of the purchase is detected, ad removal is turned off. “Remove ads” is the only item for purchase."
+      ": there are no in-app purchases, no shop and no “Restore purchases.”"
     ]
   ],
   "notice": {
     "transferredAdData": "Advertising identifiers (Google advertising ID and app set ID on Android, the IDFA on iPhone/iPad when tracking is allowed, etc., to the extent device settings allow), IP address and approximate location derived from it, device model, operating system, app version, language, network information, and ad request, impression, click, completed-view, error and diagnostic information, app usage time and purchase history (details in the ads section of this policy)",
     "adTransferRefusal": "If you turn off the internet connection, no ad requests or transfers take place. In the Android edition, if you delete the advertising ID in Android settings, it is not sent. In the iPhone/iPad edition, if you do not allow app tracking, the advertising identifier (IDFA) is not sent. If you do not want any transfer, you can stop using and uninstall the app; in that case you cannot use ads or ad rewards. To access or delete information already transferred, contact Unity (DPO@unity3d.com) or use the privacy icon in the ad.",
     "deviceDeletion": "Information stored only on your device (app records, settings, and so on) is not held by TeamCP, so you can delete it yourself by clearing the app’s storage in Android settings (Android edition) or by uninstalling the app.",
-    "rightsProviders": "For information processed by outside providers such as the ad services and Google, you can also contact each provider at the contact listed in the overseas transfer notice above. For information about in-app purchases, you can also ask Apple (iPhone/iPad edition) or ONE store (ONE store edition).",
+    "rightsProviders": "For information processed by outside providers such as the ad services and Google, you can also contact each provider at the contact listed in the overseas transfer notice above. For information about in-app purchases, you can also ask ONE store (ONE store edition). The iPhone/iPad edition has no in-app purchases.",
     "childrenFacts": "This app does not ask you to enter a date of birth or age, and it has no age check or way to confirm a guardian’s consent. Because it does not treat users differently by age, the processing described in this policy also applies to users under 14. The app tells the ad services, at app level, that it is “not directed to children”. This is not the result of checking any individual user’s age. The age 14+ box on the first screen of the iPhone/iPad edition is ticked by the user and does not verify actual age.",
     "childrenAds": "Personalized ads: on first launch the app asks whether to allow personalized ads and does not start the ad SDK until you choose. Users under 14 should not allow personalized ads and should choose the non-personalized option. If personalized ads were already allowed, you can change this in the app settings. The iPhone/iPad edition also has “Decide later”, and personalized ads additionally require Apple’s app tracking permission.",
     "deviceStorage": "On-device storage: app records and settings are stored in the app-private storage that Android or iOS keeps separate for each app, and are not sent to servers operated by TeamCP except as described in this policy.",
-    "securityProviders": "Security for information processed by outside providers such as the ad services and Google follows each provider’s policy. The same applies to payment information processed by Apple or ONE store."
+    "securityProviders": "Security for information processed by outside providers such as the ad services and Google follows each provider’s policy. The same applies to payment information processed by ONE store."
   }
 }
